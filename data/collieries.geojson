@@ -697,7 +697,22 @@
                                                                "url":  "photos/reliance-shaft-plant-1938.webp",
                                                                "caption":  "The Reliance Shaft plant at Beaverdale from the air, August 14, 1938, about half a mile northwest of the old breaker. The long straight line is the conveyor running from the shaft, near the center, to the loading building on the railroad at lower right. Rows of houses stand on both sides. Buildings identified from mine maps.",
                                                                "credit":  "U.S. Department of Agriculture aerial photograph, August 14, 1938, frame AQO-43-75 (detail). PennPilot, Penn State / PASDA (linked in the sources). Public domain."
-                                                           }
+                                                           },
+                                          {
+                                              "url":  "photos/reliance-dump-postcard-1917.webp",
+                                              "caption":  "\"Reliance Dump and Colliery, Mount Carmel, Pa.\" (title printed on the postcard), about 1917.",
+                                              "credit":  "Lesinski-Rusin Family Collection, UMass Amherst Libraries (https://www.digitalcommonwealth.org/search/commonwealth-oai:c534gh135). UMass asks to be contacted before publication."
+                                          },
+                                          {
+                                              "url":  "photos/reliance-pump-house-2025.webp",
+                                              "caption":  "The Reliance pump house, still standing in March 2025.",
+                                              "credit":  "coalcampusa.com (https://coalcampusa.com/eastern-pennsylvania-anthracite/western-middle-anthracite-coalfield/beaverdale/beaverdale.htm). The photographer\u0027s copyright applies."
+                                          },
+                                          {
+                                              "url":  "photos/reliance-borehole-2025.webp",
+                                              "caption":  "An electric borehole that ran down into the Reliance mine, March 2025.",
+                                              "credit":  "coalcampusa.com (https://coalcampusa.com/eastern-pennsylvania-anthracite/western-middle-anthracite-coalfield/beaverdale/beaverdale.htm). The photographer\u0027s copyright applies."
+                                          }
                                                        ],
                                             "operator":  "Mount Carmel Locust Mountain Coal Company (1867–c. 1871); Thos. Baumgardner \u0026 Co. (by 1872–1878); Philadelphia and Reading Coal and Iron Company (1878–1950s)",
                                             "years_active":  "1867–1953 (deep mining)",
@@ -931,7 +946,17 @@
                                               "url": "photos/glen-burn-colliery-colliery-engineer-1913-cameron-bath-house-4.webp",
                                               "caption": "The miners\u0027 bath house at Cameron Colliery, built in 1912.",
                                               "credit": "The Colliery Engineer, July 1913, p. 679, via Internet Archive (https://archive.org/details/collieryengineer33londuoft/page/n694). Public domain (published in the US before 1931)."
-                                          }
+                                          },
+                                                           {
+                                                               "url":  "photos/possible-glen-burn-cameron-late-1800s.webp",
+                                                               "caption":  "Possibly the Cameron Colliery (later Glen Burn) in the late 1800s, not proven. The name and date come only from the picture\u0027s file name.",
+                                                               "credit":  "Original source unknown. Via Internet Archive (https://archive.org/details/Shamokin_photos)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/possible-glen-burn-workers-1959.webp",
+                                                               "caption":  "Possibly workers at the Glen Burn in 1959, not proven. The name and date come only from the picture\u0027s file name.",
+                                                               "credit":  "Original source unknown. Via Internet Archive (https://archive.org/details/Shamokin_photos)."
+                                                           }
                                                        ],
                                             "operator":  "Mineral Railroad \u0026 Mining Co. (Pennsylvania Railroad / Northern Central), to 1917; Susquehanna Coal Co., to 1917; Susquehanna Collieries Co., 1917–1930s; Stevens Coal Co. (lessee), 1930s–1940; Susquehanna, 1940–1966; Kerris \u0026 Helfrick Inc., 1966–c.1970; independent operator (unconfirmed), late 1980s–c.1995",
                                             "years_active":  "c. 1836/37–1970 (deep mining); known as Cameron Colliery 1862/64–1940, Glen Burn from 1940",
@@ -2161,6 +2186,11 @@
                                                                "url":  "photos/midvalley-miners-mine-car.jpg",
                                                                "caption":  "Miners with cap lamps beside a loaded mine car underground.",
                                                                "credit":  "Photograph print. Original source unknown."
+                                                           },
+                                                           {
+                                                               "url":  "photos/midvalley-breaker-1931.webp",
+                                                               "caption":  "\"Midvalley Breaker\" (caption printed with the photo), 1931.",
+                                                               "credit":  "Coal Age, November 1931, p. 577. Via Internet Archive (https://archive.org/details/sim_coal-age_1931-11_36_11). Copyright renewal not checked."
                                                            }
                                                        ],
                                             "operator":  "Righter, Leisenring \u0026 Co. (by 1890); Mid Valley Coal Company (Leisenring and Wentz family interests); Hazle Brook Coal Company (from 1923)",
@@ -3862,7 +3892,12 @@
                                               "url": "photos/locust-spring-headframe.jpg",
                                               "caption": "Loaded mine cars going up the car haul at the \"new Locust Gap cleaning plant\" (undated).",
                                               "credit": "Pottsville Republican and Herald, 1997, via Lykens Valley: History \u0026 Genealogy (https://www.lykensvalley.org/?p=54621). Original source unknown."
-                                          }
+                                          },
+                                                           {
+                                                               "url":  "photos/locust-gap-rock-tunnel-dewitt-1925.webp",
+                                                               "caption":  "Possibly Locust Gap Colliery, not proven. A miner drilling in a Philadelphia and Reading rock tunnel at Locust Gap, 1925. The title names the town and the company but not the mine.",
+                                                               "credit":  "Ralph E. DeWitt. E. S. Farley Library, Wilkes University (https://omeka.wilkes.edu/omeka/document/48816). The library marks the DeWitt photographs public domain."
+                                                           }
                                                        ],
                                             "sources":  [
                                                             {
@@ -5051,6 +5086,11 @@
                                                     "url": "photos/north-mahanoy-postcard-slope.jpg",
                                                     "caption": "\"North Mahanoy Colliery, Mahanoy City, Pa.\" (title printed on the postcard). Miners at the slope mouth, with mine cars on the landing.",
                                                     "credit": "Postcard; publisher not recorded (image from a dealer listing, risingsunantiques)"
+                                                },
+                                                {
+                                                    "url":  "photos/north-mahanoy-culm-conveyor-1913.webp",
+                                                    "caption":  "The last two sections of the culm conveyor line at North Mahanoy Colliery, 1913.",
+                                                    "credit":  "The Colliery Engineer, May 1913, p. 539. Via Internet Archive (https://archive.org/details/collieryengineer33londuoft). Public domain by date."
                                                 }
                                             ]
                                         }
@@ -5261,6 +5301,16 @@
                                                                "caption":  "Mahanoy Colliery, from the stereo series \"Scenery of Schuylkill County, Pa.\" (no. 39)",
                                                                "credit":  "Amos M. Allen (1823-1907), photographer, 1864-1866. New York Public Library, Miriam and Ira D. Wallach Division of Art, Prints and Photographs. Via Wikimedia Commons. Public domain."
                                                            },
+                                                           {
+                                                               "url":  "photos/mahanoy-city-settling-tanks-1913.webp",
+                                                               "caption":  "Settling tanks beside the breaker at Mahanoy City Colliery, 1913.",
+                                                               "credit":  "The Colliery Engineer, May 1913, p. 540. Via Internet Archive (https://archive.org/details/collieryengineer33londuoft). Public domain by date."
+                                                           },
+                                                           {
+                                                               "url":  "photos/possible-mahanoy-city-allen-stereoview.webp",
+                                                               "caption":  "Possibly Mahanoy City Colliery, not proven. A stereoview by A. M. Allen of a breaker near Mahanoy City.",
+                                                               "credit":  "A. M. Allen. New York Public Library, via Wynning History (https://wynninghistory.com/2019/02/08/mahanoy-colliery/). Reuse terms not stated."
+                                                           },
                                           {
                                               "url": "photos/mahanoy-city-colliery-wynninghistory-1864map-2.webp",
                                               "caption": "\"Mahanoy City Colliery,\" run by Hill \u0026 Harris, a drawing on the 1864 map of Schuylkill County.",
@@ -5356,6 +5406,16 @@
                                                                "url":  "photos/tunnel-ridge-lykens-valley.webp",
                                                                "caption":  "A photograph taken about 1930 of the Tunnel Ridge Colliery at right and at left a part of Mahanoy City, Schuylkill County, Pennsylvania, including a church steeple at left.",
                                                                "credit":  "Photograph from the Lykens Valley: History & Genealogy \"Coal Castles\" series (https://www.lykensvalley.org/coal-castles-tunnel-ridge-colliery/), from Pottsville Republican and Herald articles, 1998. Ask Lykens Valley before reusing."
+                                                           },
+                                                           {
+                                                               "url":  "photos/tunnel-ridge-pay-day-1912.webp",
+                                                               "caption":  "\"Pay Day, Tunnel Ridge Colliery, Mahanoy City, Pa.\" (caption printed with the photo). A crowd along the tracks below the breaker, in a souvenir booklet of about 1912.",
+                                                               "credit":  "J. V. O\u0027Connor, \"Souvenir of Mahanoy City and Vicinity,\" about 1912. Scan from the Mahanoy Area Historical Society (https://www.mahanoyhistory.org/souvenir.html). Public domain by date."
+                                                           },
+                                                           {
+                                                               "url":  "photos/tunnel-ridge-culm-flushing-1913.webp",
+                                                               "caption":  "A culm bank being washed back into the Holmes seam workings at Tunnel Ridge, 1913.",
+                                                               "credit":  "The Colliery Engineer, May 1913, p. 537. Via Internet Archive (https://archive.org/details/collieryengineer33londuoft). Public domain by date."
                                                            },
                                                            {
                                                                "url":  "photos/tunnel-ridge-aerial-1959.webp",
@@ -5539,6 +5599,16 @@
                                                                "url":  "photos/boston-run-lykens-valley.webp",
                                                                "caption":  "A photograph from 1922 of the double-track slope of the Boston Run Breaker.",
                                                                "credit":  "Photograph from the Lykens Valley: History & Genealogy \"Coal Castles\" series (https://www.lykensvalley.org/coal-castles-boston-run-colliery-1863-1939/), from Pottsville Republican and Herald articles, 1998. Ask Lykens Valley before reusing."
+                                                           },
+                                                           {
+                                                               "url":  "photos/boston-run-breaker-1910.webp",
+                                                               "caption":  "The Boston Run breaker, about 1910.",
+                                                               "credit":  "Mahanoy Area Historical Society, \"The Original Boston Run\" (https://mahanoyhistory.org/bostonrun.html). Photographer and reuse terms not stated."
+                                                           },
+                                                           {
+                                                               "url":  "photos/boston-run-remains-1999.webp",
+                                                               "caption":  "What was left of the Boston Run Colliery, about 1999.",
+                                                               "credit":  "Frank Selgrath, in \"The Original Boston Run,\" Mahanoy Area Historical Society (https://mahanoyhistory.org/bostonrun.html). Reuse terms not stated."
                                                            },
                                                            {
                                                                "url":  "photos/boston-run-aerial-1959.webp",
@@ -6209,6 +6279,11 @@
                                                                "url":  "photos/copley-aerial-1959.webp",
                                                                "caption":  "Aerial view of the area around the colliery site, September 13, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
                                                                "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_091358_aqs_4r_185. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_091358_aqs_4r_185.jpg). Public domain (U.S. government work)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/possible-copley-bowman-drawing-1864.webp",
+                                                               "caption":  "Possibly Copley, not proven. The drawing is titled \"Deland Colliery, near Mahanoy City, J. \u0026 O. O. Bowman.\" The Bowman family ran Copley, but these first names and the colliery name do not match. A drawing from an 1864 county map, not a photo.",
+                                                               "credit":  "James D. Scott, \"Map of Schuylkill County, Pennsylvania,\" 1864. Library of Congress map, via Wynning History (https://wynninghistory.com/2020/02/21/1864-map/). Public domain by date."
                                                            }
                                                        ],
                                             "operator":  "The Bowman brothers (1862); Lentz \u0026 Bowman (by 1870); L. F. Lentz and Lentz, Lilly \u0026 Co., later Lentz \u0026 Co. (to 1897); Lehigh Valley Coal Co. (later washery and stripping)",
@@ -7196,6 +7271,11 @@
                                                                "credit":  "Photograph from the Lykens Valley: History & Genealogy \"Coal Castles\" series (https://www.lykensvalley.org/coal-castles-girard-colliery-1863-1928/), from Pottsville Republican and Herald articles, 1998. Ask Lykens Valley before reusing."
                                                            },
                                                            {
+                                                               "url":  "photos/possible-girard-postcard.webp",
+                                                               "caption":  "Possibly Girard, not proven. Only the picture\u0027s file name says Girard, and it could be Hammond.",
+                                                               "credit":  "Original source unknown. Via the Borough of Girardville (https://girardvilleborough.org/?page_id=111)."
+                                                           },
+                                                           {
                                                                "url":  "photos/girard-aerial-1959.webp",
                                                                "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
                                                                "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_158. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_158.jpg). Public domain (U.S. government work)."
@@ -7284,6 +7364,11 @@
                                               "url": "photos/hammond-colliery-city-trusts-1903-1.webp",
                                               "caption": "\"New Breaker, Hammond Colliery,\" 1903.",
                                               "credit": "Annual report of the Board of Directors of City Trusts, Philadelphia, for 1903, p. 91, via Internet Archive (https://archive.org/details/annualreport1903gira/page/n96). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url":  "photos/hammond-breaker-loeper-postcard.webp",
+                                              "caption":  "\"Hammond Breaker, Girardville Pa.\" (title printed on the postcard).",
+                                              "credit":  "Postcard published by P. H. Loeper, Ashland. Via the Borough of Girardville (https://girardvilleborough.org/?page_id=111). Reuse terms not stated."
                                           },
                                                            {
                                                                "url":  "photos/hammond-breaker-plans-1883.webp",
@@ -7386,6 +7471,11 @@
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Just west of Girardville, south of Mahanoy Creek",
                                             "photos":  [
+                                          {
+                                              "url":  "photos/preston-no-3-foulkton-drawing-1864.webp",
+                                              "caption":  "\"Jones\u0027 Foulkton Colliery at Foulkton,\" an older name for Preston No. 3. A drawing from the border of an 1864 county map, not a photo.",
+                                              "credit":  "James D. Scott, \"Map of Schuylkill County, Pennsylvania,\" 1864. Library of Congress map, via Wynning History (https://wynninghistory.com/2020/02/21/1864-map/). Public domain by date."
+                                          },
                                           {
                                               "url": "photos/preston-no-3-colliery-mine-map.webp",
                                               "caption": "\"Preston Colliery No. 3\" on the state mine survey of the 1880s. The hatched building beside the name is taken as the breaker. Colors lightened to make it easier to read.",
@@ -7757,6 +7847,16 @@
                                                                "url":  "photos/shenandoah-breaker-and-slope-postcard-1910.webp",
                                                                "caption":  "View of Breaker and Slope, Shenandoah, Pa. (postcard, mailed 1910). The colliery is not identified. It does not match a postcard that has the West Shenandoah name printed on it, so it is probably a different colliery.",
                                                                "credit":  "Postcard, G. V. Millar & Co., Scranton, mailed 1910. Pennsylvania Highlands Community College, Northern Cambria Collection, via POWER Library (https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3A166480). In copyright, educational use permitted."
+                                                           },
+                                                           {
+                                                               "url":  "photos/west-shenandoah-postcard.webp",
+                                                               "caption":  "\"West Shenandoah Colliery, Shenandoah, Pa.\" (title printed on the postcard). An early 1900s color card of the whole colliery.",
+                                                               "credit":  "Postcard, Wynning History collection (https://wynninghistory.com/2020/12/19/west-shenandoah-colliery-postcard/). Reuse terms not stated."
+                                                           },
+                                                           {
+                                                               "url":  "photos/possible-west-shenandoah-breaker-1900.webp",
+                                                               "caption":  "Possibly West Shenandoah, not proven. A family history site calls it the West Shenandoah breaker about 1900, but it does not look like the breaker on the titled postcard.",
+                                                               "credit":  "Original source unknown. Via the Popalis Family History site (http://popalis.50webs.com/ImageGallery.htm)."
                                                            }
                                                        ],
                                             "operator":  "Michael Maize \u0026 William Lewis (1869–1874); Philadelphia \u0026 Reading Coal \u0026 Iron Co. (1874–1928)",
@@ -7833,6 +7933,11 @@
                                                                "url":  "photos/shenandoah-city-miners-drilling-holes-15.webp",
                                                                "caption":  "Shenandoah City Colliery, miners drilling holes",
                                                                "credit":  "George M. Bretz, photographer, 1880s/1977. George Bretz Collection, The Photography Collections, University of Maryland, Baltimore County (https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/30). Rights held by UMBC; ask UMBC before reusing."
+                                                           },
+                                                           {
+                                                               "url":  "photos/possible-shenandoah-city-tinted.webp",
+                                                               "caption":  "Possibly Shenandoah City, not proven. The name comes only from a family history site.",
+                                                               "credit":  "Original source unknown. Via the Popalis Family History site (http://popalis.50webs.com/ImageGallery3.htm)."
                                                            },
                                           {
                                               "url": "photos/shenandoah-city-colliery-fowler1889-1.webp",
@@ -7921,6 +8026,21 @@
                                                                "caption":  "Indian Ridge Colliery, breast No.1",
                                                                "credit":  "George M. Bretz, photographer, c. 1884. George Bretz Collection, The Photography Collections, University of Maryland, Baltimore County (https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/201). Rights held by UMBC; ask UMBC before reusing."
                                                            },
+                                                           {
+                                                               "url":  "photos/indian-ridge-company-i-1902.webp",
+                                                               "caption":  "\"Company I at Indian Ridge Colliery, Shenandoah, 1902\" (headline printed with the photo). Soldiers of the Eighth Regiment in front of the breaker during the 1902 strike.",
+                                                               "credit":  "Harrisburg Telegraph, January 23, 1914, p. 3. Pennsylvania Newspaper Archive (https://panewsarchive.psu.edu/lccn/sn85038411/1914-01-23/ed-1/seq-3/). Public domain by date."
+                                                           },
+                                                           {
+                                                               "url":  "photos/indian-ridge-lamp-charging-station-1912.webp",
+                                                               "caption":  "The charging station for the miners\u0027 electric lamps, 1912. The printed caption spells the colliery \"Indiana Ridge.\"",
+                                                               "credit":  "Report of the Department of Mines of Pennsylvania, Part I, Anthracite, 1912. Via Internet Archive (https://archive.org/details/reportofdepartme191201penn). Public domain by date."
+                                                           },
+                                                           {
+                                                               "url":  "photos/indian-ridge-washery-postcard.webp",
+                                                               "caption":  "\"Indian Ridge Washery, Shenandoah, Pa.\" (title printed on the postcard).",
+                                                               "credit":  "Original source unknown."
+                                                           },
                                           {
                                               "url": "photos/indian-ridge-colliery-fowler1889-1.webp",
                                               "caption": "Indian Ridge breaker and plane, detail from T. M. Fowler\u0027s 1889 bird\u0027s-eye view of Shenandoah (a drawing).",
@@ -8006,6 +8126,11 @@
                                                                "url": "photos/william-penn-colliery-munsell1881-1.webp",
                                                                "caption": "The William Penn breaker and railroad yard, an engraving printed in 1881.",
                                                                "credit": "History of Schuylkill County, Pa. (W. W. Munsell \u0026 Co., 1881), p. 369, via Internet Archive (https://archive.org/details/historyofschuylk00newy/page/n456). Public domain (published in the US before 1931)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/william-penn-culm-washing-1903.webp",
+                                                               "caption":  "Workers washing down the old William Penn culm banks with hoses for the Schuylkill No. 1 Washery, 1903.",
+                                                               "credit":  "Annual report of the Board of Directors of City Trusts, Philadelphia, for 1903, p. 107. Via Internet Archive (https://archive.org/details/annualreport1903gira). Public domain by date."
                                                            },
                                                            {
                                                                "url":  "photos/william-penn-aerial-1959.webp",
@@ -8433,6 +8558,11 @@
                                                                "url":  "photos/packer-no-4-colliery-1889.webp",
                                                                "caption":  "Packer No. 4 Colliery of the Lehigh Valley Coal Company, near Lost Creek, in 1889: the breaker, with a rail siding of coal cars in front.",
                                                                "credit":  "Packer No. 4 Colliery, Lehigh Valley Coal Company, 1889. Reproduced in John N. Hoffman, Girard Estate Coal Lands in Pennsylvania, 1801-1884 (Smithsonian Institution Press, 1972), fig. 17 (https://www.govinfo.gov/content/pkg/GOVPUB-SI-PURL-gpo20809/pdf/GOVPUB-SI-PURL-gpo20809.pdf). Public domain."
+                                                           },
+                                                           {
+                                                               "url":  "photos/packer-no-4-breaker-bretz.webp",
+                                                               "caption":  "The Packer No. 4 breaker, photographed by George M. Bretz. The catalog calls it \"No. 4 Philadelphia Coal Co.\"; that company opened Packer No. 4 in 1875.",
+                                                               "credit":  "George M. Bretz. The Photography Collections, University of Maryland, Baltimore County (https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/141). UMBC asks to be contacted before publication."
                                                            },
                                                            {
                                                                "url":  "photos/packer-no-4-aerial-1959.webp",
@@ -11574,6 +11704,11 @@
                                      "url": "photos/oneida-breaker-foundation-masons-1889.webp",
                                      "caption": "\"No. 1 Oneida Breaker Foundation. Group of Tyrol Masons, October 22nd 1889\" (written on the mount).",
                                      "credit": "Jas. J. Ward, photographer, Freeland, Pa. Ralph E. DeWitt collection, Wilkes University (https://omeka.wilkes.edu/omeka/document/48851). The record marks it public domain."
+                                 },
+                                 {
+                                     "url": "photos/oneida-first-breaker-boilerhouse-1900.webp",
+                                     "caption": "The first Oneida breaker and its boiler house, about 1900 (label added to the picture).",
+                                     "credit": "Original source unknown. Via coalregion.com (https://coalregion.com/pictures.php)."
                                  }
                              ],
                              "operator": "Coxe Brothers \u0026 Co. (listed as Cross Creek Coal Co. in 1895)",
@@ -11656,7 +11791,18 @@
                              "field": "Eastern Middle",
                              "county": "Schuylkill County",
                              "nearest_town": "Between Sheppton and Oneida",
-                             "photos": [],
+                             "photos": [
+                                 {
+                                     "url": "photos/sheppton-mine-buggy-1963.webp",
+                                     "caption": "The mine buggy at the Sheppton slope, August 1963. It was lowered to the three trapped men and stopped partway down.",
+                                     "credit": "Bill Coombe, \"Dateline: Sheppton \u002763,\" Evening Herald, August 1964. Via the Mahanoy Area Historical Society (https://mahanoyhistory.org/sheppton.html). The newspaper\u0027s copyright still applies."
+                                 },
+                                 {
+                                     "url": "photos/sheppton-rescue-drill-1963.webp",
+                                     "caption": "The big drill brought in to reach the trapped miners at Sheppton, August 1963.",
+                                     "credit": "Bill Coombe, \"Dateline: Sheppton \u002763,\" Evening Herald, August 1964. Via the Mahanoy Area Historical Society (https://mahanoyhistory.org/sheppton.html). The newspaper\u0027s copyright still applies."
+                                 }
+                             ],
                              "operator": "Fellin Coal Co. (1963)",
                              "years_active": "Working in 1963",
                              "year_closed": 1963,
@@ -11874,7 +12020,38 @@
                              "field": "Western Middle",
                              "county": "Schuylkill County",
                              "nearest_town": "Buck Mountain, east of Mahanoy City",
-                             "photos": [],
+                             "photos": [
+                                 {
+                                     "url": "photos/buck-mountain-breaker-1912.webp",
+                                     "caption": "The new Buck Mountain breaker near Mahanoy City, June 1912. It took the place of both the Vulcan breaker and the old Buck Mountain breaker.",
+                                     "credit": "Mines and Minerals, June 1912, p. 637. Via Internet Archive (https://archive.org/details/collieryengineer32londuoft). Public domain by date."
+                                 },
+                                 {
+                                     "url": "photos/buck-mountain-jig-floor-1912.webp",
+                                     "caption": "Men on the jig floor inside the new breaker, June 1912.",
+                                     "credit": "Mines and Minerals, June 1912, p. 638. Via Internet Archive (https://archive.org/details/collieryengineer32londuoft). Public domain by date."
+                                 },
+                                 {
+                                     "url": "photos/buck-mountain-shaking-screen-1912.webp",
+                                     "caption": "A shaking screen and slate picker inside the new breaker, June 1912.",
+                                     "credit": "Mines and Minerals, June 1912, p. 639. Via Internet Archive (https://archive.org/details/collieryengineer32londuoft). Public domain by date."
+                                 },
+                                 {
+                                     "url": "photos/buck-mountain-loading-conveyor-1912.webp",
+                                     "caption": "The loading conveyor level of the new breaker, June 1912.",
+                                     "credit": "Mines and Minerals, June 1912, p. 639. Via Internet Archive (https://archive.org/details/collieryengineer32londuoft). Public domain by date."
+                                 },
+                                 {
+                                     "url": "photos/buck-mountain-jig-room-workers-1912.webp",
+                                     "caption": "Workers by the chutes on the jig-room floor of the new breaker, 1912.",
+                                     "credit": "Coal Age, May 18, 1912, p. 1035. Via Internet Archive (https://archive.org/details/sim_coal-age_1912-05-18_1_32). Public domain by date."
+                                 },
+                                 {
+                                     "url": "photos/buck-mountain-head-room-1912.webp",
+                                     "caption": "The top room of the new breaker, with its moving picking table, 1912.",
+                                     "credit": "Coal Age, May 18, 1912, p. 1035. Via Internet Archive (https://archive.org/details/sim_coal-age_1912-05-18_1_32). Public domain by date."
+                                 }
+                             ],
                              "operator": "Buck Mountain Coal Co. (1885–1889); Mill Creek Coal Co. (1890–1909); Lehigh Valley Coal Co. (from 1910)",
                              "years_active": "1884 to at least 1938",
                              "year_opened": 1884,
@@ -11946,7 +12123,23 @@
                              "field": "Western Middle",
                              "county": "Schuylkill County",
                              "nearest_town": "Vulcan, east of Mahanoy City",
-                             "photos": [],
+                             "photos": [
+                                 {
+                                     "url": "photos/vulcan-breaker-souvenir-1912.webp",
+                                     "caption": "\"The Vulcan Colliery, Mahanoy City, Pa.\" (caption printed with the photo). The wooden breaker in a souvenir booklet of about 1912.",
+                                     "credit": "J. V. O\u0027Connor, \"Souvenir of Mahanoy City and Vicinity,\" about 1912. Scan from the Mahanoy Area Historical Society (https://www.mahanoyhistory.org/souvenir.html). Public domain by date."
+                                 },
+                                 {
+                                     "url": "photos/psa-vulcan-colliery-1195595.webp",
+                                     "caption": "\"Vulcan Colliery, Mahanoy City, Pa.\" (title printed on the postcard). A colored card mailed in 1912.",
+                                     "credit": "F. M. Kirby \u0026 Co. postcard, postmarked September 9, 1912. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1195595). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee."
+                                 },
+                                 {
+                                     "url": "photos/possible-vulcan-station-derrick.webp",
+                                     "caption": "The Lehigh Valley Railroad station at Vulcan. The derrick behind it may belong to the Vulcan Colliery; nothing with the picture says so.",
+                                     "credit": "Original source unknown. Via west2k.com (https://west2k.com/pastations/schuylkill.shtml)."
+                                 }
+                             ],
                              "operator": "Mill Creek Coal Co. (1893–1909); Lehigh Valley Coal Co. (from 1910)",
                              "years_active": "1893 – April 1, 1912",
                              "year_opened": 1893,
@@ -12496,6 +12689,16 @@
                                      "url": "photos/derringer-first-aid-team-1913.webp",
                                      "caption": "\"First-Aid Team from Deringer No. 1 Slope. Winners of the Contest.\"",
                                      "credit": "Coal Age, September 13, 1913, p. 426 (https://archive.org/details/coalage4191unse/page/n481). Public domain."
+                                 },
+                                 {
+                                     "url": "photos/derringer-breaker-foundations-2026.webp",
+                                     "caption": "Foundations of the Derringer breaker, March 2026.",
+                                     "credit": "coalcampusa.com (https://coalcampusa.com/eastern-pennsylvania-anthracite/eastern-middle-anthracite-coalfield/derringer-pa/derringer-pa.htm). The photographer\u0027s copyright applies."
+                                 },
+                                 {
+                                     "url": "photos/derringer-shop-2026.webp",
+                                     "caption": "A small shop building left from the Derringer Colliery, March 2026.",
+                                     "credit": "coalcampusa.com (https://coalcampusa.com/eastern-pennsylvania-anthracite/eastern-middle-anthracite-coalfield/derringer-pa/derringer-pa.htm). The photographer\u0027s copyright applies."
                                  }
                              ],
                              "operator": "Coxe Brothers \u0026 Co. (from 1880); Haddock (from 1937); Beaver Meadow Coal Co. (1939–1940); Haddock (to 1949); Jeddo-Highland (to 1955)",
@@ -12562,7 +12765,23 @@
                              "field": "Eastern Middle",
                              "county": "Luzerne County",
                              "nearest_town": "Gowen, west of Derringer",
-                             "photos": [],
+                             "photos": [
+                                 {
+                                     "url": "photos/gowen-breaker-1934.webp",
+                                     "caption": "The new Gowen breaker, built in 1933 after a fire destroyed the old one.",
+                                     "credit": "Coal Age, March 1934, p. 89. Via Internet Archive (https://archive.org/details/sim_coal-age_1934-03_39_3). Copyright renewal not checked."
+                                 },
+                                 {
+                                     "url": "photos/gowen-cone-floor-1934.webp",
+                                     "caption": "The cone floor inside the new Gowen breaker, 1934.",
+                                     "credit": "Coal Age, March 1934, p. 89. Via Internet Archive (https://archive.org/details/sim_coal-age_1934-03_39_3). Copyright renewal not checked."
+                                 },
+                                 {
+                                     "url": "photos/gowen-shakers-1934.webp",
+                                     "caption": "Inside the new Gowen breaker, 1934: bull shakers and picking table, rolls, and the domestic-size shakers.",
+                                     "credit": "Coal Age, March 1934, p. 90. Via Internet Archive (https://archive.org/details/sim_coal-age_1934-03_39_3). Copyright renewal not checked."
+                                 }
+                             ],
                              "operator": "Roberts Run Coal Co. (1873); Coxe Brothers \u0026 Co. (from 1879); Buck Mountain Coal Mining Co. (by 1929 to at least 1934)",
                              "years_active": "By 1873 to at least 1934, with gaps",
                              "status": "Breaker no longer standing",
@@ -12849,6 +13068,11 @@
                              "nearest_town": "Rappahannock, between Girardville and Lost Creek",
                              "photos": [
                                  {
+                                     "url": "photos/packer-no-5-slate-pickers-bretz-1880s.webp",
+                                     "caption": "Boys picking slate from the coal inside the Packer No. 5 breaker, 1880s.",
+                                     "credit": "George M. Bretz. The Photography Collections, University of Maryland, Baltimore County, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Boys_picking_slate_from_coal._packer_-5_breaker.jpg), which marks it public domain."
+                                 },
+                                 {
                                      "url": "photos/packer-no-5-insurance-chart-1939.webp",
                                      "caption": "Insurance chart of the buildings at Packer No. 5, with the breaker, shaft, boiler house and coal conveyor. Revised to March 1939.",
                                      "credit": "Lehigh Valley Coal Company; Girard Estate map, sheet KAGE_UNK36-0013, PA Mine Map Atlas (https://www.pasda.psu.edu/minemaps/Map_Repository/Other_Collections/Keystone_Anthracite_Collection/PDF_Images/KAGE_UNK36-0013.pdf). No rights statement found."
@@ -12926,7 +13150,13 @@
                              "field": "Western Middle",
                              "county": "Columbia County",
                              "nearest_town": "Big Mine Run, between Centralia and Ashland",
-                             "photos": [],
+                             "photos": [
+                                 {
+                                     "url": "photos/north-ashland-breaker-boys-bretz-1884.webp",
+                                     "caption": "Breaker boys at work inside the North Ashland breaker, about 1884.",
+                                     "credit": "George M. Bretz. The Photography Collections, University of Maryland, Baltimore County, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:North_Ashland_colliery._Breaker_boys_at_work.jpg), which marks it public domain."
+                                 }
+                             ],
                              "operator": "John Anderson; Philadelphia \u0026 Reading Coal \u0026 Iron Co. (to January 1, 1899); Lehigh Valley Coal Co. (lease from 1899)",
                              "years_active": "By 1877 to January 1, 1899",
                              "year_closed": 1899,
@@ -13057,7 +13287,13 @@
                              "field": "Western Middle",
                              "county": "Schuylkill County",
                              "nearest_town": "Locustdale, west of Ashland",
-                             "photos": [],
+                             "photos": [
+                                 {
+                                     "url": "photos/keystone-drawing-1864.webp",
+                                     "caption": "\"Keystone Colliery, Locustdale near Ashland, J. \u0026 W. F. Donaldson.\" A drawing from the border of an 1864 county map, not a photo.",
+                                     "credit": "James D. Scott, \"Map of Schuylkill County, Pennsylvania,\" 1864. Library of Congress map, via Wynning History (https://wynninghistory.com/2020/02/21/1864-map/). Public domain by date."
+                                 }
+                             ],
                              "operator": "John Dennison \u0026 Co. (1862); William Kendrick (1870–1872); Philadelphia \u0026 Reading Coal \u0026 Iron Co. (by 1879)",
                              "years_active": "1862 to at least 1895",
                              "year_opened": 1862,

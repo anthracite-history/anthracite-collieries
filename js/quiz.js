@@ -178,30 +178,31 @@
   }
 
   // "Which colliery is this?" from a photo. Photos whose caption quotes printed text are left out,
-  // since the name is usually printed on the picture itself.
+  // since the name is usually printed on the picture itself. One random photo per colliery, so a
+  // site with many photos isn't the answer most of the time.
   function photoQuestions(sites) {
     var out = [];
     sites.forEach(function (s) {
       var list = (s.p.photo_url ? [{ url: s.p.photo_url, caption: s.p.photo_caption }] : [])
         .concat(Array.isArray(s.p.photos) ? s.p.photos : []);
       var first = s.name.toLowerCase().split(' ')[0];
-      list.forEach(function (ph) {
-        if (!ph) return;
-        var url = typeof ph === 'string' ? ph : ph.url;
-        var cap = String((ph && ph.caption) || '');
-        if (!url || /["“”]/.test(cap) || cap.toLowerCase().indexOf(first) !== -1 || /engraving|lithograph|aerial|warning|notice/i.test(cap)) return;
-        var others = shuffle(sites.filter(function (o) { return o !== s; })).slice(0, 3);
-        if (others.length < 3) return;
-        out.push({
-          kind: 'photo',
-          text: 'Which colliery is in this picture?',
-          figure: '<img class="quiz-photo" src="' + escapeHtml(url) + '" alt="A colliery photograph">',
-          answer: s.name,
-          wrong: others.map(function (o) { return o.name; }),
-          explain: 'This is ' + s.name + (cap ? ': ' + cap.replace(/\.$/, '') : '') + '.',
-          site: s,
-          noPhoto: true
-        });
+      var ph = pick(list.map(function (x) { return typeof x === 'string' ? { url: x } : x; }).filter(function (x) {
+        var cap = String((x && x.caption) || '');
+        return x && x.url && !/["“”]/.test(cap) && cap.toLowerCase().indexOf(first) === -1 &&
+          !/engraving|lithograph|aerial|warning|notice/i.test(cap);
+      }));
+      if (!ph || sites.length < 4) return;
+      var cap = String(ph.caption || '');
+      var others = shuffle(sites.filter(function (o) { return o !== s; })).slice(0, 3);
+      out.push({
+        kind: 'photo',
+        text: 'Which colliery is in this picture?',
+        figure: '<img class="quiz-photo" src="' + escapeHtml(ph.url) + '" alt="A colliery photograph">',
+        answer: s.name,
+        wrong: others.map(function (o) { return o.name; }),
+        explain: 'This is ' + s.name + (cap ? ': ' + cap.replace(/\.$/, '') : '') + '.',
+        site: s,
+        noPhoto: true
       });
     });
     return out;

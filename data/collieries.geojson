@@ -15415,8 +15415,8 @@
                          "geometry": {
                              "type": "Point",
                              "coordinates": [
-                                 -76.6205,
-                                 41.47
+                                 -76.61167,
+                                 41.46281
                              ]
                          },
                          "properties": {
@@ -15437,13 +15437,33 @@
                              "years_active": "c. 1932–1948",
                              "year_opened": 1932,
                              "year_closed": 1948,
-                             "status": "Closed. The land was reshaped and replanted in the 1950s, leaving little to see. Old openings remain on the hills nearby: stay out.",
+                             "status": "Closed. The land was reshaped and replanted in the 1950s, leaving little to see. Old mine openings lie very close to this spot: stay out.",
                              "status_tags": [
                                  "reclaimed"
                              ],
                              "history": "The Monahan Coal Company, organized in November 1931 with William A. Monahan as president, mined on Scar Run west of Forksville and sold its coal in Rochester, New York, as the Loyal Sock Coal Company. A booklet of about 1933 claimed about 150 men and 250 tons a day, but the state counted 67 workers that year. Output peaked at 32,742 tons in 1934 and fell to 906 tons in 1948, the last year listed, for a total of about 234,000 tons (added up from the yearly tables). On April 5, 1933, a fall of roof trapped miner Frank Subuticneec, 37, and he died; newspapers also spell his name Subotocanic and Subuticines. Coal had been dug on these hills long before. The Mercur mine, southwest of Forksville, is on the 1872 county map and sold coal to nearby towns. From about 1912 the Loyalsock Coal Mining Company worked a mine and breaker near Forksville, and it went bankrupt in 1928. The Thornton Coal Company mined 1,651 tons at a Loyalsock Colliery in 1918. These were likely the same coal on the same hill, but no source says that one mine became the other. In 1950 waste from the Monahan site was reported washing into Loyalsock Creek. KIND OF COAL: the 1880 state survey called the Forksville coal semi-anthracite, and the modern state map shows the hill as low-volatile bituminous. The state counted this mine with its anthracite mines.",
-                             "confidence": "Good on the company, the yearly output for 1932 to 1945 (state reports) and the 1933 death. The 1946 to 1948 figures come from a later copy of the state tables. The pin is approximate, and the exact site of the mine and breaker is not known. The three pictures do not name the company.",
+                             "confidence": "Good on the company, the yearly output for 1932 to 1945 (state reports) and the 1933 death. The 1946 to 1948 figures come from a later copy of the state tables. The mine site at the head of the Scar Run road is well supported, but the breaker\u0027s exact spot is probable, not proven. The three Forksville photos do not name the company.",
                              "photos": [
+                                 {
+                                     "url": "photos/monahan-breaker-1933.webp",
+                                     "caption": "The Monahan Coal Company breaker, 1933, with coal trucks on the road beside it.",
+                                     "credit": "\"Endless Mountains\" booklet, Grit Publishing Company, Williamsport, 1933. Scanned by Derek Davis from the Frawley Collection, Sullivan County Genealogical Web Page (https://sullivan.pagenweb.org/images/MonahanCoalCo.jpg). Believed to be in the public domain: no copyright renewal found."
+                                 },
+                                 {
+                                     "url": "photos/monahan-mules-1933.webp",
+                                     "caption": "Mules bringing coal from the Monahan mine, 1933.",
+                                     "credit": "\"Endless Mountains\" booklet, Grit Publishing Company, Williamsport, 1933. Scanned by Derek Davis from the Frawley Collection, Sullivan County Genealogical Web Page (https://sullivan.pagenweb.org/images/MonahanCoalCo.jpg). Believed to be in the public domain: no copyright renewal found."
+                                 },
+                                 {
+                                     "url": "photos/monahan-office-1933.webp",
+                                     "caption": "President William A. Monahan with company executives and the office force at the mine, 1933. The booklet does not say who is who.",
+                                     "credit": "\"Endless Mountains\" booklet, Grit Publishing Company, Williamsport, 1933. Scanned by Derek Davis from the Frawley Collection, Sullivan County Genealogical Web Page (https://sullivan.pagenweb.org/images/MonahanCoalCo.jpg). Believed to be in the public domain: no copyright renewal found."
+                                 },
+                                 {
+                                     "url": "photos/monahan-culm-shovel-1933.webp",
+                                     "caption": "A steam shovel loading culm (coal waste) to be carted away from the Monahan mine, 1933. The sign reads \"Coal Mine.\"",
+                                     "credit": "\"Endless Mountains\" booklet, Grit Publishing Company, Williamsport, 1933. Scanned by Derek Davis from the Frawley Collection, Sullivan County Genealogical Web Page (https://sullivan.pagenweb.org/images/MonahanCoalCo.jpg). Believed to be in the public domain: no copyright renewal found."
+                                 },
                                  {
                                      "url": "photos/forksville-coal-breaker-postcard.webp",
                                      "caption": "\"Coal Breaker. Forksville, Pa.\" (caption written on the picture). Undated. It does not name the company, so it may show the Monahan breaker, the earlier Loyalsock Coal Mining Company breaker or another one nearby.",
@@ -15463,6 +15483,11 @@
                                      "url": "photos/forksville-coal-mines-map-1872.webp",
                                      "caption": "The Forksville area on the 1872 county map, sixty years before the Monahan mine. It marks \"Coal Mine, Lipincott \u0026 Mercur\" and \"Coal Mine, Dr. W. J. Randall\" southwest of Forksville, and a \"Supposed Coal Mine\" at lower left, toward Hillsgrove.",
                                      "credit": "Topographical map of Sullivan Co., Pennsylvania, F. W. Beers, 1872 (detail). Library of Congress, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Topographical_map_of_Sullivan_Co.,_Pennsylvania_-_from_recent_and_actual_surveys_and_records_LOC_2012592184.jpg). Public domain."
+                                 },
+                                 {
+                                     "url": "photos/monahan-mine-aerial-1939.webp",
+                                     "caption": "The mine at the head of the Scar Run road from overhead, May 1, 1939, while the Monahan company was mining. Buildings stand along the road at lower left, and the light bands at upper right are strip mining. The tall building just below the road, lower left of center, is probably the breaker, not proven.",
+                                     "credit": "U.S. Department of Agriculture aerial photograph, May 1, 1939, frame AQQ-55-48 (detail). Penn Pilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/px/era1940/sullivan_050139_aqq_55_48.jpg). Public domain."
                                  }
                              ],
                              "sources": [
@@ -15471,7 +15496,7 @@
                                      "url": "https://sullivan.pagenweb.org/SullivanCountyHistoricalSociety/Endless.htm"
                                  },
                                  {
-                                     "title": "Four photos of the Monahan mine, 1933 (all rights reserved; view on the Sullivan County site)",
+                                     "title": "Monahan mine photo page from the 1933 booklet, Sullivan County Genealogical Web Page",
                                      "url": "https://sullivan.pagenweb.org/images/MonahanCoalCo.jpg"
                                  },
                                  {
@@ -15531,7 +15556,7 @@
                                      "url": "https://www.newspapers.com/image/37078665/"
                                  }
                              ],
-                             "location_note": "APPROXIMATE. The pin is on Scar Run, about the middle of the stream, because sources place the mine only \"on Scar Run\" or at its head. The mine may have been a mile or so away. The pin is not on any known mine opening. Stream position from the USGS National Hydrography Dataset. Not field-verified."
+                             "location_note": "APPROXIMATE, probably within about 50 meters of the breaker. A May 1, 1939 aerial photo shows a large mine with a tall building here, and an old topographic map marks a mine and three buildings at the same place, where the road up Scar Run reaches the hilltop. A booklet of about 1933 puts the Monahan mine on Scar Run. No source labels the breaker itself. Not field-verified."
                          }
                      }
                  ]

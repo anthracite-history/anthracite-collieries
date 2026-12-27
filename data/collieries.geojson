@@ -4345,8 +4345,8 @@
                          "geometry":  {
                                           "type":  "Point",
                                           "coordinates":  [
-                                                              -76.5065,
-                                                              40.786
+                                                              -76.4928,
+                                                              40.7862
                                                           ]
                                       },
                          "properties":  {
@@ -4362,7 +4362,7 @@
                                                               "Gap Anthracite Company"
                                                           ],
                                             "status_tags":  [
-                                                                "nothing remains"
+                                                                "demolished"
                                                             ],
                                             "related":  [
                                                             {
@@ -4375,8 +4375,28 @@
                                             "nearest_town":  "Ranshaw (Coal Township), near the Coal Township Walmart",
                                             "photos":  [
                                                            {
+                                                               "url":  "photos/maysville-no1-aerial-1950.webp",
+                                                               "caption":  "No. 1 Slope at work from overhead, August 23, 1950. The dark tipple stands over the track near the center, with the engine house below it and the long shop, bath house and office at right.",
+                                                               "credit":  "U.S. Department of Agriculture aerial photograph, August 23, 1950, frame AQO-4F-46 (detail). Penn Pilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/px/era1950/northumberland_082350_aqo_4f_46.jpg). Public domain."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maysville-no1-aerial-1959.webp",
+                                                               "caption":  "No. 1 Slope at work from overhead, June 8, 1959. Railroad cars stand on the track by the tipple, and the parking lot is full.",
+                                                               "credit":  "U.S. Department of Agriculture aerial photograph, June 8, 1959, frame AQO-2W-111 (detail). Penn Pilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/northumberland_1959/northumberland_1959_photos_tif/northumberland_060859_aqo_2w_111.tif). Public domain."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maysville-no2-aerial-1950.webp",
+                                                               "caption":  "No. 2 Slope at work from overhead, August 23, 1950. The dark-roofed building held the shop, bath house and hoist. A string of railroad cars waits on the curved track.",
+                                                               "credit":  "U.S. Department of Agriculture aerial photograph, August 23, 1950, frame AQO-4F-46 (detail). Penn Pilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/px/era1950/northumberland_082350_aqo_4f_46.jpg). Public domain."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maysville-no2-aerial-1959.webp",
+                                                               "caption":  "No. 2 Slope at work from overhead, June 8, 1959. The building is longer than in 1950, and more railroad cars stand on the curved track.",
+                                                               "credit":  "U.S. Department of Agriculture aerial photograph, June 8, 1959, frame AQO-2W-111 (detail). Penn Pilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/northumberland_1959/northumberland_1959_photos_tif/northumberland_060859_aqo_2w_111.tif). Public domain."
+                                                           },
+                                                           {
                                                                "url":  "photos/maysville-quaker-run-upstream-2015.webp",
-                                                               "caption":  "Quaker Run looking upstream in Ranshaw, 2015. The Maysville No. 2 Slope stood on the north bank of this stream; nothing of the colliery remains.",
+                                                               "caption":  "Quaker Run looking upstream in Ranshaw, 2015. The Maysville slopes worked near this stream.",
                                                                "credit":  "Jakec, 2015. Via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Quaker_Run_looking_upstream.JPG). CC BY-SA 4.0."
                                                            },
                                                            {
@@ -4395,13 +4415,13 @@
                                                                "credit":  "The Kiwanis Magazine, vol. 31 no. 5, May 1946, p. 34 (\"Short Shots\"). Via Internet Archive (https://archive.org/details/sim_kiwanis_1946-05_31_5/page/n35). Photographer not named; copyright status not confirmed (1946 magazine, likely not renewed)."
                                                            }
                                                        ],
-                                            "operator":  "Susquehanna Collieries Co. (1942 to about 1961); Gap Anthracite Co. (No. 2 Slope, by July 1961)",
-                                            "years_active":  "1942 – 1961",
+                                            "operator":  "Susquehanna Collieries Co. (from 1942); Gap Anthracite Co. (by July 1961)",
+                                            "years_active":  "1942 – 1966",
                                             "year_opened":  1942,
-                                            "year_closed":  1961,
-                                            "status":  "Slopes sealed; the Maysville workings now drain through the Maysville mine borehole at Ranshaw",
-                                            "confidence":  "Mixed. Good on the opening (1942) and on the closing of No. 2 (summer 1961), both from the Shamokin and Sunbury newspapers. No exact closing date was found for No. 1, which had only \"former miners\" by January 1962. A 2010 USGS report, citing Reed and others (1987), gives 1966 instead. NO BREAKER: Maysville\u0027s coal was prepared at the Glen Burn breaker, so the pin is on the No. 2 Slope.",
-                                            "history":  "An older Maysville colliery was here first: the state inspector\u0027s 1874 report already describes it as old and standing full of water. The later slopes were a new mine. In 1941 the Susquehanna Collieries Co. bought 397 acres between Maysville and Kulpmont and began sinking No. 1 Slope just south of the Shamokin to Mount Carmel highway. The slopes opened in 1942, and No. 2 was started in 1943. No. 1 had a steel tipple, an engine house with electric hoists and a machine and repair shop. By October 1943 it was more than 1,000 feet deep and sent 40 to 60 railroad cars of coal a day to Glen Burn. The Maysville slopes worked the Orchard and neighboring veins on the north side of the Shamokin basin at Ranshaw, in Coal Township, as part of the Susquehanna Collieries group around the Glen Burn breaker. Maysville had no breaker of its own: in the Glen Burn era the breaker there handled about a million tons a year \"coming from the mines on site as well as the Maysville Slopes.\" Company and state maps show the Maysville No. 2 Slope on the north bank of Quaker Run east of Ranshaw. The state accident registers list Maysville No. 1 and No. 2 under the Susquehanna Collieries Co. from 1945 to 1959. State Department of Health dust surveys in October and November 1959 found Maysville No. 1 with 174 employees, pumping about a million gallons of water a day, and Maysville No. 2 with 100 employees working on five levels, both under the Susquehanna Collieries Co. with William H. Moore as general superintendent. A shutdown announced on May 13, 1960 idled both slopes until August 1. No. 2 closed in the summer of 1961; by January 1962 the Gap Anthracite Co. said talks to reopen it had ended without a deal and equipment was being moved to Glen Burn. In July 1965 a newspaper said No. 1 had been idle \"for a number of years.\" A 2010 U.S. Geological Survey report gives a later date, calling Maysville the last underground mine to close in its Western Middle field study area, in 1966. A mine fire here was being fought with trenches and a large open pit in 1988 and 1989. The flooded workings now drain through the Maysville borehole at Ranshaw.",
+                                            "year_closed":  1966,
+                                            "status":  "The buildings at No. 1 are gone. Old mine entrances and workings here are dangerous: stay out. The flooded workings drain through the Maysville borehole at Ranshaw.",
+                                            "confidence":  "Good. The opening (1942), the 1961 shutdown, the reopening by June 1963 and the closing by March 16, 1966 all come from the local newspapers, and a 2010 USGS report also gives 1966. The exact last day was not found. NO BREAKER: Maysville\u0027s coal was prepared at the Glen Burn breaker, so the pin marks the old shop and bath house at No. 1 Slope.",
+                                            "history":  "An older Maysville colliery was here first: the state inspector\u0027s 1874 report already describes it as old and standing full of water. The later slopes were a new mine. In 1941 the Susquehanna Collieries Co. bought 397 acres between Maysville and Kulpmont and began sinking No. 1 Slope just south of the Shamokin to Mount Carmel highway. The slopes opened in 1942, and No. 2 was started in 1943. No. 1 had a steel tipple, an engine house with electric hoists and a machine and repair shop. By October 1943 it was more than 1,000 feet deep and sent 40 to 60 railroad cars of coal a day to Glen Burn. The Maysville slopes worked the Orchard and neighboring veins on the north side of the Shamokin basin at Ranshaw, in Coal Township, as part of the Susquehanna Collieries group around the Glen Burn breaker. Maysville had no breaker of its own: in the Glen Burn era the breaker there handled about a million tons a year \"coming from the mines on site as well as the Maysville Slopes.\" The state accident registers list Maysville No. 1 and No. 2 under the Susquehanna Collieries Co. from 1945 to 1959. State Department of Health dust surveys in October and November 1959 found Maysville No. 1 with 174 employees, pumping about a million gallons of water a day, and Maysville No. 2 with 100 employees working on five levels, both under the Susquehanna Collieries Co. with William H. Moore as general superintendent. A shutdown announced on May 13, 1960 idled both slopes until August 1. No. 1 closed on April 21, 1961, and about 125 men were laid off. No. 2 followed on July 28, 1961. By January 1962 the Gap Anthracite Co. said talks to reopen No. 2 had ended without a deal and equipment was being moved to Glen Burn. The slope did reopen: the Bar-B Mining Co. advertised for No. 2 workers in May 1963, and in June the paper called the slope reopened. In April 1964 it had 50 men, with coal going to the Glen Burn breaker, and the Glen Burn superintendent planned to hire more. No. 1 stayed idle. On February 21, 1966 a Glen Burn machinist foreman, Francis M. Moore, died of a heart attack while working at the slope. By March 16, 1966 the slope had closed and its pumps had been taken out. A 2010 U.S. Geological Survey report calls Maysville the last underground mine to close in its Western Middle field study area, in 1966. A mine fire here was being fought with trenches and a large open pit in 1988 and 1989. The flooded workings now drain through the Maysville borehole at Ranshaw.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -4419,7 +4439,7 @@
                                                                 "url":  "https://www.pa.gov/agencies/phmc/pa-state-archives"
                                                             },
                                                             {
-                                                                "title":  "PA Mine Map Atlas, BMSA_3204-001_A and BMSA_3172-001 (Maysville No. 2 Slope)",
+                                                                "title":  "PA Mine Map Atlas, BMSA_3340-001, Maysville Colliery No. 1 \u0026 2 Slopes, March 17, 1959",
                                                                 "url":  "https://www.minemaps.psu.edu/"
                                                             },
                                                             {
@@ -4459,11 +4479,35 @@
                                                                 "url":  "https://www.newspapers.com/image/355572474/"
                                                             },
                                                             {
+                                                                "title":  "Shamokin News-Dispatch, Aug. 1, 1961, p. 1, \"Colliery Official Explains Closing Of Maysville No. 2\"",
+                                                                "url":  "https://www.newspapers.com/image/96157237/"
+                                                            },
+                                                            {
+                                                                "title":  "Shamokin News-Dispatch, May 20, 1963, p. 18 (Bar-B Mining Co. hiring at No. 2 Slope)",
+                                                                "url":  "https://www.newspapers.com/image/355557688/"
+                                                            },
+                                                            {
+                                                                "title":  "Shamokin News-Dispatch, June 14, 1963, p. 1 (the slope reopened)",
+                                                                "url":  "https://www.newspapers.com/image/355563660/"
+                                                            },
+                                                            {
+                                                                "title":  "Shamokin News-Dispatch, April 7, 1964, p. 3, \"Maysville Slope Work Expanded\"",
+                                                                "url":  "https://www.newspapers.com/image/355587943/"
+                                                            },
+                                                            {
+                                                                "title":  "Shamokin News-Dispatch, Feb. 21, 1966, p. 2 (Francis M. Moore obituary)",
+                                                                "url":  "https://www.newspapers.com/image/355573522/"
+                                                            },
+                                                            {
+                                                                "title":  "Shamokin News-Dispatch, March 16, 1966, p. 4, \"Ranshaw Group Plans Egg Hunt\" (the slope closed and pumps removed)",
+                                                                "url":  "https://www.newspapers.com/image/356208524/"
+                                                            },
+                                                            {
                                                                 "title":  "The Evening News, Harrisburg, Oct. 26, 1988, p. 13, \"Mine fire fuels surface dispute\"",
                                                                 "url":  "https://www.newspapers.com/image/1092506283/"
                                                             }
                                                         ],
-                                            "location_note":  "NO BREAKER: Maysville\u0027s coal went to the Glen Burn breaker. Pin is on the mouth of the No. 2 Slope, labeled on BMSA_3352-001; BMSA_3476-001 puts the same mouth within 10 m, and the 1969 USGS Shamokin map shows a shaft symbol and a building there. The earlier pin was on the underground end of the slope. Accuracy about 20 m; located on sheets from the PA Mine Map Atlas (minemaps.psu.edu). Not field-verified. Checked December 2026. Moved in December 2026 from 40.7850, -76.50555."
+                                            "location_note":  "NO BREAKER: Maysville\u0027s coal went to the Glen Burn breaker. Pin is on the old shop and bath house at No. 1 Slope, named on the March 17, 1959 mine map BMSA_3340-001. The building\u0027s place on that map matches state aerial images, taken while it still stood, within about 5 m. It was gone by 2008. The position of No. 2 Slope is left out for safety. Not field-verified. Moved in December 2026."
                                         }
                      },
                      {
@@ -15364,6 +15408,125 @@
                                  }
                              ],
                              "location_note": "Pin is on the coal plant seen on the June 8, 1959 aerial photograph (PennPilot, frame AQO-3W-38), matched to today\u0027s imagery. Accuracy about 50 m. No map labels it; it was chosen because it fits the newspaper descriptions. Not field-verified."
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.6205,
+                                 41.47
+                             ]
+                         },
+                         "properties": {
+                             "id": "loyalsock-colliery-monahan",
+                             "name": "Loyalsock Colliery (Monahan)",
+                             "other_names": [
+                                 "Monahan mine",
+                                 "Monahan Coal Company mine"
+                             ],
+                             "type": "colliery",
+                             "field": "Loyalsock coal area, Sullivan County (outside the four main fields)",
+                             "county": "Sullivan County",
+                             "nearest_town": "Forksville (Forks Township)",
+                             "operator": "Monahan Coal Co. (organized November 1931)",
+                             "operators": [
+                                 "Monahan Coal Company"
+                             ],
+                             "years_active": "c. 1932–1948",
+                             "year_opened": 1932,
+                             "year_closed": 1948,
+                             "status": "Closed. The land was reshaped and replanted in the 1950s, leaving little to see. Old openings remain on the hills nearby: stay out.",
+                             "status_tags": [
+                                 "reclaimed"
+                             ],
+                             "history": "The Monahan Coal Company, organized in November 1931 with William A. Monahan as president, mined on Scar Run west of Forksville and sold its coal in Rochester, New York, as the Loyal Sock Coal Company. A booklet of about 1933 claimed about 150 men and 250 tons a day, but the state counted 67 workers that year. Output peaked at 32,742 tons in 1934 and fell to 906 tons in 1948, the last year listed, for a total of about 234,000 tons (added up from the yearly tables). On April 5, 1933, a fall of roof trapped miner Frank Subuticneec, 37, and he died; newspapers also spell his name Subotocanic and Subuticines. Coal had been dug on these hills long before. The Mercur mine, southwest of Forksville, is on the 1872 county map and sold coal to nearby towns. From about 1912 the Loyalsock Coal Mining Company worked a mine and breaker near Forksville, and it went bankrupt in 1928. The Thornton Coal Company mined 1,651 tons at a Loyalsock Colliery in 1918. These were likely the same coal on the same hill, but no source says that one mine became the other. In 1950 waste from the Monahan site was reported washing into Loyalsock Creek. KIND OF COAL: the 1880 state survey called the Forksville coal semi-anthracite, and the modern state map shows the hill as low-volatile bituminous. The state counted this mine with its anthracite mines.",
+                             "confidence": "Good on the company, the yearly output for 1932 to 1945 (state reports) and the 1933 death. The 1946 to 1948 figures come from a later copy of the state tables. The pin is approximate, and the exact site of the mine and breaker is not known. The three pictures do not name the company.",
+                             "photos": [
+                                 {
+                                     "url": "photos/forksville-coal-breaker-postcard.webp",
+                                     "caption": "\"Coal Breaker. Forksville, Pa.\" (caption written on the picture). Undated. It does not name the company, so it may show the Monahan breaker, the earlier Loyalsock Coal Mining Company breaker or another one nearby.",
+                                     "credit": "Photo postcard. Original source unknown."
+                                 },
+                                 {
+                                     "url": "photos/possible-forksville-breaker-roadside.webp",
+                                     "caption": "A small wooden breaker beside a road, said to be at Forksville, not proven. The company is not known, and the sign on the breaker is too blurred to read.",
+                                     "credit": "Copied from a printed page. Original source unknown."
+                                 },
+                                 {
+                                     "url": "photos/possible-forksville-miners-group.webp",
+                                     "caption": "Miners with a mule and a small steam locomotive, said to be at Forksville, not proven. The mine is not named. Names written on the print, as best they can be read: Harry Snell, Louis Pauterbaugh, Dawson Snell, August Seranzo, Bernard Sampson, Frank Harnacker (?), Hartly Jillson, Ray Bound, Geo. Smith, Norel Williams, Art Epler, Clain McCarty, Fred Faucett, Geo. Morter, Will Reed, Morcy (?), Howard Bennett, Francis Rinker and Nelson Hall.",
+                                     "credit": "Photograph print. Original source unknown."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "Endless Mountains booklet, about 1933 (Monahan Coal Company), Sullivan County Historical Society",
+                                     "url": "https://sullivan.pagenweb.org/SullivanCountyHistoricalSociety/Endless.htm"
+                                 },
+                                 {
+                                     "title": "Four photos of the Monahan mine, 1933 (all rights reserved; view on the Sullivan County site)",
+                                     "url": "https://sullivan.pagenweb.org/images/MonahanCoalCo.jpg"
+                                 },
+                                 {
+                                     "title": "Pennsylvania Department of Mines, Anthracite Division reports, 1931-1945 (1933 table: 30,503 tons, 67 workers, 1 death)",
+                                     "url": "https://archive.org/details/paanthdvrpts193145_images/page/n70"
+                                 },
+                                 {
+                                     "title": "Pennsylvania Department of Mines, Anthracite Division reports, 1931-1945 (1934 table: 32,742 tons)",
+                                     "url": "https://archive.org/details/paanthdvrpts193145_images/page/n99"
+                                 },
+                                 {
+                                     "title": "Northern Field, Monahan Coal Co. (yearly output to 1948)",
+                                     "url": "https://www.northernfield.info/companyReport.php?cname=Monahan%20Coal%20Co.\u0026cid=91557\u0026cpage=other"
+                                 },
+                                 {
+                                     "title": "Pennsylvania State Archives, RG-45 anthracite accident register, 1933–1972, letter S",
+                                     "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r45_MineAccidentRegisters/SsAnthracite1933_1972.pdf"
+                                 },
+                                 {
+                                     "title": "Altoona Tribune, April 7, 1933, p. 1, \"Dies of Suffocation\"",
+                                     "url": "https://www.newspapers.com/image/55513903/"
+                                 },
+                                 {
+                                     "title": "The Evening News, Harrisburg, April 6, 1933, p. 1 (rescue at the Monahan mine)",
+                                     "url": "https://www.newspapers.com/image/58935907/"
+                                 },
+                                 {
+                                     "title": "Sullivan County Conservation District slides, 2009 (Monahan Coal Company on Scar Run)",
+                                     "url": "https://www.slideshare.net/slideshow/sullivan-county-meaningful-watershed-education-experience/238374306"
+                                 },
+                                 {
+                                     "title": "Operation Scarlift, Loyalsock Creek study, Section IV, p. 20 (1930s mining and 1950s reclamation)",
+                                     "url": "http://amrclearinghouse.org/Sub/SCARLIFTReports/Loyalsock/Section%20IV.pdf"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Report G2, Lycoming and Sullivan Counties, 1880, pp. 216-218",
+                                     "url": "https://archive.org/details/geologyoflycomin00sher"
+                                 },
+                                 {
+                                     "title": "Topographical map of Sullivan County, 1872 (Lippincott \u0026 Mercur coal mine)",
+                                     "url": "https://commons.wikimedia.org/wiki/File:Topographical_map_of_Sullivan_Co.,_Pennsylvania_-_from_recent_and_actual_surveys_and_records_LOC_2012592184.jpg"
+                                 },
+                                 {
+                                     "title": "Report of the Department of Mines of Pennsylvania, 1918, Part I, p. 72 (Thornton Coal Co., Loyalsock)",
+                                     "url": "https://archive.org/details/reportofdepartme191801penn/page/n77"
+                                 },
+                                 {
+                                     "title": "Scranton Times-Tribune, October 26, 1914, p. 3 (Loyalsock Coal Mining Company drift and breaker)",
+                                     "url": "https://www.newspapers.com/image/533933078/"
+                                 },
+                                 {
+                                     "title": "Canton Sentinel, October 18, 1928, p. 1 (Loyalsock Coal Company bankruptcy)",
+                                     "url": "https://www.newspapers.com/image/297112749/"
+                                 },
+                                 {
+                                     "title": "Daily Gazette and Bulletin, Williamsport, October 26, 1950 (waste from the Monahan site)",
+                                     "url": "https://www.newspapers.com/image/37078665/"
+                                 }
+                             ],
+                             "location_note": "APPROXIMATE. The pin is on Scar Run, about the middle of the stream, because sources place the mine only \"on Scar Run\" or at its head. The mine may have been a mile or so away. The pin is not on any known mine opening. Stream position from the USGS National Hydrography Dataset. Not field-verified."
                          }
                      }
                  ]

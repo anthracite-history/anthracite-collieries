@@ -189,7 +189,7 @@
       var ph = pick(list.map(function (x) { return typeof x === 'string' ? { url: x } : x; }).filter(function (x) {
         var cap = String((x && x.caption) || '');
         return x && x.url && !/["“”]/.test(cap) && cap.toLowerCase().indexOf(first) === -1 &&
-          !/engraving|lithograph|aerial|warning|notice/i.test(cap);
+          !/engraving|lithograph|aerial|overhead|warning|notice|not proven/i.test(cap);
       }));
       if (!ph || sites.length < 4) return;
       var cap = String(ph.caption || '');
@@ -212,7 +212,7 @@
   var TOWNS = [
     ['Trevorton', 40.7812, -76.6730], ['Shamokin', 40.7890, -76.5588], ['Kulpmont', 40.7934, -76.4730],
     ['Mount Carmel', 40.7970, -76.4119], ['Centralia', 40.8040, -76.3405], ['Ashland', 40.7815, -76.3460],
-    ['Shenandoah', 40.8201, -76.2008], ['Mahanoy City', 40.8126, -76.1416]
+    ['Shenandoah', 40.8201, -76.2008], ['Mahanoy City', 40.8126, -76.1416], ['Forksville', 41.4870, -76.6022]
   ];
 
   // A window about 26 km across around the marked site (shifted a little at random, so the answer

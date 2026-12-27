@@ -4358,7 +4358,8 @@
                                                             ],
                                             "type":  "colliery",
                                             "operators":  [
-                                                              "Susquehanna Collieries Company"
+                                                              "Susquehanna Collieries Company",
+                                                              "Gap Anthracite Company"
                                                           ],
                                             "status_tags":  [
                                                                 "nothing remains"
@@ -4394,13 +4395,13 @@
                                                                "credit":  "The Kiwanis Magazine, vol. 31 no. 5, May 1946, p. 34 (\"Short Shots\"). Via Internet Archive (https://archive.org/details/sim_kiwanis_1946-05_31_5/page/n35). Photographer not named; copyright status not confirmed (1946 magazine, likely not renewed)."
                                                            }
                                                        ],
-                                            "operator":  "Susquehanna Collieries Co. (at least 1945–1959)",
-                                            "years_active":  "Opening year not found – 1966",
-                                            "year_opened":  1874,
-                                            "year_closed":  1966,
+                                            "operator":  "Susquehanna Collieries Co. (1942 to about 1961); Gap Anthracite Co. (No. 2 Slope, by July 1961)",
+                                            "years_active":  "1942 – 1961",
+                                            "year_opened":  1942,
+                                            "year_closed":  1961,
                                             "status":  "Slopes sealed; the Maysville workings now drain through the Maysville mine borehole at Ranshaw",
-                                            "confidence":  "Medium. NO BREAKER: Maysville\u0027s coal was prepared at the Glen Burn breaker, so the pin is on the No. 2 Slope. Closing year (1966) from the USGS, citing Reed and others (1987); opening year not found.",
-                                            "history":  "The Maysville slopes worked the Orchard and neighboring veins on the north side of the Shamokin basin at Ranshaw, in Coal Township, as part of the Susquehanna Collieries group around the Glen Burn breaker. Maysville had no breaker of its own: in the Glen Burn era the breaker there handled about a million tons a year \"coming from the mines on site as well as the Maysville Slopes.\" Company and state maps show the Maysville No. 2 Slope on the north bank of Quaker Run east of Ranshaw. The state accident registers list Maysville No. 1 and No. 2 under the Susquehanna Collieries Co. from 1945 to 1959. According to a 2010 U.S. Geological Survey report, the Maysville Mine was the last underground mine to close in the Western Middle field study area, in 1966; its flooded workings now feed the Maysville mine-pool borehole at Ranshaw. State Department of Health dust surveys in October and November 1959 found Maysville No. 1 with 174 employees, pumping about a million gallons of water a day, and Maysville No. 2 with 100 employees working on five levels, both under the Susquehanna Collieries Co. with William H. Moore as general superintendent.",
+                                            "confidence":  "Mixed. Good on the opening (1942) and on the closing of No. 2 (summer 1961), both from the Shamokin and Sunbury newspapers. No exact closing date was found for No. 1, which had only \"former miners\" by January 1962. A 2010 USGS report, citing Reed and others (1987), gives 1966 instead. NO BREAKER: Maysville\u0027s coal was prepared at the Glen Burn breaker, so the pin is on the No. 2 Slope.",
+                                            "history":  "An older Maysville colliery was here first: the state inspector\u0027s 1874 report already describes it as old and standing full of water. The later slopes were a new mine. In 1941 the Susquehanna Collieries Co. bought 397 acres between Maysville and Kulpmont and began sinking No. 1 Slope just south of the Shamokin to Mount Carmel highway. The slopes opened in 1942, and No. 2 was started in 1943. No. 1 had a steel tipple, an engine house with electric hoists and a machine and repair shop. By October 1943 it was more than 1,000 feet deep and sent 40 to 60 railroad cars of coal a day to Glen Burn. The Maysville slopes worked the Orchard and neighboring veins on the north side of the Shamokin basin at Ranshaw, in Coal Township, as part of the Susquehanna Collieries group around the Glen Burn breaker. Maysville had no breaker of its own: in the Glen Burn era the breaker there handled about a million tons a year \"coming from the mines on site as well as the Maysville Slopes.\" Company and state maps show the Maysville No. 2 Slope on the north bank of Quaker Run east of Ranshaw. The state accident registers list Maysville No. 1 and No. 2 under the Susquehanna Collieries Co. from 1945 to 1959. State Department of Health dust surveys in October and November 1959 found Maysville No. 1 with 174 employees, pumping about a million gallons of water a day, and Maysville No. 2 with 100 employees working on five levels, both under the Susquehanna Collieries Co. with William H. Moore as general superintendent. A shutdown announced on May 13, 1960 idled both slopes until August 1. No. 2 closed in the summer of 1961; by January 1962 the Gap Anthracite Co. said talks to reopen it had ended without a deal and equipment was being moved to Glen Burn. In July 1965 a newspaper said No. 1 had been idle \"for a number of years.\" A 2010 U.S. Geological Survey report gives a later date, calling Maysville the last underground mine to close in its Western Middle field study area, in 1966. A mine fire here was being fought with trenches and a large open pit in 1988 and 1989. The flooded workings now drain through the Maysville borehole at Ranshaw.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -4424,11 +4425,45 @@
                                                             {
                                                                 "title":  "Pennsylvania State Archives, RG-43, Coal Industry Environmental Studies, Roll 7751: Department of Health dust surveys (1958-60) and plant information cards (1964), PA Digital Archives",
                                                                 "url":  "https://oa-psa.libnova.com/view/2181915"
+                                                            },
+                                                            {
+                                                                "title":  "Coal Age, July 1941 (land purchase between Maysville and Kulpmont)",
+                                                                "url":  "https://archive.org/details/sim_coal-age_1941-07_46_7"
+                                                            },
+                                                            {
+                                                                "title":  "Shamokin News-Dispatch, Nov. 10, 1941, p. 1, \"Mine Company Erects Tipple\"",
+                                                                "url":  "https://www.newspapers.com/image/263623535/"
+                                                            },
+                                                            {
+                                                                "title":  "Shamokin News-Dispatch, July 3, 1942, p. 1, \"Headway Made in Operation at Maysville\"",
+                                                                "url":  "https://www.newspapers.com/image/96969065/"
+                                                            },
+                                                            {
+                                                                "title":  "Shamokin News-Dispatch, Oct. 23, 1943, p. 1, \"Susquehanna Tapping Large Coal Deposits\"",
+                                                                "url":  "https://www.newspapers.com/image/96202652/"
+                                                            },
+                                                            {
+                                                                "title":  "Shamokin News-Dispatch, June 26, 1964, p. 53 (Glen Burn history: opening of the slopes and the 1960 shutdown)",
+                                                                "url":  "https://www.newspapers.com/image/355556592/"
+                                                            },
+                                                            {
+                                                                "title":  "The Daily Item, Jan. 4, 1962, p. 5, \"Maysville No. 2 Mine May Be Opened Again\"",
+                                                                "url":  "https://www.newspapers.com/image/512571249/"
+                                                            },
+                                                            {
+                                                                "title":  "Shamokin News-Dispatch, Jan. 24, 1962, p. 1, \"Future of Maysville Slope Still Uncertain\"",
+                                                                "url":  "https://www.newspapers.com/image/355591239/"
+                                                            },
+                                                            {
+                                                                "title":  "Shamokin News-Dispatch, July 20, 1965, p. 1 (No. 1 Slope idle for a number of years)",
+                                                                "url":  "https://www.newspapers.com/image/355572474/"
+                                                            },
+                                                            {
+                                                                "title":  "The Evening News, Harrisburg, Oct. 26, 1988, p. 13, \"Mine fire fuels surface dispute\"",
+                                                                "url":  "https://www.newspapers.com/image/1092506283/"
                                                             }
                                                         ],
-                                            "location_note":  "NO BREAKER: Maysville\u0027s coal went to the Glen Burn breaker. Pin is on the mouth of the No. 2 Slope, labeled on BMSA_3352-001; BMSA_3476-001 puts the same mouth within 10 m, and the 1969 USGS Shamokin map shows a shaft symbol and a building there. The earlier pin was on the underground end of the slope. Accuracy about 20 m; located on sheets from the PA Mine Map Atlas (minemaps.psu.edu). Not field-verified. Checked December 2026. Moved in December 2026 from 40.7850, -76.50555.",
-                                            "opened_estimated":  true,
-                                            "opened_estimate_note":  "The 1874 inspector\u0027s report already describes the Maysville colliery as old and standing full of water, so it opened before then; the year shown is that first mention."
+                                            "location_note":  "NO BREAKER: Maysville\u0027s coal went to the Glen Burn breaker. Pin is on the mouth of the No. 2 Slope, labeled on BMSA_3352-001; BMSA_3476-001 puts the same mouth within 10 m, and the 1969 USGS Shamokin map shows a shaft symbol and a building there. The earlier pin was on the underground end of the slope. Accuracy about 20 m; located on sheets from the PA Mine Map Atlas (minemaps.psu.edu). Not field-verified. Checked December 2026. Moved in December 2026 from 40.7850, -76.50555."
                                         }
                      },
                      {

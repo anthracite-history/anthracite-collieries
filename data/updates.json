@@ -1,6 +1,16 @@
 {
   "updates": [
     {
+      "date": "2026-12-26T23:19:02-05:00",
+      "title": "Maysville history and dates corrected",
+      "items": [
+        {
+          "text": "Maysville now shows 1942 to 1961, from the local newspapers, with the story of how the slopes were opened and closed.",
+          "link": "index.html#maysville-colliery"
+        }
+      ]
+    },
+    {
       "date": "2026-12-26T19:03:21-05:00",
       "title": "46 new pictures",
       "items": [

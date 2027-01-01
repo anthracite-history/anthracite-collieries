@@ -1965,6 +1965,10 @@
                                                             {
                                                                 "id":  "sayre-colliery",
                                                                 "note":  "Also a Lehigh Valley Coal Company colliery."
+                                                            },
+                                                            {
+                                                                "id":  "diamond-breaker-atlas",
+                                                                "note":  "A separate, later breaker about 170 meters from the Sioux No. 1 slope."
                                                             }
                                                         ],
                                             "field":  "Western Middle",
@@ -1989,7 +1993,7 @@
                                                            },
                                                            {
                                                                "url":  "photos/sioux-coal-plant-aerial-1950.webp",
-                                                               "caption":  "A coal plant near Sioux No. 1 from overhead, August 14, 1950. The light-roofed building at upper left, probably a small breaker or washery, stood about 170 meters from the old slope. It is not in the 1939 aerial. Its name and owner have not been found.",
+                                                               "caption":  "A coal plant near Sioux No. 1 from overhead, August 14, 1950. The light-roofed building at upper left is the Diamond Breaker, about 170 meters from the old slope. It is not in the 1939 aerial, and it was not part of the Sioux.",
                                                                "credit":  "U.S. Department of Agriculture aerial photograph, August 14, 1950, frame AQO-3F-128 (detail). Penn Pilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1950/northumberland_1950/northumberland_1950_photos_tif/northumberland_081450_aqo_3f_128.tif.zip). Public domain."
                                                            },
                                                            {
@@ -2005,7 +2009,7 @@
                                             "closed_estimated":  true,
                                             "closed_estimate_note":  "Estimated c. 1930 for the end of deep mining. The Lehigh Valley Coal Company closed its deep mining operations across the Western Middle Field around 1930, as Depression-era coal prices fell (the same shutdown ended deep mining at its Sayre Colliery). Sioux was a Lehigh Valley colliery and its No. 1 colliery was listed as abandoned in 1928. The colliery is called \"old\" in January 1937. No record names Sioux\u0027s own closing date. Later strip and reclamation work is not counted here.",
                                             "status":  "Sioux No. 1 abandoned by 1928; stripping announced in January 1937 by the Stevens Coal Co. (coal to be prepared at the new Cameron breaker and the Trout Run washery), and more stripping from May 1941; reworked again in modern times as a surface/reclamation operation",
-                                            "history":  "The Sioux is the last of five names for one colliery on Henry Saylor\u0027s land near Atlas and Mount Carmel. Schwenk \u0026 Company started it in 1870 as the Caledonia and soon renamed it the Black Diamond. Its breaker burned in March 1873, and a new one was shipping coal by September, when 70 men and boys worked there. The lease of Schwenk, Robertson \u0026 Company ran out in December 1885 and the colliery stood idle for a time. Llewellyn, Nagle \u0026 Company leased it in 1888 and built a new breaker, and it mined 54,224 tons with 296 workers in 1889. In January 1890 Major E. J. Phillips bought control and the mine became the Ferndale. The 1895 state report names the \"Girard colliery, formerly Ferndale,\" with the old breaker torn down and a new one put up. In 1897 the Girard mined 82,367 tons with 340 workers from the No. 8 and No. 9 veins. By 1901 the Lehigh Valley Coal Company had taken over the property and renamed it the Sioux Colliery; contemporary 1901 newspaper coverage describes Lehigh Valley making extensive improvements after taking hold of it — new monkey rollers, a steam line, and a water line installed in one report, and a new hoisting rope placed in the South slope in another, which also states plainly that \"the Sioux\" colliery \"is what was formerly the Girard colliery.\" The state mine reports for 1903 and 1904 list the Sioux under the Seneca Coal Company instead, with 106,083 tons mined in 1903; the 1905 report lists it under Lehigh Valley. In November 1903 the No. 8 and No. 9 veins on the north slope were on fire. Slush had been pumped in for most of a year, and the officials planned a concrete barrier to stop the fire. On the morning of June 27, 1905, in a high wind, the breaker burned to the ground in under an hour, idling about 400 to 450 men and boys. The cause was not known. The company had already planned to give it up for the new breaker at Sayre, and it was not rebuilt. The Daily News called it the third breaker lost to fire on the site, and said the first was built about 1853 and burned in 1868. That was written from memory, and it does not agree with the 1870 start given above. From 1906 coal from the Sioux No. 1 and No. 3 mines was hauled overland by two locomotives to the Lehigh Valley\u0027s new Sayre breaker, and in 1913 a power line from Sayre brought electricity for haulage at the No. 3 slope. Tunnels were driven between the Holmes, Mammoth, Seven Foot and Buck Mountain veins through 1918, the year a fire broke out in Sioux No. 1 and an open cut was started at the No. 9 slope to cut it off. A 1928 state study of culm banks marks Sioux No. 1 as abandoned, with its breaker gone and an old bank of 2,000,000 tons that had never been worked. On January 16, 1937, a Shamokin News-Dispatch article, \"Huge Stripping To Start Monday,\" described the Stevens Coal Company clearing culm banks near Exchange (coal prepared at the Trout Run Washery in Tharptown) ahead of large-scale stripping meant to reopen portions of the old Black Diamond and Sioux Collieries, with coal to be prepared at the new Cameron breaker and the Trout Run operation; Superintendent George Jones expected a peak workforce of 800. The Mount Carmel Item said the same day that the work would reach the No. 8 and No. 9 veins, and that an old mine fire was still burning on the north part of the hill. A second stripping job began at the old Sioux workings in May 1941, with two steam shovels, under C. D. Steiner of Shamokin. A coal plant stood about 170 meters from the No. 1 slope in 1950 and 1959 aerial photos; its name and owner have not been found. No source found yet gives a final closing date. A \"Sioux Mine\" operated by Black Diamond Mining Inc. (PA DEP permit 49990201) appears in 2009 Northumberland County anthracite refuse records — 124.8 surface acres, 55,058 tons produced that year, 4 employees — and its operator name closely echoes the colliery\u0027s old Black Diamond name, suggesting continuity of the ground being reworked into the 21st century, though this isn\u0027t confirmed.",
+                                            "history":  "The Sioux is the last of five names for one colliery on Henry Saylor\u0027s land near Atlas and Mount Carmel. Schwenk \u0026 Company started it in 1870 as the Caledonia and soon renamed it the Black Diamond. Its breaker burned in March 1873, and a new one was shipping coal by September, when 70 men and boys worked there. The lease of Schwenk, Robertson \u0026 Company ran out in December 1885 and the colliery stood idle for a time. Llewellyn, Nagle \u0026 Company leased it in 1888 and built a new breaker, and it mined 54,224 tons with 296 workers in 1889. In January 1890 Major E. J. Phillips bought control and the mine became the Ferndale. The 1895 state report names the \"Girard colliery, formerly Ferndale,\" with the old breaker torn down and a new one put up. In 1897 the Girard mined 82,367 tons with 340 workers from the No. 8 and No. 9 veins. By 1901 the Lehigh Valley Coal Company had taken over the property and renamed it the Sioux Colliery; contemporary 1901 newspaper coverage describes Lehigh Valley making extensive improvements after taking hold of it — new monkey rollers, a steam line, and a water line installed in one report, and a new hoisting rope placed in the South slope in another, which also states plainly that \"the Sioux\" colliery \"is what was formerly the Girard colliery.\" The state mine reports for 1903 and 1904 list the Sioux under the Seneca Coal Company instead, with 106,083 tons mined in 1903; the 1905 report lists it under Lehigh Valley. In November 1903 the No. 8 and No. 9 veins on the north slope were on fire. Slush had been pumped in for most of a year, and the officials planned a concrete barrier to stop the fire. On the morning of June 27, 1905, in a high wind, the breaker burned to the ground in under an hour, idling about 400 to 450 men and boys. The cause was not known. The company had already planned to give it up for the new breaker at Sayre, and it was not rebuilt. The Daily News called it the third breaker lost to fire on the site, and said the first was built about 1853 and burned in 1868. That was written from memory, and it does not agree with the 1870 start given above. From 1906 coal from the Sioux No. 1 and No. 3 mines was hauled overland by two locomotives to the Lehigh Valley\u0027s new Sayre breaker, and in 1913 a power line from Sayre brought electricity for haulage at the No. 3 slope. Tunnels were driven between the Holmes, Mammoth, Seven Foot and Buck Mountain veins through 1918, the year a fire broke out in Sioux No. 1 and an open cut was started at the No. 9 slope to cut it off. A 1928 state study of culm banks marks Sioux No. 1 as abandoned, with its breaker gone and an old bank of 2,000,000 tons that had never been worked. On January 16, 1937, a Shamokin News-Dispatch article, \"Huge Stripping To Start Monday,\" described the Stevens Coal Company clearing culm banks near Exchange (coal prepared at the Trout Run Washery in Tharptown) ahead of large-scale stripping meant to reopen portions of the old Black Diamond and Sioux Collieries, with coal to be prepared at the new Cameron breaker and the Trout Run operation; Superintendent George Jones expected a peak workforce of 800. The Mount Carmel Item said the same day that the work would reach the No. 8 and No. 9 veins, and that an old mine fire was still burning on the north part of the hill. A second stripping job began at the old Sioux workings in May 1941, with two steam shovels, under C. D. Steiner of Shamokin. The coal plant about 170 meters from the No. 1 slope in 1950 and 1959 aerial photos was the Diamond Breaker of the Diamond Coal Company, which has its own page. No source found yet gives a final closing date. A \"Sioux Mine\" operated by Black Diamond Mining Inc. (PA DEP permit 49990201) appears in 2009 Northumberland County anthracite refuse records — 124.8 surface acres, 55,058 tons produced that year, 4 employees — and its operator name closely echoes the colliery\u0027s old Black Diamond name, suggesting continuity of the ground being reworked into the 21st century, though this isn\u0027t confirmed.",
                                             "confidence":  "Medium. The Girard-to-Sioux renaming and Lehigh Valley operation (1901), and the January 1937 stripping tied to the Cameron breaker, are directly stated in primary newspaper clippings — good contemporary evidence, though no corroborating published source (Wikipedia, Lykens Valley, coalcampusa, USGS) was found for the Sioux years. The 1870 opening and the earlier names come from Bell\u0027s 1891 county history and the state mine reports, added Dec 2026; the state\u0027s 1886 survey puts the Black Diamond breaker within about 75 m of the Sioux No. 1 slope. The final closing date is still not established; the stripping article is now dated from the newspaper page itself (January 16, 1937). Coordinates supplied by Tom; the identically-named \"Girard Colliery\" findable online is a different, unrelated site near Girardville in Schuylkill County and should not be confused with this one.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
@@ -9784,6 +9788,92 @@
                              "coordinates": [
                                  -76.4563,
                                  40.78353
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "diamond-breaker-atlas",
+                             "name": "Diamond Breaker",
+                             "other_names": [
+                                 "Diamond Coal Company breaker"
+                             ],
+                             "type": "breaker",
+                             "operators": [
+                                 "Diamond Coal Company",
+                                 "Sun Coal Co."
+                             ],
+                             "related": [
+                                 {
+                                     "id": "sioux-colliery",
+                                     "note": "The breaker stood about 170 meters from the old Sioux No. 1 slope, which had closed years before."
+                                 }
+                             ],
+                             "field": "Western Middle",
+                             "county": "Northumberland County",
+                             "nearest_town": "Atlas, Mount Carmel Township",
+                             "operator": "Diamond Coal Company, Inc.; Sun Coal Co., Inc. (listed from 1968)",
+                             "year_opened": null,
+                             "year_closed": null,
+                             "years_active": "Built between June 1939 and August 1950. Named in state reports from 1951 to 1970. Its closing date has not been found.",
+                             "status": "Last found working in 1970. The building does not show at this spot in the 2024 aerial, where the ground is a coal yard.",
+                             "history": "A coal breaker on the north side of Route 61 at Atlas, close to the old Sioux No. 1 slope. It cleaned coal for many small mines in the Mount Carmel and Shamokin area. It is not in the June 1939 aerial photo and was standing by August 14, 1950. The state report for 1951 names it as the Diamond Coal Company breaker. In September 1951 the company was trucking a coal bank from Coal Township to Atlas, and it went to court over a street barricade in Shamokin. Joseph F. Greco, M.D., and others deeded the land to Diamond Coal Company, Inc. in December 1953. In February 1957 the company sold 24.28 acres on the west side to the C. \u0026 J. Coal Company, a partnership of the Greco family, and a separate flotation plant stood there. A 1959 ad gives the company\u0027s address as Atlas, U.S. Route 122, now Route 61. By June 1959 a large waste bank lay east of the breaker. The Union National Bank of Mount Carmel lent the company $80,000 in February 1966. The loan went into default, and the land and breaker were set for sheriff\u0027s sale on May 28, 1969. The state lists the breaker under Sun Coal Co., Inc. from 1968. In 1970 it worked 301 days with 21 employees, the last year it has been found by name.",
+                             "photos": [
+                                 {
+                                     "url": "photos/diamond-breaker-aerial-1950.webp",
+                                     "caption": "The Diamond Breaker from overhead, August 14, 1950. It is the light-roofed building left of center, with a pond above it. The name comes from matching the company\u0027s 1969 land description to this photo.",
+                                     "credit": "U.S. Department of Agriculture aerial photograph, August 14, 1950, frame AQO-3F-128 (detail). Penn Pilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1950/northumberland_1950/northumberland_1950_photos_tif/northumberland_081450_aqo_3f_128.tif.zip). Public domain."
+                                 },
+                                 {
+                                     "url": "photos/diamond-breaker-aerial-1959.webp",
+                                     "caption": "The breaker from overhead, June 8, 1959. It is left of center, just below the long dark pond. The waste bank fills the right side of the picture.",
+                                     "credit": "U.S. Department of Agriculture aerial photograph, June 8, 1959, frame AQO-2W-25 (detail). Penn Pilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/northumberland_1959/northumberland_1959_photos_jpg_400/northumberland_060859_aqo_2w_25.jpg). Public domain."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "The Daily Item (Sunbury), May 12, 1969, p. 17, \"Sheriff\u0027s Sale\" (Diamond Coal Company land and breaker; C. \u0026 J. Coal Company flotation plant)",
+                                     "url": "https://www.newspapers.com/image/512156602/"
+                                 },
+                                 {
+                                     "title": "The News-Item (Shamokin), April 21, 1969, p. 3, \"Court Will Sell Mt. Carmel, Atlas Mine Properties\"",
+                                     "url": "https://www.newspapers.com/image/269477868/"
+                                 },
+                                 {
+                                     "title": "The Morning Press (Bloomsburg), February 3, 1959, p. 8 (Diamond Coal Co. ad)",
+                                     "url": "https://www.newspapers.com/image/815650098/"
+                                 },
+                                 "The Daily Item (Sunbury), September 18, 1951, p. 4, \"Coal Company Seeks Injunction Against Barricade Of Street\"",
+                                 {
+                                     "title": "Pennsylvania annual report on anthracite, 1951 (coal prepared at the Diamond Coal Co. breaker)",
+                                     "url": "https://www.northernfield.info/Documents/doc01/1951.pdf"
+                                 },
+                                 {
+                                     "title": "Pennsylvania annual report on anthracite, 1957 (list of active breakers)",
+                                     "url": "https://archive.org/details/anthracite58penn"
+                                 },
+                                 {
+                                     "title": "Pennsylvania annual report on anthracite, 1959 (list of active breakers)",
+                                     "url": "https://archive.org/details/anthracite60penn"
+                                 },
+                                 {
+                                     "title": "Pennsylvania annual report on anthracite, 1968 (Diamond Breaker, Sun Coal Co., Inc.)",
+                                     "url": "https://www.northernfield.info/Documents/doc01/1968.pdf"
+                                 },
+                                 {
+                                     "title": "Pennsylvania annual report on anthracite, 1970, p. 86 (Diamond Breaker, Sun Coal Co., Inc.)",
+                                     "url": "https://www.northernfield.info/Documents/doc01/1970.pdf"
+                                 }
+                             ],
+                             "location_note": "Read off the August 1950 aerial, on the breaker building. Accuracy about 30 m. Not field-verified.",
+                             "confidence": "High for the company, the breaker and the site. The name on this building is a match, not a label: the company\u0027s land, drawn from the measured lines in the 1969 sale notice, takes in the building, and no other large coal plant shows there in 1950. Who built it, and who ran it in 1950, have not been found. Two other breakers at Atlas, the Atlas Breaker and the Savitski Breaker, are listed separately by the state."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.4354,
+                                 40.8022
                              ]
                          }
                      },

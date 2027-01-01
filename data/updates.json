@@ -1,6 +1,20 @@
 {
   "updates": [
     {
+      "date": "2027-01-01T11:14:34-05:00",
+      "title": "Diamond Breaker at Atlas identified",
+      "items": [
+        {
+          "text": "The coal plant near the old Sioux Colliery now has a name: the Diamond Breaker, run by the Diamond Coal Company of Atlas. It has its own pin, with 1950 and 1959 aerials.",
+          "link": "index.html#diamond-breaker-atlas"
+        },
+        {
+          "text": "The Sioux Colliery page no longer calls the plant unknown.",
+          "link": "index.html#sioux-colliery"
+        }
+      ]
+    },
+    {
       "date": "2026-12-31T23:30:19-05:00",
       "title": "Closing dates for six collieries",
       "items": [

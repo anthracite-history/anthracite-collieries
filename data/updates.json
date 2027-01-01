@@ -1,6 +1,74 @@
 {
   "updates": [
     {
+      "date": "2027-01-01T18:22:27-05:00",
+      "title": "101 more names, breaker fires dated, and closing years fixed",
+      "items": [
+        {
+          "text": "91 names added for Packer No. 5, with the story of the May 1949 mine fire that killed four men.",
+          "link": "index.html#packer-no-5-colliery"
+        },
+        {
+          "text": "Packer No. 5 closed on April 17, 1959, when water came in from the mines next door.",
+          "link": "index.html#packer-no-5-colliery"
+        },
+        {
+          "text": "Nine names added for Cambridge Colliery, and one moved there from Turkey Run.",
+          "link": "index.html#cambridge-colliery"
+        },
+        {
+          "text": "Frank Subuticneec, killed at the Monahan mine in 1933, is now on the memorial.",
+          "link": "index.html#loyalsock-colliery-monahan"
+        },
+        {
+          "text": "West Shenandoah closed in November 1938, not 1928.",
+          "link": "index.html#west-shenandoah-colliery"
+        },
+        {
+          "text": "Knickerbocker's breaker burned on November 20, 1909.",
+          "link": "index.html#knickerbocker-colliery"
+        },
+        {
+          "text": "North Franklin's breaker burned on January 28, 1931. An air mail pilot flew low to wake the town.",
+          "link": "index.html#north-franklin-1-colliery"
+        },
+        {
+          "text": "Exact fire dates for Midvalley (1893), Enterprise (1895) and Girard Mammoth (1912).",
+          "link": "index.html#midvalley-colliery"
+        },
+        {
+          "text": "Humboldt was first called Ashburton and was working by 1868.",
+          "link": "index.html#humboldt-colliery"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01T17:44:50-05:00",
+      "title": "Two more Atlas breakers found",
+      "items": [
+        {
+          "text": "The Savitski Breaker stood at Forest and Mulberry Streets until fire destroyed it on May 4, 1978. New pin, with a 1959 aerial.",
+          "link": "index.html#savitski-breaker-atlas"
+        },
+        {
+          "text": "The Atlas Breaker stopped work in November 1962. New pin, at its likely spot near Fern and Forest Streets.",
+          "link": "index.html#atlas-breaker"
+        },
+        {
+          "text": "The plant standing in Atlas today is a later building than the Savitski Breaker.",
+          "link": "index.html#molesevich-atlas-breaker"
+        },
+        {
+          "text": "The Diamond Breaker was still on the state's list in 1971.",
+          "link": "index.html#diamond-breaker-atlas"
+        },
+        {
+          "text": "Walter J. Cichoskie, who died in a fall at the Savitski Breaker in 1971, is now on the memorial.",
+          "link": "index.html#savitski-breaker-atlas"
+        }
+      ]
+    },
+    {
       "date": "2027-01-01T11:14:34-05:00",
       "title": "Diamond Breaker at Atlas identified",
       "items": [

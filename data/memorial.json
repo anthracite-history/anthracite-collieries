@@ -23397,6 +23397,16 @@
                        "Married"
                    ],
                    [
+                       "1899-07-24",
+                       "Michael McDonald",
+                       "35",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Explosion of blast",
+                       "R",
+                       "Married, 5 children"
+                   ],
+                   [
                        "1899-07-27",
                        "John Short",
                        "27",
@@ -24797,6 +24807,16 @@
                        "Married"
                    ],
                    [
+                       "1901-01-04",
+                       "Thomas Pesusky",
+                       "55",
+                       "laborer",
+                       "cambridge-colliery",
+                       "Killed by locomotive",
+                       "R",
+                       "Married, 1 child"
+                   ],
+                   [
                        "1901-01-05",
                        "William Truellahey",
                        "18",
@@ -24805,6 +24825,16 @@
                        "Killed by locomotive",
                        "R",
                        "Single"
+                   ],
+                   [
+                       "1901-01-08",
+                       "Peter Oloshepfskie",
+                       "40",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Fell down a chute",
+                       "R",
+                       "Married, 4 children"
                    ],
                    [
                        "1901-01-11",
@@ -25127,6 +25157,16 @@
                        "Single"
                    ],
                    [
+                       "1901-04-17",
+                       "George Gaffney",
+                       "21",
+                       "trackman",
+                       "packer-no-5-colliery",
+                       "Fell down chute",
+                       "R",
+                       "Single"
+                   ],
+                   [
                        "1901-04-19",
                        "Adam Poshinsky",
                        "30",
@@ -25387,6 +25427,16 @@
                        ""
                    ],
                    [
+                       "1901-08-05",
+                       "Jno. Goodulis",
+                       "35",
+                       "",
+                       "packer-no-5-colliery",
+                       "Explosion of gas",
+                       "R",
+                       "Married. Died August 29"
+                   ],
+                   [
                        "1901-08-07",
                        "Matt Rozencranty",
                        "41",
@@ -25435,6 +25485,16 @@
                        "Fall of slate",
                        "R",
                        "Married"
+                   ],
+                   [
+                       "1901-08-28",
+                       "Jno. McIntyre",
+                       "28",
+                       "driver",
+                       "packer-no-5-colliery",
+                       "Killed by cars",
+                       "R",
+                       "Married, 1 child"
                    ],
                    [
                        "1901-08-30",
@@ -25623,6 +25683,16 @@
                        "driver",
                        "reliance-colliery",
                        "Killed by cars",
+                       "R",
+                       "Single"
+                   ],
+                   [
+                       "1901-10-21",
+                       "Joe Roscavage",
+                       "21",
+                       "laborer",
+                       "packer-no-5-colliery",
+                       "Fall of coal",
                        "R",
                        "Single"
                    ],
@@ -26337,6 +26407,36 @@
                        "Married; Listed at the Cameron Colliery"
                    ],
                    [
+                       "1902-05-14",
+                       "Jno. McMichael",
+                       "25",
+                       "fireman",
+                       "packer-no-5-colliery",
+                       "Boiler explosion",
+                       "R",
+                       "Single"
+                   ],
+                   [
+                       "1902-05-14",
+                       "Joe Barritch",
+                       "36",
+                       "fireman",
+                       "packer-no-5-colliery",
+                       "Boiler explosion",
+                       "R",
+                       "Single"
+                   ],
+                   [
+                       "1902-05-14",
+                       "Patrick Kelly",
+                       "34",
+                       "fireman",
+                       "packer-no-5-colliery",
+                       "Boiler explosion",
+                       "R",
+                       "Single"
+                   ],
+                   [
                        "1902-08-30",
                        "George Nolter",
                        "28",
@@ -26383,6 +26483,26 @@
                        "miner",
                        "mahanoy-city-colliery",
                        "Struck by a drill",
+                       "R",
+                       "Single"
+                   ],
+                   [
+                       "1902-11-07",
+                       "Enoch Perlevege",
+                       "24",
+                       "laborer",
+                       "cambridge-colliery",
+                       "Fall of coal",
+                       "R",
+                       "Single"
+                   ],
+                   [
+                       "1902-11-07",
+                       "Martin Carbonie",
+                       "25",
+                       "laborer",
+                       "cambridge-colliery",
+                       "Fall of coal",
                        "R",
                        "Single"
                    ],
@@ -27025,6 +27145,16 @@
                        "Killed by cars",
                        "R",
                        "Single"
+                   ],
+                   [
+                       "1903-06-13",
+                       "William Actsus",
+                       "45",
+                       "laborer",
+                       "packer-no-5-colliery",
+                       "Killed by earth",
+                       "R",
+                       "Married, 4 children"
                    ],
                    [
                        "1903-06-15",
@@ -27957,6 +28087,16 @@
                        "Single"
                    ],
                    [
+                       "1904-03-26",
+                       "John Barratt",
+                       "35",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Killed by rush of coal",
+                       "R",
+                       "Single"
+                   ],
+                   [
                        "1904-03-29",
                        "Mike Wocovitch",
                        "55",
@@ -28177,6 +28317,26 @@
                        "Married, 3 children"
                    ],
                    [
+                       "1904-05-07",
+                       "James Heffron",
+                       "22",
+                       "bottom man",
+                       "packer-no-5-colliery",
+                       "Fell down slope",
+                       "R",
+                       "Single"
+                   ],
+                   [
+                       "1904-05-07",
+                       "John Canfield",
+                       "21",
+                       "",
+                       "packer-no-5-colliery",
+                       "Fall of coal",
+                       "R",
+                       "Single"
+                   ],
+                   [
                        "1904-05-11",
                        "H S Miller",
                        "22",
@@ -28317,6 +28477,16 @@
                        "Married, 3 children"
                    ],
                    [
+                       "1904-08-02",
+                       "Joseph Zeleskie",
+                       "42",
+                       "laborer",
+                       "packer-no-5-colliery",
+                       "Fall of coal",
+                       "R",
+                       "Married"
+                   ],
+                   [
                        "1904-08-04",
                        "John Zitheney",
                        "40",
@@ -28377,6 +28547,46 @@
                        "Married, 2 children"
                    ],
                    [
+                       "1904-09-06",
+                       "Patrick Herrity",
+                       "21",
+                       "driver",
+                       "packer-no-5-colliery",
+                       "Killed by cars",
+                       "R",
+                       "Single"
+                   ],
+                   [
+                       "1904-09-06",
+                       "Joseph Sinchinski",
+                       "30",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Fall of coal",
+                       "R",
+                       "Married, 1 child"
+                   ],
+                   [
+                       "1904-09-06",
+                       "Stiney Brotroskie",
+                       "39",
+                       "laborer",
+                       "packer-no-5-colliery",
+                       "Explosion of powder",
+                       "R",
+                       "Married, 3 children"
+                   ],
+                   [
+                       "1904-09-06",
+                       "George Mitrosavage",
+                       "37",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Explosion of powder",
+                       "R",
+                       "Married, 2 children"
+                   ],
+                   [
                        "1904-09-07",
                        "Jas. Brassington",
                        "38",
@@ -28405,6 +28615,16 @@
                        "Fell down the slope",
                        "D",
                        ""
+                   ],
+                   [
+                       "1904-09-17",
+                       "Joseph Mench",
+                       "28",
+                       "laborer",
+                       "packer-no-5-colliery",
+                       "Fall of coal",
+                       "R",
+                       "Married, 2 children"
                    ],
                    [
                        "1904-09-20",
@@ -28957,6 +29177,16 @@
                        "Single. Register lists \"Shanandoah City\""
                    ],
                    [
+                       "1905-02-20",
+                       "Darby Howe",
+                       "60",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Explosion of blast",
+                       "R",
+                       "Married"
+                   ],
+                   [
                        "1905-02-25",
                        "Alex Mynfski",
                        "23",
@@ -29285,6 +29515,16 @@
                        "Fall of coal",
                        "R",
                        "Married"
+                   ],
+                   [
+                       "1905-06-02",
+                       "John Price",
+                       "21",
+                       "driver",
+                       "packer-no-5-colliery",
+                       "Killed by cars",
+                       "R",
+                       "Single"
                    ],
                    [
                        "1905-06-08",
@@ -29967,6 +30207,16 @@
                        "Married, 2 children"
                    ],
                    [
+                       "1905-12-23",
+                       "Pierce Botetus",
+                       "22",
+                       "laborer",
+                       "packer-no-5-colliery",
+                       "Fall of coal",
+                       "R",
+                       "Single"
+                   ],
+                   [
                        "1905-12-28",
                        "Anthony Geoskie",
                        "25",
@@ -29985,6 +30235,16 @@
                        "Killed by cars",
                        "R",
                        "Single; Listed at the Cameron Colliery"
+                   ],
+                   [
+                       "1905-12-29",
+                       "Alex Dumsavage",
+                       "23",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Killed by cars",
+                       "R",
+                       "Single"
                    ],
                    [
                        "1906-01-08",
@@ -30207,6 +30467,16 @@
                        "Single"
                    ],
                    [
+                       "1906-03-14",
+                       "Dominick Moncher",
+                       "30",
+                       "laborer",
+                       "packer-no-5-colliery",
+                       "Fall of clay",
+                       "R",
+                       "Married, 2 children"
+                   ],
+                   [
                        "1906-03-19",
                        "John Busher",
                        "17",
@@ -30325,6 +30595,16 @@
                        "Crushed by timber blown out by the explosion, at the sixteenth and seventeenth breasts, first lift, Buck Mountain slope",
                        "DM",
                        "Polish. Report of the Department of Mines, 1906, p. 464"
+                   ],
+                   [
+                       "1906-05-22",
+                       "Simon Murtock",
+                       "42",
+                       "laborer",
+                       "packer-no-5-colliery",
+                       "Fall of coal",
+                       "R",
+                       "Married, 3 children"
                    ],
                    [
                        "1906-05-28",
@@ -30597,6 +30877,16 @@
                        "Single"
                    ],
                    [
+                       "1906-09-07",
+                       "Samuel Maurer",
+                       "44",
+                       "laborer",
+                       "packer-no-5-colliery",
+                       "Killed by falling timber",
+                       "R",
+                       "Single"
+                   ],
+                   [
                        "1906-09-12",
                        "Andrew Harkman",
                        "40",
@@ -30655,6 +30945,16 @@
                        "Fall of coal",
                        "R",
                        "Married"
+                   ],
+                   [
+                       "1906-09-19",
+                       "George O'Boyle",
+                       "40",
+                       "",
+                       "packer-no-5-colliery",
+                       "Suffocated by gas",
+                       "R",
+                       "Married, 4 children"
                    ],
                    [
                        "1906-09-21",
@@ -31005,6 +31305,16 @@
                        "Explosion of gas",
                        "R",
                        "Married"
+                   ],
+                   [
+                       "1906-12-21",
+                       "Thomas Noon",
+                       "42",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Fall of coal",
+                       "R",
+                       "Married, 6 children"
                    ],
                    [
                        "1906-12-24",
@@ -31637,6 +31947,16 @@
                        "Single"
                    ],
                    [
+                       "1907-07-12",
+                       "Michael Pickus",
+                       "29",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Killed by cage",
+                       "R",
+                       "Married"
+                   ],
+                   [
                        "1907-07-17",
                        "Jacob Webb",
                        "54",
@@ -31827,6 +32147,16 @@
                        "Married, 5 children"
                    ],
                    [
+                       "1907-08-26",
+                       "John Wisonofskee",
+                       "26",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Fell down manway",
+                       "R",
+                       "Married"
+                   ],
+                   [
                        "1907-08-28",
                        "Lee Sunday",
                        "42",
@@ -31895,6 +32225,16 @@
                        "Smothered in chute",
                        "R",
                        "Single"
+                   ],
+                   [
+                       "1907-09-17",
+                       "Peter Dnakus",
+                       "26",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Fall of coal",
+                       "R",
+                       "Married, 1 child"
                    ],
                    [
                        "1907-09-18",
@@ -32445,6 +32785,16 @@
                        "Fall of coal",
                        "D",
                        ""
+                   ],
+                   [
+                       "1908-01-24",
+                       "Michael Stencavage",
+                       "18",
+                       "runner",
+                       "packer-no-5-colliery",
+                       "Fall of rock",
+                       "R",
+                       "Single"
                    ],
                    [
                        "1908-01-28",
@@ -33137,6 +33487,16 @@
                        "Single"
                    ],
                    [
+                       "1908-09-12",
+                       "Michael Marsheck",
+                       "29",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Explosion of dynamite caps",
+                       "R",
+                       "Married"
+                   ],
+                   [
                        "1908-09-15",
                        "William Caton",
                        "20",
@@ -33727,6 +34087,16 @@
                        "Married"
                    ],
                    [
+                       "1909-02-06",
+                       "Patrick McIntyre",
+                       "45",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Fall of rock",
+                       "R",
+                       "Married, 3 children"
+                   ],
+                   [
                        "1909-02-09",
                        "Condy Braidy",
                        "25",
@@ -34247,6 +34617,16 @@
                        "Married"
                    ],
                    [
+                       "1909-07-19",
+                       "Anthony Frank",
+                       "28",
+                       "laborer",
+                       "packer-no-5-colliery",
+                       "Fall of coal",
+                       "R",
+                       "Single"
+                   ],
+                   [
                        "1909-07-30",
                        "Ray Beacham",
                        "36",
@@ -34605,6 +34985,16 @@
                        "Killed by blast",
                        "R",
                        "Married"
+                   ],
+                   [
+                       "1909-12-01",
+                       "Stiney Waytcinos",
+                       "23",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Struck by drill",
+                       "R",
+                       "Single"
                    ],
                    [
                        "1909-12-03",
@@ -35187,6 +35577,16 @@
                        "Single"
                    ],
                    [
+                       "1910-04-13",
+                       "Jno. Ododski",
+                       "30",
+                       "miner",
+                       "cambridge-colliery",
+                       "Rush of coal",
+                       "R",
+                       "Single"
+                   ],
+                   [
                        "1910-04-27",
                        "Edward Cantwell",
                        "18",
@@ -35215,6 +35615,16 @@
                        "Explosion of dynamite",
                        "R",
                        "Married"
+                   ],
+                   [
+                       "1910-04-29",
+                       "John Matuka",
+                       "37",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Died from fright",
+                       "R",
+                       "Married, 4 children"
                    ],
                    [
                        "1910-05-09",
@@ -35453,6 +35863,16 @@
                        "laborer",
                        "primrose-colliery",
                        "Fall of slate pillar work",
+                       "R",
+                       "Single"
+                   ],
+                   [
+                       "1910-08-17",
+                       "Clarence Hening",
+                       "18",
+                       "laborer",
+                       "cambridge-colliery",
+                       "Killed by cars",
                        "R",
                        "Single"
                    ],
@@ -35917,6 +36337,16 @@
                        "Married"
                    ],
                    [
+                       "1911-02-02",
+                       "Fred Peters",
+                       "64",
+                       "timberman",
+                       "packer-no-5-colliery",
+                       "Injured by cars on gangway",
+                       "R",
+                       ""
+                   ],
+                   [
                        "1911-02-09",
                        "Mike Nowgent",
                        "41",
@@ -36317,6 +36747,26 @@
                        "Married; Listed at the Cameron Colliery"
                    ],
                    [
+                       "1911-05-27",
+                       "Daniel Blasco",
+                       "29",
+                       "laborer",
+                       "cambridge-colliery",
+                       "Fall of roof at face",
+                       "R",
+                       "Single"
+                   ],
+                   [
+                       "1911-05-27",
+                       "William Miller",
+                       "60",
+                       "miner",
+                       "cambridge-colliery",
+                       "Fall of roof at face",
+                       "R",
+                       "Married"
+                   ],
+                   [
                        "1911-05-28",
                        "William Stabisky",
                        "40",
@@ -36365,6 +36815,16 @@
                        "Knocked down shaft",
                        "R",
                        "Single"
+                   ],
+                   [
+                       "1911-06-16",
+                       "Luke Cotick",
+                       "43",
+                       "laborer",
+                       "packer-no-5-colliery",
+                       "Fall of coal, pillar work",
+                       "R",
+                       "Married, 5 children"
                    ],
                    [
                        "1911-06-20",
@@ -36677,6 +37137,16 @@
                        "Single; Register lists \"Corbin\""
                    ],
                    [
+                       "1911-10-12",
+                       "Josiah Mathias",
+                       "42",
+                       "laborer",
+                       "cambridge-colliery",
+                       "Killed by cars on gangway",
+                       "R",
+                       "Single"
+                   ],
+                   [
                        "1911-10-13",
                        "Anthony Lesnack",
                        "20",
@@ -36877,6 +37347,16 @@
                        "Married, 2 children. Register lists \"Shennadoah City\""
                    ],
                    [
+                       "1911-12-29",
+                       "Thomas Heleo",
+                       "26",
+                       "laborer",
+                       "packer-no-5-colliery",
+                       "Fall of roof in breast face",
+                       "R",
+                       "Single"
+                   ],
+                   [
                        "1912-01-09",
                        "Simon Romanis",
                        "25",
@@ -37017,6 +37497,16 @@
                        "Married"
                    ],
                    [
+                       "1912-02-10",
+                       "Thomas McAtter",
+                       "40",
+                       "laborer",
+                       "cambridge-colliery",
+                       "Rush of culm",
+                       "R",
+                       "Single"
+                   ],
+                   [
                        "1912-02-12",
                        "Joseph Studenskie",
                        "19",
@@ -37105,6 +37595,16 @@
                        "Explosion of powder",
                        "R",
                        "Married"
+                   ],
+                   [
+                       "1912-03-01",
+                       "Joe Miller",
+                       "18",
+                       "spragger",
+                       "packer-no-5-colliery",
+                       "Killed by cars at foot of shaft",
+                       "R",
+                       "Single"
                    ],
                    [
                        "1912-03-02",
@@ -37237,6 +37737,16 @@
                        "Married, 7 children. Register lists \"Packer No.3\""
                    ],
                    [
+                       "1912-03-27",
+                       "Frank Serleskie",
+                       "32",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Fall of coal at face",
+                       "R",
+                       "Married, 3 children"
+                   ],
+                   [
                        "1912-03-29",
                        "Andrew Shutez",
                        "40",
@@ -37255,6 +37765,26 @@
                        "Fall of coal",
                        "LOC",
                        "Fulton County News, May 21, 1912"
+                   ],
+                   [
+                       "1912-05-24",
+                       "Michael Zuke",
+                       "52",
+                       "driller",
+                       "packer-no-5-colliery",
+                       "Explosion of powder",
+                       "R",
+                       "Married, 2 children"
+                   ],
+                   [
+                       "1912-05-24",
+                       "John Anenick",
+                       "52",
+                       "helper",
+                       "packer-no-5-colliery",
+                       "Explosion of powder",
+                       "R",
+                       "Married"
                    ],
                    [
                        "1912-05-31",
@@ -37515,6 +38045,16 @@
                        "Fall of slate old breast",
                        "R",
                        "Married"
+                   ],
+                   [
+                       "1912-07-23",
+                       "Joseph Aleckner",
+                       "40",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Fall of slate at face; died of blood poisoning",
+                       "R",
+                       "Married, 6 children. The register marks him \"nonfatal\" but notes that he died"
                    ],
                    [
                        "1912-08-01",
@@ -38247,6 +38787,16 @@
                        "Married"
                    ],
                    [
+                       "1913-02-26",
+                       "Thomas Putmanskie",
+                       "19",
+                       "motor helper",
+                       "packer-no-5-colliery",
+                       "Killed by cars on gangway",
+                       "R",
+                       "Single"
+                   ],
+                   [
                        "1913-02-27",
                        "John Fleming",
                        "21",
@@ -38717,6 +39267,16 @@
                        "Married"
                    ],
                    [
+                       "1913-05-31",
+                       "Simon Kupchinski",
+                       "35",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Fall of coal, pillar work",
+                       "R",
+                       "Married, 1 child"
+                   ],
+                   [
                        "1913-06-02",
                        "William Vengle",
                        "24",
@@ -39105,6 +39665,16 @@
                        "Fell down shaft",
                        "R",
                        "Single"
+                   ],
+                   [
+                       "1913-11-28",
+                       "Patrick Roland",
+                       "42",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Fell down manway",
+                       "R",
+                       "Married, 8 children"
                    ],
                    [
                        "1913-11-29",
@@ -41567,6 +42137,16 @@
                        "Single"
                    ],
                    [
+                       "1916-03-11",
+                       "Martin Kokerly",
+                       "19",
+                       "helper",
+                       "packer-no-5-colliery",
+                       "Killed by cars on gangway",
+                       "R",
+                       "Single"
+                   ],
+                   [
                        "1916-03-15",
                        "William Albright",
                        "22",
@@ -42225,6 +42805,16 @@
                        "Killed by cars on the slope",
                        "R",
                        "Single. Register lists \"West Shennandoah\""
+                   ],
+                   [
+                       "1916-09-16",
+                       "Albert Sanini",
+                       "36",
+                       "chargeman",
+                       "packer-no-5-colliery",
+                       "By cars on turnout",
+                       "R",
+                       "Married, 2 children"
                    ],
                    [
                        "1916-09-19",
@@ -43727,6 +44317,16 @@
                        "Married. Register lists \"North Franklin\" and does not separate No. 1 from No. 2"
                    ],
                    [
+                       "1917-12-16",
+                       "Edward Platt",
+                       "60",
+                       "machinist",
+                       "packer-no-5-colliery",
+                       "Burned by steam and ashes",
+                       "R",
+                       "Married"
+                   ],
+                   [
                        "1917-12-19",
                        "Frank Levia",
                        "26",
@@ -44291,7 +44891,7 @@
                        "Frank Subick?",
                        "69",
                        "laborer",
-                       "turkey-run-colliery",
+                       "cambridge-colliery",
                        "By cars near breaker",
                        "RA",
                        "Married. Name partly illegible in the register; Listed as Cambridge (Turkey Run)"
@@ -50307,6 +50907,16 @@
                        "Married"
                    ],
                    [
+                       "1925-04-03",
+                       "Mike Russ",
+                       "47",
+                       "laborer",
+                       "packer-no-5-colliery",
+                       "Fall of coal at face of breast; infection",
+                       "R",
+                       "Married"
+                   ],
+                   [
                        "1925-04-04",
                        "Thomas Keane",
                        "37",
@@ -50345,6 +50955,16 @@
                        "Fall coal building manway face pillar",
                        "R",
                        "Married; Listed at the Girard Colliery, the old name of the Sioux"
+                   ],
+                   [
+                       "1925-04-27",
+                       "Charles Gairnes",
+                       "39",
+                       "laborer",
+                       "packer-no-5-colliery",
+                       "Fall of coal at face of pillar",
+                       "R",
+                       "Married, 4 children"
                    ],
                    [
                        "1925-04-29",
@@ -53437,6 +54057,16 @@
                        "Married"
                    ],
                    [
+                       "1929-09-20",
+                       "James Sweeney",
+                       "46",
+                       "assistant foreman",
+                       "packer-no-5-colliery",
+                       "Fall of rock while making inspection",
+                       "R",
+                       "Married. Register dates the accident September 20 but the death September 10"
+                   ],
+                   [
                        "1929-09-28",
                        "Mathew Dunlap",
                        "41",
@@ -55587,6 +56217,16 @@
                        "Single"
                    ],
                    [
+                       "1933-04-05",
+                       "Frank Subuticneec",
+                       "37",
+                       "miner",
+                       "loyalsock-colliery-monahan",
+                       "Fall of roof",
+                       "R",
+                       "Newspapers also spell his name Subotocanic and Subuticines. Altoona Tribune, April 7, 1933, p. 1"
+                   ],
+                   [
                        "1933-04-12",
                        "Anthony Martusky",
                        "35",
@@ -55713,6 +56353,16 @@
                        "miner",
                        "reliance-colliery",
                        "Fall coal preparing to fire a blast pillaraccidentalNorthumberland",
+                       "R",
+                       "Married"
+                   ],
+                   [
+                       "1933-09-16",
+                       "Anthony Elesavage",
+                       "54",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Accident; cause not given",
                        "R",
                        "Married"
                    ],
@@ -55867,6 +56517,26 @@
                        "Married"
                    ],
                    [
+                       "1933-12-05",
+                       "Anthony Matsko",
+                       "42",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Accident; cause not given",
+                       "R",
+                       "Single"
+                   ],
+                   [
+                       "1933-12-09",
+                       "John Carey",
+                       "42",
+                       "bratticeman",
+                       "packer-no-5-colliery",
+                       "Cause not given",
+                       "R",
+                       "Single"
+                   ],
+                   [
                        "1933-12-27",
                        "Anthony Nelobovich",
                        "33",
@@ -55875,6 +56545,16 @@
                        "Fell down rock hole chute placing",
                        "R",
                        "Single"
+                   ],
+                   [
+                       "1934-01-02",
+                       "Walter Rutkofsky",
+                       "44",
+                       "laborer",
+                       "packer-no-5-colliery",
+                       "Struck by coal while starting battery",
+                       "R",
+                       "Married, 2 children"
                    ],
                    [
                        "1934-01-04",
@@ -55925,6 +56605,16 @@
                        "Fall slate drilling hole face gangwayminer",
                        "R",
                        "Single"
+                   ],
+                   [
+                       "1934-01-31",
+                       "Harry Bassan",
+                       "48",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Fall of coal while relaying sheet iron in chamber",
+                       "R",
+                       "Married"
                    ],
                    [
                        "1934-02-02",
@@ -55985,6 +56675,16 @@
                        "Fall rock cleaning up fall gangway",
                        "R",
                        "Married"
+                   ],
+                   [
+                       "1934-02-20",
+                       "Constantine Weslewskie",
+                       "44",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Fall of coal while driving heading",
+                       "R",
+                       "Married, 1 child"
                    ],
                    [
                        "1934-02-22",
@@ -57077,6 +57777,16 @@
                        "Married; Listed at the St. Nicholas Colliery"
                    ],
                    [
+                       "1936-07-22",
+                       "John Barnowskie",
+                       "53",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Caught in rush of coal while starting battery",
+                       "R",
+                       "Married, 1 child"
+                   ],
+                   [
                        "1936-07-24",
                        "Joe Parrow",
                        "42",
@@ -57185,6 +57895,16 @@
                        "Squeezed between railroad cars",
                        "R",
                        "Married"
+                   ],
+                   [
+                       "1936-12-21",
+                       "Joe Basanavage",
+                       "53",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Fall of coal from rib while going up chamber",
+                       "R",
+                       "Widower"
                    ],
                    [
                        "1937-01-08",
@@ -58317,6 +59037,16 @@
                        "Single"
                    ],
                    [
+                       "1940-01-04",
+                       "Joseph F Mitzcavage",
+                       "52",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Tuberculosis hemorrhage",
+                       "R",
+                       "Married, 1 child. Died March 22"
+                   ],
+                   [
                        "1940-01-23",
                        "Michael Demmi",
                        "35",
@@ -58447,6 +59177,16 @@
                        "Married"
                    ],
                    [
+                       "1940-05-24",
+                       "William Zubras",
+                       "58",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Fall of coal while barring down clod",
+                       "R",
+                       "Single. Died June 7"
+                   ],
+                   [
                        "1940-05-31",
                        "Clem Strenkoskie",
                        "58",
@@ -58555,6 +59295,16 @@
                        "Fall of coal making room for prop",
                        "R",
                        "Married"
+                   ],
+                   [
+                       "1940-10-17",
+                       "Joseph A Smith",
+                       "27",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Fall of coal while running coal down chute",
+                       "R",
+                       "Single"
                    ],
                    [
                        "1940-12-02",
@@ -58667,6 +59417,16 @@
                        "Married"
                    ],
                    [
+                       "1941-02-25",
+                       "Ramond Shumskie",
+                       "49",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Fall of coal while cutting prop in breast",
+                       "R",
+                       "Married. Died February 26"
+                   ],
+                   [
                        "1941-03-27",
                        "Alex Corminskie",
                        "42",
@@ -58715,6 +59475,26 @@
                        "Fall roof preparing to load coal breast",
                        "R",
                        "Married. The Mount Carmel Item gives the name as Alphonso Campaldo, 47"
+                   ],
+                   [
+                       "1941-06-23",
+                       "William G Kubilis",
+                       "55",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Fell down manway while inspecting breasts",
+                       "R",
+                       "Married"
+                   ],
+                   [
+                       "1941-07-12",
+                       "Marino Massari",
+                       "39",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Fall of coal while timbering slant breast",
+                       "R",
+                       "Single"
                    ],
                    [
                        "1941-08-06",
@@ -58785,6 +59565,26 @@
                        "Fall coal going back after firing pillar",
                        "R",
                        "Married"
+                   ],
+                   [
+                       "1941-11-13",
+                       "Jacob Zubar",
+                       "45",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Fall of roof while working on pitch",
+                       "R",
+                       "Single. Died December 14"
+                   ],
+                   [
+                       "1941-11-13",
+                       "William Kasakitis",
+                       "39",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Fall of rock while loading coal on battery road",
+                       "R",
+                       "Single"
                    ],
                    [
                        "1941-11-17",
@@ -58873,6 +59673,16 @@
                        "miner",
                        "locust-gap-colliery",
                        "Blast travel up manway ;d.Feb14",
+                       "R",
+                       "Married"
+                   ],
+                   [
+                       "1942-03-03",
+                       "Arthur R Gruver",
+                       "53",
+                       "superintendent",
+                       "packer-no-5-colliery",
+                       "Caught by railroad car while stepping down to track",
                        "R",
                        "Married"
                    ],
@@ -59117,6 +59927,26 @@
                        "Married"
                    ],
                    [
+                       "1942-11-13",
+                       "John J Romanoski",
+                       "42",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Explosion of gas ignited by lamp",
+                       "R",
+                       "Married"
+                   ],
+                   [
+                       "1942-11-13",
+                       "Joseph G Sabol",
+                       "35",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Explosion of gas ignited by lamp",
+                       "R",
+                       "Married, 4 children. Died November 14"
+                   ],
+                   [
                        "1942-11-17",
                        "John A Fisher",
                        "34",
@@ -59357,6 +60187,16 @@
                        "Married"
                    ],
                    [
+                       "1943-08-16",
+                       "John Kowalski",
+                       "25",
+                       "laborer",
+                       "packer-no-5-colliery",
+                       "Fall of slate in airway while waiting for miner",
+                       "R",
+                       "Single"
+                   ],
+                   [
                        "1943-09-23",
                        "Harry P Klinger",
                        "55",
@@ -59517,6 +60357,16 @@
                        "Married"
                    ],
                    [
+                       "1944-03-04",
+                       "Adam J Harbachefsky",
+                       "33",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Cerebral hemorrhage while loading coal",
+                       "R",
+                       "Married, 1 child"
+                   ],
+                   [
                        "1944-03-09",
                        "John Shurko",
                        "48",
@@ -59545,6 +60395,16 @@
                        "Blast drilled into misfored hole",
                        "R",
                        "Single"
+                   ],
+                   [
+                       "1944-04-05",
+                       "Charles J Schale",
+                       "49",
+                       "bratticeman",
+                       "packer-no-5-colliery",
+                       "Run over by runaway car while walking",
+                       "R",
+                       "Married"
                    ],
                    [
                        "1944-04-27",
@@ -59593,6 +60453,16 @@
                        "miner",
                        "locustdale-potts-colliery",
                        "Fall of roof walking across gangway",
+                       "R",
+                       "Married"
+                   ],
+                   [
+                       "1944-08-05",
+                       "John J McHale",
+                       "46",
+                       "truck spotter",
+                       "packer-no-5-colliery",
+                       "Run over by truck being backed",
                        "R",
                        "Married"
                    ],
@@ -60097,6 +60967,26 @@
                        "Married"
                    ],
                    [
+                       "1946-03-12",
+                       "Edward E Carey",
+                       "41",
+                       "bank inspector",
+                       "packer-no-5-colliery",
+                       "Slide of bank material while inspecting",
+                       "R",
+                       "Married, 3 children"
+                   ],
+                   [
+                       "1946-03-12",
+                       "John Haluska",
+                       "33",
+                       "truck driver",
+                       "packer-no-5-colliery",
+                       "Slide of material at power shovel",
+                       "R",
+                       "Married, 4 children"
+                   ],
+                   [
                        "1946-03-30",
                        "John V Gillespie",
                        "65",
@@ -60137,6 +61027,16 @@
                        "Married"
                    ],
                    [
+                       "1946-04-29",
+                       "Anthony J Tomashites",
+                       "41",
+                       "timberman",
+                       "packer-no-5-colliery",
+                       "Bumped head while riding car",
+                       "R",
+                       "Single. Died April 30"
+                   ],
+                   [
                        "1946-05-22",
                        "Thomas McLaughlin",
                        "58",
@@ -60165,6 +61065,16 @@
                        "Fall coal dressing off face of breast",
                        "R",
                        "Married"
+                   ],
+                   [
+                       "1946-07-01",
+                       "Matthew Davidow",
+                       "24",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Electrocuted by contact with trolley wire",
+                       "R",
+                       "Married, 1 child"
                    ],
                    [
                        "1946-07-08",
@@ -60257,6 +61167,16 @@
                        "Married"
                    ],
                    [
+                       "1947-01-03",
+                       "John Whiteside",
+                       "31",
+                       "chargeman",
+                       "packer-no-5-colliery",
+                       "Blast while tamping holes in rock tunnel",
+                       "R",
+                       "Married, 1 child"
+                   ],
+                   [
                        "1947-01-09",
                        "Solomon Reitz",
                        "57",
@@ -60293,6 +61213,16 @@
                        "miner",
                        "maple-hill-colliery",
                        "Fall rock starting coal on sheet iron",
+                       "R",
+                       "Married"
+                   ],
+                   [
+                       "1947-02-08",
+                       "Delance Jones",
+                       "52",
+                       "car coupler",
+                       "packer-no-5-colliery",
+                       "Heart disease while sitting on bench at slope",
                        "R",
                        "Married"
                    ],
@@ -60795,6 +61725,46 @@
                        "Trip jumped track \u0026 pinned him",
                        "R",
                        "Married"
+                   ],
+                   [
+                       "1949-05-04",
+                       "Joseph Wowak",
+                       "34",
+                       "chargeman",
+                       "packer-no-5-colliery",
+                       "Mine fire; carbon monoxide poisoning",
+                       "R",
+                       "Married, 2 children. Of Shenandoah"
+                   ],
+                   [
+                       "1949-05-04",
+                       "Raymond Eye",
+                       "34",
+                       "laborer",
+                       "packer-no-5-colliery",
+                       "Mine fire; carbon monoxide poisoning",
+                       "R",
+                       "Single. Of Girardville. Register spells the name \"Ey\""
+                   ],
+                   [
+                       "1949-05-04",
+                       "William Kelly",
+                       "48",
+                       "timberman",
+                       "packer-no-5-colliery",
+                       "Mine fire; carbon monoxide poisoning",
+                       "R",
+                       "Married, 3 children. Of Shenandoah"
+                   ],
+                   [
+                       "1949-05-04",
+                       "William O'Brien",
+                       "52",
+                       "assistant foreman",
+                       "packer-no-5-colliery",
+                       "Mine fire; carbon monoxide poisoning",
+                       "R",
+                       "Married, 1 child. Of Girardville"
                    ],
                    [
                        "1949-06-21",
@@ -61747,6 +62717,16 @@
                        "Married"
                    ],
                    [
+                       "1957-01-11",
+                       "Frank A Mincavage",
+                       "41",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Coronary occlusion",
+                       "R",
+                       "Married, 2 children"
+                   ],
+                   [
                        "1957-04-24",
                        "Clarence S Heath",
                        "48",
@@ -61797,6 +62777,16 @@
                        "Married"
                    ],
                    [
+                       "1957-10-17",
+                       "John Chudzuik",
+                       "49",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Rush of material while robbing chute pillar",
+                       "R",
+                       "Married, 1 child"
+                   ],
+                   [
                        "1958-06-19",
                        "Thomas Bickert",
                        "44",
@@ -61805,6 +62795,26 @@
                        "Explosion gas fired single stick",
                        "R",
                        "Married"
+                   ],
+                   [
+                       "1958-09-19",
+                       "Earl Jones",
+                       "47",
+                       "plateman",
+                       "packer-no-5-colliery",
+                       "Caught in machine and thrown against frame",
+                       "R",
+                       "Married, 2 children. Register lists \"Parker No.5\""
+                   ],
+                   [
+                       "1958-10-24",
+                       "Bolostaw Kolozonsky",
+                       "60",
+                       "miner",
+                       "packer-no-5-colliery",
+                       "Fall of roof while placing charge on slab",
+                       "R",
+                       "Married, 2 children. Register lists \"Parker No.5\""
                    ],
                    [
                        "1959-06-13",
@@ -61945,6 +62955,16 @@
                        "Coronary occlusion cardic vascular",
                        "R",
                        "Widower"
+                   ],
+                   [
+                       "1971-02-02",
+                       "Walter J. Cichoskie",
+                       "56",
+                       "",
+                       "savitski-breaker-atlas",
+                       "Fell at the breaker; fracture of the neck",
+                       "NP",
+                       "Of Mount Carmel. News-Item, February 3, 1971, p. 2"
                    ]
                ],
     "known_but_unnamed":  [

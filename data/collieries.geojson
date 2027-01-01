@@ -134,6 +134,7 @@
                                                            },
                                                            {
                                                                "url":  "photos/alaska-air-locomotive-1900.webp",
+                                                               "year": 1900,
                                                                "caption":  "Compressed-air locomotive No. 44 of the Philadelphia \u0026 Reading Coal \u0026 Iron Co., in a clear print from its builder\u0027s catalogue. This is the engine that Baldwin\u0027s 1899 advertisement said was in use at the Alaska Colliery.",
                                                                "credit":  "Baldwin Locomotive Works, illustrated catalogue, 1900, p. 164. Via Internet Archive (linked in the sources). Public domain in the United States (published before 1931)."
                                                            },
@@ -680,6 +681,7 @@
                                             "photos":  [
                                           {
                                               "url": "photos/reliance-colliery-bpl-leventhal-1884-1.webp",
+                                              "kind": "map",
                                               "caption": "Reliance Colliery in 1884, with its breaker, railroad sidings and company houses.",
                                               "credit": "Detail from \"Mt. Carmel, Pennsylvania,\" O. H. Bailey \u0026 Co., Boston, 1884. Norman B. Leventhal Map \u0026 Education Center, Boston Public Library (https://collections.leventhalmap.org/search/commonwealth:wd3768779). Public domain by age."
                                           },
@@ -688,11 +690,6 @@
                                               "caption": "Strip mining at Reliance Colliery, 1914, with a steam shovel, drillers and a small locomotive.",
                                               "credit": "The Colliery Engineer, June 1914, p. 655, via Internet Archive (https://archive.org/details/collieryengineer34londuoft/page/n696). Public domain (published in the US before 1931)."
                                           },
-                                                           {
-                                                               "url":  "photos/reliance-reliance-breaker-35.webp",
-                                                               "caption":  "Reliance breaker, drawn on a county map published in 1875.",
-                                                               "credit":  "Lithograph on J. A. J. Cummings\u0027 \"Map of Northumberland County\", 1875. Pennsylvania State Archives, MG-11, Map 79 (linked in the sources). Public domain."
-                                                           },
                                                            {
                                                                "url":  "photos/reliance-shaft-plant-1938.webp",
                                                                "caption":  "The Reliance Shaft plant at Beaverdale from the air, August 14, 1938, about half a mile northwest of the old breaker. The long straight line is the conveyor running from the shaft, near the center, to the loading building on the railroad at lower right. Rows of houses stand on both sides. Buildings identified from mine maps.",
@@ -720,7 +717,7 @@
                                             "year_closed":  1953,
                                             "status":  "Colliery demolished; site strip-mined. The refuse bank (\"Reliance Bank\", MSHA Mine ID 3608533) has been listed as temporarily idled since September 4, 2024; operator Waste Management \u0026 Processors Inc.",
                                             "history":  "The Mount Carmel Locust Mountain Coal Company, with Thomas Baumgardner as president, built Reliance on Locust Mountain south of Mount Carmel and shipped its first coal on January 16, 1867. The Strauch \u0026 Cochran colliery map of 1871 lists it with \"Mt. Carmel L. M. C. Co.\" as both operator and land owner, and 45,513 tons shipped in 1870. In 1871 the state inspector reported a drift and a slope on the Mammoth (E) vein, with 150 hands. From 1872 to 1878 the state reports list Baumgardner \u0026 Co. as operator, by 1873 under lease from the Philadelphia \u0026 Reading. The Reading\u0027s coal company bought the colliery in its year ending November 30, 1878. By 1874 the double-track slope reached 370 yards down the north dip of the Mammoth at 17 degrees. New cast-iron slate-picking tables came in 1884. In 1889 the slope was extended to the fourth level, 413 yards from the top, and the breaker was remodeled, raising its capacity by \"fully 50 per cent.\" In 1896 Reliance produced 140,321 tons and employed 494 people. In 1902 the company brought in armed deputies to guard the colliery during the anthracite strike. In March 1913 a new shaft, planned to be 620 feet deep, was being sunk at Beaverdale, northwest of the breaker. It was called both the Reliance Shaft and the Beaverdale Shaft. The boiler house burned on December 30, 1916, and was rebuilt by February 1917. A gas explosion at the shaft on September 2, 1926, set off when a smoker lit a match in a gassy section, seriously injured five men and slightly injured several others; Lawrence Fracalossi, Michael Rice, Stephen Homiak and John Boriak died. From 1930 a cleaner plant at Reliance sent raw coal to the company\u0027s new Locust Summit Central Breaker. The best year found in the state tables was 1934, with 537,671 short tons. The workforce was 685 in April 1940 and still over 400 in 1950. Reliance shut down on February 13, 1953, after working 23 days that year. The company\u0027s stripping at Reliance is listed until March 1954. In June 1963 the neighboring village of Alaska, whose houses still stood in an aerial photograph of June 8, 1959, was ordered cleared for strip mining. The state tables list no strip mine named Reliance from 1955 to 1964. A mine map shows strip cuts of May to September 1964 crossing the houses, and by October 18, 1969 a strip pit covered the ground.",
-                                            "photo_url":  "https://en.wikipedia.org/wiki/Special:FilePath/Reliance_Breaker.jpg",
+                                            "photo_url":  "photos/reliance-reliance-breaker-35.webp",
                                             "photo_caption":  "Reliance breaker, drawn on a county map published in 1875.",
                                             "photo_credit":  "Lithograph on J. A. J. Cummings\u0027 \"Map of Northumberland County\", 1875 (Pennsylvania State Archives, MG-11, Map 79), via Wikipedia (File:Reliance_Breaker.jpg). Public domain.",
                                             "sources":  [
@@ -949,6 +946,7 @@
                                           },
                                                            {
                                                                "url":  "photos/possible-glen-burn-cameron-late-1800s.webp",
+                                                               "year": null,
                                                                "caption":  "Possibly the Cameron Colliery (later Glen Burn) in the late 1800s, not proven. The name and date come only from the picture\u0027s file name.",
                                                                "credit":  "Original source unknown. Via Internet Archive (https://archive.org/details/Shamokin_photos)."
                                                            },
@@ -1975,6 +1973,7 @@
                                             "photos":  [
                                                            {
                                                                "url": "photos/sioux-colliery-mine-map.webp",
+                                                               "year": null,
                                                                "caption": "The \"Sioux No. 1 Slope\" on the Lehigh Valley\u0027s surface map of the Sioux and Sayre collieries, with a water level drift, a fire cut and bore holes around it. No breaker is drawn here; from 1906 Sioux coal went to the Sayre breaker.",
                                                                "credit": "PA Mine Map Atlas, BMSA_3037 (PA DEP / Penn State)."
                                                            },
@@ -2112,18 +2111,29 @@
                                             "county":  "Northumberland County",
                                             "nearest_town":  "West of Green Ridge, near Mount Carmel / Atlas",
                                             "operator":  "Susquehanna Coal Company / Susquehanna Collieries Company (one of its Northumberland County mines, alongside Cameron, Hickory Ridge, Hickory Swamp, Luke Fidler, Richards, and Scott)",
-                                            "years_active":  "1879 – after 1941 (last listed in the 1941 state table; closing year not found)",
+                                            "years_active":  "1879 – April 2, 1940",
                                             "year_opened":  1879,
-                                            "year_closed":  1941,
-                                            "closed_estimated":  true,
-                                            "closed_estimate_note":  "Rough estimate: c. 1950. No closing record has been found. The latest known activity is c. 1935, when it prepared coal from the reopened Hickory Swamp Slope. Its owner, the Susquehanna Collieries Company, kept mining in the area until Glen Burn was sold in 1966, and anthracite production fell steeply after World War II. So the real date could be anywhere from the late 1930s to the 1960s. Treat 1950 as a placeholder until a record turns up.",
-                                            "status":  "Closed (date not recorded; estimated c. 1950); last known working c. 1935 as the preparation plant for coal from the Hickory Swamp Slope near Coal Run",
-                                            "history":  "Named in passing as one of seven Northumberland County mines run by the Susquehanna Coal Company (with the Cameron, Hickory Ridge, Hickory Swamp, Luke Fidler, Richards, and Scott collieries), and later as the preparation plant to which the independently reopened Hickory Swamp Slope near Coal Run shipped its coal by rail starting around 1935, after the Susquehanna Collieries Company had abandoned Luke Fidler Colliery and the Hickory Swamp Slope together in December 1928. During the 1902 anthracite strike, labor unrest affected the Richards and Pennsylvania collieries: in September 1902 strikers attacked a train carrying non-union workers to the two collieries, and Governor William A. Stone sent troops of the Fourth Regiment to the area. Bell's 1891 county history says that in 1879 the Mineral Railroad and Mining Company \"opened up a large colliery on the Green Ridge tract near Mt. Carmel and called it the Pennsylvania colliery.\" The state tables credit it with 818,065 tons in 1935, 578,090 in 1938 and 48,532 in 1941; it is not in the 1945 Susquehanna list read, and in 1955 only a \"Pennsylvania Ramp\" with no output remains. Its closing year has not been found. The state inspector's reports fill in its early years: in 1879 the inspector noted that the colliery he had listed the year before as \"Green Ridge,\" then sinking a trial slope, was now the Pennsylvania, with a slope 300 yards down the north dip of the No. 9 (Twin) vein. A 14-foot fan, eight boilers and a sawmill followed in 1880, and in 1889 a 230-foot air shaft and an 18-foot fan gave the men a second way out. On June 15, 1893, under the Union Coal Company, a fire broke out in breast No. 26 of the East No. 9 gangway; that year a new slope was also sunk 300 feet below the old South slope. Electric locomotives went into the No. 2 and No. 5 slopes in 1912, and by 1914 power came by transmission line from the Scott colliery. A \"Susquehanna Coal PA Colliery\" refuse-reprocessing permit in Mount Carmel Township appears in recent PA DEP permit lists (2016–2024), possibly the same ground, though this isn't confirmed.",
-                                            "confidence":  "Medium. Opening year from Bell's 1891 county history; the state tables list it through 1941, and the closing year has not been found. Coordinates supplied by Tom.",
+                                            "year_closed":  1940,
+                                            "closed_estimated":  false,
+                                            "status":  "Closed April 2, 1940, because of water in the mine; breaker being torn down by December 1940",
+                                            "history":  "Named in passing as one of seven Northumberland County mines run by the Susquehanna Coal Company (with the Cameron, Hickory Ridge, Hickory Swamp, Luke Fidler, Richards, and Scott collieries), and later as the preparation plant to which the independently reopened Hickory Swamp Slope near Coal Run shipped its coal by rail starting around 1935, after the Susquehanna Collieries Company had abandoned Luke Fidler Colliery and the Hickory Swamp Slope together in December 1928. During the 1902 anthracite strike, labor unrest affected the Richards and Pennsylvania collieries: in September 1902 strikers attacked a train carrying non-union workers to the two collieries, and Governor William A. Stone sent troops of the Fourth Regiment to the area. Bell's 1891 county history says that in 1879 the Mineral Railroad and Mining Company \"opened up a large colliery on the Green Ridge tract near Mt. Carmel and called it the Pennsylvania colliery.\" The state tables credit it with 818,065 tons in 1935, 578,090 in 1938 and 48,532 in 1941; it is not in the 1945 Susquehanna list read, and in 1955 only a \"Pennsylvania Ramp\" with no output remains. On April 2, 1940, the Mount Carmel Item printed the notice from the company\u0027s bulletin board: \"Operations at Pennsylvania mine discontinued today.\" The cause was too much water, and the paper said millions of tons of coal were still in the ground. Much of the water was believed to come from the abandoned Sayre Colliery. By December 14, 1940, salvage workers were tearing down the breaker. Some smaller work may have gone on under the old name: besides the 1941 tonnage, a January 1945 list of working mines names \"Pennsylvania Slopes.\" The state inspector's reports fill in its early years: in 1879 the inspector noted that the colliery he had listed the year before as \"Green Ridge,\" then sinking a trial slope, was now the Pennsylvania, with a slope 300 yards down the north dip of the No. 9 (Twin) vein. A 14-foot fan, eight boilers and a sawmill followed in 1880, and in 1889 a 230-foot air shaft and an 18-foot fan gave the men a second way out. On June 15, 1893, under the Union Coal Company, a fire broke out in breast No. 26 of the East No. 9 gangway; that year a new slope was also sunk 300 feet below the old South slope. Electric locomotives went into the No. 2 and No. 5 slopes in 1912, and by 1914 power came by transmission line from the Scott colliery. A \"Susquehanna Coal PA Colliery\" refuse-reprocessing permit in Mount Carmel Township appears in recent PA DEP permit lists (2016–2024), possibly the same ground, though this isn't confirmed.",
+                                            "confidence":  "High for the closing date: the Mount Carmel Item printed the company\u0027s own notice that day. Opening year from Bell\u0027s 1891 county history. Coordinates supplied by Tom.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
                                             "sources":  [
+                                                            {
+                                                                "title":  "Mount Carmel Item, April 2, 1940, p. 1 (\"Operations At Pennsylvania Discontinued\") (Newspapers.com)",
+                                                                "url":  "https://www.newspapers.com/image/76123383/"
+                                                            },
+                                                            {
+                                                                "title":  "Shamokin News-Dispatch, December 14, 1940, p. 1 (Pennsylvania breaker being razed) (Newspapers.com)",
+                                                                "url":  "https://www.newspapers.com/image/355596954/"
+                                                            },
+                                                            {
+                                                                "title":  "Shamokin News-Dispatch, April 14, 1942, p. 7 (water from the abandoned Pennsylvania Colliery) (Newspapers.com)",
+                                                                "url":  "https://www.newspapers.com/image/278505589/"
+                                                            },
                                                             {
                                                                 "title":  "Pennsylvania State Archives, MG-463: Susquehanna Coal Company Records",
                                                                 "url":  "https://www.phmc.state.pa.us/bah/dam/mg/mg463.htm"
@@ -2338,9 +2348,8 @@
                                             "years_active":  "1862 – January 1955 (worked as Locust Gap from 1931); own breaker replaced in 1890 by the New Locust Gap Breaker, later worked as a mine feeding the Locust Summit Breaker",
                                             "year_opened":  1862,
                                             "year_closed":  1955,
-                                            "closed_estimated":  true,
-                                            "closed_estimate_note":  "Estimated c. 1955. The entry says the Locust Spring mine, including its Summit Slope, sat at the Locust Summit Breaker site, which closed in the mid-1950s. The mines feeding Locust Summit were put on standby in January 1955 (HAER report on the Locust Summit Central Breaker, also cited for Reliance). No record names Locust Spring\u0027s own final closing date.",
-                                            "status":  "Original breaker replaced in 1890 by the New Locust Gap Breaker; the later Locust Spring mine closed with the Locust Summit Breaker group in the mid-1950s",
+                                            "closed_estimated":  false,
+                                            "status":  "Original breaker replaced in 1890 by the New Locust Gap Breaker; the mine, called Locust Gap from 1931, closed in January 1955",
                                             "history":  "One of a cluster of \"Locust\" collieries in the Locust Gap, the Locust Spring Colliery opened on the Mammoth Vein in the early 1860s (the 1873 mine inspector's report says it had been working for 10 years). That year Parvin and Heaton sank a slope on the North Dip Mammoth Vein. Connor & Patterson then leased it and sank a 490-foot South Dip Mammoth slope, followed by Graber, Kembel & Company (1867), Bartholomew & Company and Carter & Gorman, who worked the slope gangways to 1873; in 1871 J. Bartholomew Jr. was also running a new drift on the Locust Summit company's estate. The Philadelphia & Reading Coal & Iron Company then took over, and by 1874 its double-track slope reached 400 yards deep in three lifts. On November 11, 1878, a loaded car's eye bolt broke near the top of the slope and the runaway car killed three bottom men, John Murray, Martin Murray and James McHugh. The inquest found it was the third or fourth such bolt failure. A 15-foot fan was in place by 1880. In 1889 a new dirt trestle (224 feet long, 39 feet high) went up over the railroad, and in 1891 first-motion hoisting engines were installed and a tunnel was being driven from the south to the north dip of the Mammoth. In 1899 a new breaker at Locust Gap was built to replace the Locust Spring and Locust Gap breakers. The colliery kept working through a shaft, the No. 1, Holmes, West and Summit slopes; a new 306-foot lift was sunk on the Mammoth in 1904. On July 14, 1909, red-hot coal came out of the chute of No. 68 breast, East Top Split gangway. The company fought the fire for nine days with hose lines 5,670 feet long and charges of up to 18 sticks of dynamite to clear the chute, then gave up and built brick dams to flood the burning section. A wash-house for 130 men was built at the Summit slope in 1918. Later the Locust Spring mine and its Summit Slope sat at the Locust Summit Breaker site. The state's 1930 table still prints \"Locust Spring\"; the 1931 table prints \"Locust Gap\", footnoted \"Formerly known as Locust Spring\", and the 1955 report says that mine \"Discontinued operations January, 1955.\" Shipments are given as about 10.2 million tons through 1922 (unverified). The Strauch \u0026 Cochran colliery map of 1871 lists \"Locust Summit\" and \"Locust Spring\" together under J. Bartholomew Jr., on Locust Mountain Summit Co. land, with 31,580 tons shipped in 1870, which dates the Bartholomew \u0026 Company stage.",
                                             "confidence":  "Needs verification: the Connor \u0026 Patterson lease dates (the source has typos); the 10.2 million tons figure, which matches the Potts Colliery figure and may be a mix-up; and the exact pin location within the Locust Gap.",
                                             "photo_url":  "",
@@ -2907,6 +2916,7 @@
                                             "photos":  [
                                                            {
                                                                "url":  "photos/st-nicholas-original-breaker.jpg",
+                                                               "year": null,
                                                                "caption":  "\"Reading\u0027s Original St. Nicholas Breaker near Mahanoy City, Pa. Erected in 1858\" (caption printed with the photo). The wooden breaker torn down in 1928.",
                                                                "credit":  "Photograph print with typed caption. Original source unknown."
                                                            },
@@ -3686,15 +3696,14 @@
                                             "county":  "Northumberland County",
                                             "nearest_town":  "Between Shamokin and Kulpmont (Coal Township), by the patch village of Sagon",
                                             "operator":  "Mineral Railroad \u0026 Mining Company (a Pennsylvania Railroad company), later the Susquehanna Collieries Company",
-                                            "years_active":  "c. 1869 – 1929; reopened by 1938; last listed 1945",
+                                            "years_active":  "c. 1869 – 1919 (breaker); coal then sent to the Scott breaker; a later slope worked until July 25, 1949",
                                             "year_opened":  1869,
-                                            "year_closed":  1945,
-                                            "closed_estimated":  true,
-                                            "closed_estimate_note":  "The state accident registers record deaths at Hickory Ridge until 1942, and later company maps show the breaker abandoned; no closing date was found.",
-                                            "status":  "Breaker shown as abandoned on later company maps",
-                                            "confidence":  "Medium-high for location (labeled breaker on a georeferenced company map). Opening about 1869 per the 1870 inspector report (\"one year in operation\"); closing year not found.",
+                                            "year_closed":  1949,
+                                            "closed_estimated":  false,
+                                            "status":  "Company announced in April 1919 that the breaker would be abandoned; the last slope was abandoned July 25, 1949",
+                                            "confidence":  "Medium-high for location (labeled breaker on a georeferenced company map). Opening about 1869 per the 1870 inspector report (\"one year in operation\"). High for the 1949 closing, from a newspaper printed that day. The 1919 breaker date is the company\u0027s announcement.",
                                             "location_note":  "Pin is on the breaker. \"Breaker (abandoned)\" drawn beside the No. 9 Slope, hoist house and tipple under the \"Hickory Ridge Colliery\" label on property map BMSA_1057-001_A. Accuracy about 30-50 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu) and historical USGS topographic maps, not field-verified. Re-pinned Oct 2026 (previous pin 40.80516, -76.49204).",
-                                            "history":  "J. Langdon & Co. opened Hickory Ridge around 1869 (the 1870 inspector's report calls it one year in operation; Bell's 1891 county history dates its breaker to 1870), three and a half miles east of Shamokin on Northern Central Railway land, with two tunnels driven south into the coal. The Mineral Railroad & Mining Company, a Pennsylvania Railroad company, owned and ran it from 1873. Its breaker burned on the night of November 4, 1878, and a small new breaker replaced it; a new slope begun in 1881 was 400 feet deep by 1889. In 1907 the breaker was remodeled to prepare Hickory Swamp's coal as well, which a 16-ton locomotive hauled two miles over new track. Electric haulage came in 1914. To the south, an anticline in the No. 8 seam divided Hickory Ridge's workings from the Scott Colliery's. Like its neighbors it passed to the Susquehanna Coal Company and, in 1917, the Susquehanna Collieries Company; USGS gives 1929 for the end of mining there, and it is missing from Susquehanna's 1930 list, but the state tables list a Hickory Ridge again in 1938 (10,810 tons, shipped by truck), 1941 and 1945 (42,390 tons). The state registers record deaths there until 1942. The Strauch \u0026 Cochran colliery map of 1871 lists Hickory Ridge with J. B. Langdon as operator, on Northern Central Railroad land, and 6,262 tons shipped in 1870.",
+                                            "history":  "J. Langdon & Co. opened Hickory Ridge around 1869 (the 1870 inspector's report calls it one year in operation; Bell's 1891 county history dates its breaker to 1870), three and a half miles east of Shamokin on Northern Central Railway land, with two tunnels driven south into the coal. The Mineral Railroad & Mining Company, a Pennsylvania Railroad company, owned and ran it from 1873. Its breaker burned on the night of November 4, 1878, and a small new breaker replaced it; a new slope begun in 1881 was 400 feet deep by 1889. In 1907 the breaker was remodeled to prepare Hickory Swamp's coal as well, which a 16-ton locomotive hauled two miles over new track. Electric haulage came in 1914. To the south, an anticline in the No. 8 seam divided Hickory Ridge's workings from the Scott Colliery's. Like its neighbors it passed to the Susquehanna Coal Company and, in 1917, the Susquehanna Collieries Company; USGS gives 1929 for the end of mining there, and it is missing from Susquehanna's 1930 list, but the state tables list a Hickory Ridge again in 1938 (10,810 tons, shipped by truck), 1941 and 1945 (42,390 tons). The state registers record deaths there until 1942. In the spring of 1919, after fire destroyed the engine house at No. 6 slope, the company announced that the big breaker, which employed 200 men and boys, would be abandoned. From April 14, 1919, Hickory Ridge coal went to the Scott breaker, and the state\u0027s 1920 table says Hickory Ridge was \"consolidated with Scott Colliery.\" A July 1930 newspaper calls it abandoned. A later Hickory Ridge slope flooded more than once in 1948 and was abandoned on July 25, 1949, after all the coal in its working places had been taken out. The Strauch \u0026 Cochran colliery map of 1871 lists Hickory Ridge with J. B. Langdon as operator, on Northern Central Railroad land, and 6,262 tons shipped in 1870.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -3716,6 +3725,14 @@
                                                            }
                                                        ],
                                             "sources":  [
+                                                            {
+                                                                "title":  "Wilkes-Barre Times Leader, April 5, 1919, p. 7 (\"Hickory Ridge Breaker to Be Abandoned, Report\") (Newspapers.com)",
+                                                                "url":  "https://www.newspapers.com/image/133411631/"
+                                                            },
+                                                            {
+                                                                "title":  "Shamokin News-Dispatch, July 25, 1949, p. 2 (\"Hickory Ridge Coal Operation Closed by Hanna Company\") (Newspapers.com)",
+                                                                "url":  "https://www.newspapers.com/image/96892491/"
+                                                            },
                                                             {
                                                                 "url":  "https://archive.org/details/reportsofinspect1870penn",
                                                                 "title":  "Reports of the Inspectors of Mines, 1870–1889 (Hickory Ridge colliery)"
@@ -3910,9 +3927,8 @@
                                             "years_active":  "By the early 1870s – January 1955",
                                             "year_opened":  1870,
                                             "year_closed":  1955,
-                                            "closed_estimated":  true,
-                                            "closed_estimate_note":  "Estimated. Its coal went to the Locust Summit Central Breaker from 1930, and the Reading company put the Locust Summit mines on standby in 1955; the last death recorded at Locust Gap in the state registers is from 1954.",
-                                            "status":  "Former Philadelphia \u0026 Reading colliery in the Locust Gap water gap; later fed the Locust Summit Central Breaker",
+                                            "closed_estimated":  false,
+                                            "status":  "Former Philadelphia \u0026 Reading colliery in the Locust Gap water gap; later fed the Locust Summit Central Breaker; closed January 1955",
                                             "confidence":  "Medium for location (breaker identified by shape on several atlas sheets and the 1894 USGS map). Opening year not found. The closing, January 1955, is printed in the state's 1955 annual report.",
                                             "location_note":  "Pin is on the breaker: the building with a chute up to the railroad beside the \"Locust Gap Colliery, P. \u0026 R. C. \u0026 I. Co.\" label, read from BMSA_4614-001, which fits the modern streets and railroad here within 5-20 m. The earlier pin came from BMSA_5927-028, which sits 75-90 m too far east. The sheets do not label it \"breaker\"; it is identified by its shape. This was Locust Gap\u0027s own breaker before 1899; afterward its coal went to the shared breaker at the Locust Spring site. By the 1960s (IUPASG_06648) only the main slope, tender slope and drift remained there. Accuracy about 30 m. Not field-verified. Checked December 2026. Moved in December 2026 from 40.77183, -76.44321.",
                                             "history":  "The Locust Gap colliery worked the steeply pitching Mammoth vein in the water gap where Locust Creek cuts through Locust Ridge, about six miles east of Shamokin. By the early 1870s the Philadelphia & Reading Coal & Iron Company was operating it with a double-track coal slope and a single-track pump slope on the Mammoth (E) vein. In 1899 a new breaker built at Locust Gap replaced both the Locust Gap and the neighboring Locust Spring breakers. The colliery worked through East, West and Buck Mountain slopes. At dawn on May 5, 1904, fire swept both slopes and the fan-way of Locust Gap East, burning down the fan and trapping five men: John J. Boylan, Michael Boylan, John Debo, William Meleschefskie and Michael Shannon. All five died. From 1930 its coal went to the new Locust Summit Central Breaker, and it worked on until January 1955: the state's 1955 report shows the Locust Gap Mine working only three days that year, with the footnote \"Discontinued operations January, 1955.\" The state mine inspectors' tonnage table for 1872 credits it with 54,883 tons mined that year, with Kimble & Graeber as operators. The Strauch \u0026 Cochran colliery map of 1871 lists Locust Gap under Graber \u0026 Kemble, on Locust Gap Improvement Co. land, with 38,285 tons shipped in 1870; the same firm ran the neighboring A. S. Wolf colliery.",
@@ -4033,6 +4049,7 @@
                                                            },
                                           {
                                               "url": "photos/mount-carmel-colliery-bpl-leventhal-1884-1.webp",
+                                              "kind": "map",
                                               "caption": "Mount Carmel Colliery in 1884, run by Montelius, Righter \u0026 Co.",
                                               "credit": "Detail from \"Mt. Carmel, Pennsylvania,\" O. H. Bailey \u0026 Co., Boston, 1884. Norman B. Leventhal Map \u0026 Education Center, Boston Public Library (https://collections.leventhalmap.org/search/commonwealth:wd3768779). Public domain by age."
                                           }
@@ -4108,22 +4125,21 @@
                                                             },
                                                             {
                                                                 "id":  "greenough-colliery",
-                                                                "note":  "Greenough closed in 1943 along with Richards and Colonial."
+                                                                "note":  "Neighboring colliery. A local history says Greenough closed in 1943."
                                                             }
                                                         ],
                                             "field":  "Western Middle",
                                             "county":  "Northumberland County",
                                             "nearest_town":  "North edge of Mount Carmel, toward Atlas (Mount Carmel Township)",
                                             "operator":  "Union Coal Company, later the Susquehanna Coal Company and Susquehanna Collieries Company",
-                                            "years_active":  "1892 – 1932; reopened by 1941; last listed 1945",
+                                            "years_active":  "1892 – 1940 (shaft abandoned February 29, 1940); tunnel reopened 1941, abandoned September 1945",
                                             "year_opened":  1892,
-                                            "year_closed":  1946,
-                                            "closed_estimated":  true,
-                                            "closed_estimate_note":  "The state accident registers record deaths at Richards until 1946, and later Susquehanna Collieries maps show it abandoned; no closing date was found.",
-                                            "status":  "Shown as abandoned on later Susquehanna Collieries property maps",
-                                            "confidence":  "High for location (breaker labeled on two georeferenced company maps that agree within 15 m). Opening date from the 1893 inspector report; deaths are recorded in the state registers until 1945; closing year not found.",
+                                            "year_closed":  1945,
+                                            "closed_estimated":  false,
+                                            "status":  "Shaft abandoned February 29, 1940; the last part, the Richards tunnel, was abandoned in September 1945",
+                                            "confidence":  "High for location (breaker labeled on two georeferenced company maps that agree within 15 m). Opening date from the 1893 inspector report. Closing dates are from newspapers printed at the time. When the breaker itself was abandoned was not found, only that it was before the shaft.",
                                             "location_note":  "Pin is on the breaker: \"Breaker\" labeled beside \"Richards Colliery, Abandoned\" on Susquehanna Collieries property maps BMSA_1057-001_A and BMSA_3076 (PA Mine Map Atlas), which agree within 15 m. Accuracy about 30 m; not field-verified.",
-                                            "history":  "Work on the Richards colliery began in July 1892 on the north edge of Mount Carmel, and it shipped its first coal in June 1893. Two slopes were sunk 810 feet (two lifts) on the lower split of the Mammoth vein, and a large breaker was built that superintendent John L. Williams expected to ship 2,000 tons a day. That same month, mine foreman Thomas Williams was killed by a car that ran down the slope as he was being lowered. In 1897 the inspector described the Union Coal Company's method of robbing pillars at Richards, which he reckoned would recover a million more tons of coal. In the 1902 anthracite strike, strikers attacked a train carrying non-union men to the Richards and Pennsylvania collieries, and the state sent troops. Under the Susquehanna companies the colliery added the Richards No. 4 mine, a concrete-block wash-house for the miners (1913), a long water-level tunnel and 150 steel cars (1914–15), and a shaft for rope haulage (1917). The state tables list it through 1932 (251,976 tons that year); it is missing in 1933, 1935 and 1938 and back by 1941 as Richards No. 4 and Richards No. 2, and Susquehanna's Richards produced 33,404 tons in 1945. The state registers record deaths there until 1945.",
+                                            "history":  "Work on the Richards colliery began in July 1892 on the north edge of Mount Carmel, and it shipped its first coal in June 1893. Two slopes were sunk 810 feet (two lifts) on the lower split of the Mammoth vein, and a large breaker was built that superintendent John L. Williams expected to ship 2,000 tons a day. That same month, mine foreman Thomas Williams was killed by a car that ran down the slope as he was being lowered. In 1897 the inspector described the Union Coal Company's method of robbing pillars at Richards, which he reckoned would recover a million more tons of coal. In the 1902 anthracite strike, strikers attacked a train carrying non-union men to the Richards and Pennsylvania collieries, and the state sent troops. Under the Susquehanna companies the colliery added the Richards No. 4 mine, a concrete-block wash-house for the miners (1913), a long water-level tunnel and 150 steel cars (1914–15), and a shaft for rope haulage (1917). The state tables list it through 1932 (251,976 tons that year); it is missing in 1933, 1935 and 1938 and back by 1941 as Richards No. 4 and Richards No. 2, and Susquehanna's Richards produced 33,404 tons in 1945. The state registers record deaths there until 1945. Newspapers fill in the end. After the breaker was abandoned, Richards coal was prepared at the Pennsylvania breaker. Water rose level by level in the shaft after the pumps were taken out of the bottom lift, and on February 29, 1940, the company ordered the shaft workings abandoned. The water level tunnel went idle that April 2, when Pennsylvania Colliery closed. In June 1941 the company said it would reopen the tunnel that summer, and in September 1945 it was abandoned for good, pretty well worked out. Its 30 men were offered work at Glen Burn and Maysville.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -4155,6 +4171,18 @@
                                           }
                                                        ],
                                             "sources":  [
+                                                            {
+                                                                "title":  "Shamokin News-Dispatch, February 29, 1940, p. 1 (\"Richards Mine to Be Closed by Susquehanna\") (Newspapers.com)",
+                                                                "url":  "https://www.newspapers.com/image/355587296/"
+                                                            },
+                                                            {
+                                                                "title":  "Shamokin News-Dispatch, June 24, 1941, p. 1 (Richards tunnel to be reopened) (Newspapers.com)",
+                                                                "url":  "https://www.newspapers.com/image/96800304/"
+                                                            },
+                                                            {
+                                                                "title":  "Mount Carmel Item, September 24, 1945, p. 1 (\"Mine Tunnel Is Abandoned\") (Newspapers.com)",
+                                                                "url":  "https://www.newspapers.com/image/75136428/"
+                                                            },
                                                             {
                                                                 "url":  "https://archive.org/details/reportsofinspect1893penn",
                                                                 "title":  "Reports of the Inspectors of Mines, 1893 and 1897 (the new Richards colliery; pillar robbing)"
@@ -4207,15 +4235,15 @@
                                             "county":  "Northumberland County",
                                             "nearest_town":  "Natalie (Mount Carmel Township), north-west of Mount Carmel",
                                             "operator":  "Natalie collieries (operators varied; the 1895 inspector report lists it under Patterson)",
-                                            "years_active":  "1890 (breaker begun July 16, 1890) – after 1947",
+                                            "years_active":  "1890 (breaker begun July 16, 1890) – about February 29, 1952",
                                             "year_opened":  1890,
-                                            "year_closed":  1947,
+                                            "year_closed":  1952,
                                             "closed_estimated":  true,
-                                            "closed_estimate_note":  "The state accident registers record deaths at Natalie until 1947; no closing date was found.",
-                                            "status":  "Former colliery beside the patch village of Natalie",
-                                            "confidence":  "Medium-high for location (breaker labeled on one company map; a second map marks the colliery about 140 m away). The breaker was begun in 1890 (Bell); closing year not found; deaths are recorded from 1895 to 1947.",
+                                            "closed_estimate_note":  "On February 29, 1952, the Shamokin News-Dispatch reported that the Natalie Coal Company was suspending work for three or four months. No report of the colliery reopening was found, and by August the railroad saw no hope of full-scale work starting again, so 1952 is used as the closing year.",
+                                            "status":  "Work suspended about February 29, 1952, and not known to have started again; former colliery beside the patch village of Natalie",
+                                            "confidence":  "Medium-high for location (breaker labeled on one company map; a second map marks the colliery about 140 m away). The breaker was begun in 1890 (Bell). The 1952 closing is good but not certain: it was announced as a temporary stop.",
                                             "location_note":  "Pin is on the breaker: \"Breaker\" labeled beside the railroad just west of Natalie village on PA Mine Map Atlas sheet BMSA_0602; the \"Natalie Colly.\" symbol on IAL_JM-0109 is about 140 m north-west. Accuracy about 50–80 m; not field-verified.",
-                                            "history":  "The Natalie colliery and its company village stood in the hills north-west of Mount Carmel, reached by the Mount Carmel \u0026 Natalie railroad. Bell\u0027s 1891 county history says work on the foundations of its large breaker began on July 16, 1890, and that it was expected to start shipping coal at the beginning of the next year. In February 1895, while a slope was being sunk, laborer Steve Barross was killed when a wagon ran down it after the safety blocks failed on a cold morning. In 1897 newspapers described the Natalie plant as worth about $2,000,000 and long tied up in litigation, with plans to put it back in operation. Company maps show the breaker beside the railroad at the west end of the village, with No. 1 slope and No. 1 Lykens slope nearby. In 1915 a new steel boiler house and a 7,500-foot water line were built. The state registers record deaths there until 1947. By May 1927 the old Natalie breaker was marked abandoned, replaced by the new Colonial breaker.",
+                                            "history":  "The Natalie colliery and its company village stood in the hills north-west of Mount Carmel, reached by the Mount Carmel \u0026 Natalie railroad. Bell\u0027s 1891 county history says work on the foundations of its large breaker began on July 16, 1890, and that it was expected to start shipping coal at the beginning of the next year. In February 1895, while a slope was being sunk, laborer Steve Barross was killed when a wagon ran down it after the safety blocks failed on a cold morning. In 1897 newspapers described the Natalie plant as worth about $2,000,000 and long tied up in litigation, with plans to put it back in operation. Company maps show the breaker beside the railroad at the west end of the village, with No. 1 slope and No. 1 Lykens slope nearby. In 1915 a new steel boiler house and a 7,500-foot water line were built. The state registers record deaths there until 1947. By May 1927 the old Natalie breaker was marked abandoned, replaced by the new Colonial breaker. On February 29, 1952, the Natalie Coal Company, owned by W. K. and R. Y. Moffat of Scranton, announced it was stopping work for three or four months because of a \"slow market.\" It had 72 men at the colliery. That August the Reading Company saw no hope of full-scale work starting again and asked to abandon the six-mile railroad to the breaker. By February 1955 the paper was calling it \"the former Natalie breaker.\"",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -4252,6 +4280,18 @@
                                           }
                                                        ],
                                             "sources":  [
+                                                            {
+                                                                "title":  "Shamokin News-Dispatch, February 29, 1952, p. 14 (\"Natalie Coal Company Suspends Operations\") (Newspapers.com)",
+                                                                "url":  "https://www.newspapers.com/image/355582412/"
+                                                            },
+                                                            {
+                                                                "title":  "Shamokin News-Dispatch, August 29, 1952, p. 2 (railroad to the Natalie breaker to be abandoned) (Newspapers.com)",
+                                                                "url":  "https://www.newspapers.com/image/355578260/"
+                                                            },
+                                                            {
+                                                                "title":  "Shamokin News-Dispatch, February 22, 1955, p. 1 (the former Natalie breaker) (Newspapers.com)",
+                                                                "url":  "https://www.newspapers.com/image/355596606/"
+                                                            },
                                                             {
                                                                 "url":  "https://archive.org/details/reportsofinspect1895penn",
                                                                 "title":  "Reports of the Inspectors of Mines, 1895 (Natalie colliery)"
@@ -4687,6 +4727,7 @@
                                             "photos":  [
                                                            {
                                                                "url":  "photos/hazel-dell-breaker-stereoview.jpg",
+                                                               "year": null,
                                                                "caption":  "The Hazel Dell breaker on the hillside, with loading chutes over the track below. Half of a stereoview, so it dates from before the breaker was torn down in 1889.",
                                                                "credit":  "Half of a stereoview made before 1889; publisher not shown. Original source unknown. Public domain in the U.S. by age."
                                                            }
@@ -4912,6 +4953,7 @@
                                             "photos":  [
                                                            {
                                                                "url":  "photos/logan-breaker.webp",
+                                                               "year": null,
                                                                "caption":  "Undated photo of the Logan Breaker near Centralia, taken sometime between 1881 and 1896.",
                                                                "credit":  "Original source unknown. Image found on the PA Oddities blog (http://paoddities.blogspot.com/2020/08/centralias-forgotten-neighbor-ghost.html)."
                                                            },
@@ -5328,7 +5370,7 @@
                                             "year_closed":  1943,
                                             "status":  "Breaker abandoned and gone",
                                             "confidence":  "Good for location (\"Breaker (abandoned)\" labeled on two company maps). Opening year confirmed by the 1900 state mine report. Closing year 1943 as given by a local history; the USGS (citing Reed and others, 1987) lists Greenough as closed in 1926, which may be when it was folded into the Colonial operation.",
-                                            "history":  "Greenough Colliery was built in 1899 on the site of the old Marion Colliery, just south of Marion Heights, and was named for Eben and Mary Greenough, the founders of the town. The state mine inspector reported the next year that the Greenough Red Ash Coal Co. had opened a new colliery: a shaft sunk 220 feet to the Buck Mountain (No. 4) vein, a tunnel driven to the Skidmore, and a breaker able to handle 400 tons a day. The company, with offices in Frackville, ran it through the 1910s, shipping 244,603 tons in 1912 and 193,438 in 1918. By 1925 the state accident registers list Greenough under the Colonial Collieries Co., which worked the neighboring Colonial colliery. By May 1927 its breaker was marked abandoned, replaced by the new Colonial breaker. Greenough closed in 1943, along with Colonial and the Richards tunnel.",
+                                            "history":  "Greenough Colliery was built in 1899 on the site of the old Marion Colliery, just south of Marion Heights, and was named for Eben and Mary Greenough, the founders of the town. The state mine inspector reported the next year that the Greenough Red Ash Coal Co. had opened a new colliery: a shaft sunk 220 feet to the Buck Mountain (No. 4) vein, a tunnel driven to the Skidmore, and a breaker able to handle 400 tons a day. The company, with offices in Frackville, ran it through the 1910s, shipping 244,603 tons in 1912 and 193,438 in 1918. By 1925 the state accident registers list Greenough under the Colonial Collieries Co., which worked the neighboring Colonial colliery. By May 1927 its breaker was marked abandoned, replaced by the new Colonial breaker. A local history says Greenough closed in 1943, along with Colonial and the Richards tunnel, but newspapers show the Richards tunnel was worked until September 1945.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -5610,6 +5652,7 @@
                                             "photos":  [
                                           {
                                               "url": "photos/elmwood-colliery-mahanoyhistory-1.webp",
+                                              "year": null,
                                               "caption": "\"Elmwood Breaker, Mahanoy City, Pa.\" (undated; the breaker stood from 1871 to 1896).",
                                               "credit": "Mahanoy Area Historical Society (https://mahanoyhistory.org/colliery-gallery.html). Photographer unknown. Public domain by age."
                                           },
@@ -5888,6 +5931,7 @@
                                             "photos":  [
                                           {
                                               "url": "photos/bear-run-colliery-mahanoyhistory-1.webp",
+                                              "year": null,
                                               "caption": "Bear Run Colliery breaker with three men in front (undated; the colliery closed about 1896).",
                                               "credit": "Mahanoy Area Historical Society (https://mahanoyhistory.org/collieries.html). Courtesy of Perry Pillar. Photographer unknown. Public domain by age."
                                           },
@@ -8230,6 +8274,7 @@
                                             "photos":  [
                                                            {
                                                                "url":  "photos/william-penn-colliery-1932.webp",
+                                                               "year": null,
                                                                "caption":  "William Penn Colliery, Shenandoah, from the Susquehanna Collieries Co. history in Coal Age, Oct. 1932.",
                                                                "credit":  "Coal Age, vol. 37 no. 10, October 1932, p. 353. Via Internet Archive (https://archive.org/details/sim_coal-age_1932-10_37_10/page/n4). Photographer not named; copyright status not confirmed (1932 magazine, likely not renewed)."
                                                            },
@@ -8565,6 +8610,7 @@
                                             "photos":  [
                                           {
                                               "url": "photos/turkey-run-colliery-mahanoyhistory-1.webp",
+                                              "year": null,
                                               "caption": "Turkey Run Colliery, Shenandoah: the head of the slope, mine cars and workers. The Mahanoy Area Historical Society dates it about 1910, but the colliery stopped working under its own name in 1900, so it may be older.",
                                               "credit": "Mahanoy Area Historical Society (https://mahanoyhistory.org/colliery-gallery.html). Photographer unknown. Rights not confirmed."
                                           },
@@ -8677,6 +8723,7 @@
                                                            },
                                                            {
                                                                "url":  "photos/packer-no-4-breaker-bretz.webp",
+                                                               "year": null,
                                                                "caption":  "The Packer No. 4 breaker, photographed by George M. Bretz. The catalog calls it \"No. 4 Philadelphia Coal Co.\"; that company opened Packer No. 4 in 1875.",
                                                                "credit":  "George M. Bretz. The Photography Collections, University of Maryland, Baltimore County (https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/141). UMBC asks to be contacted before publication."
                                                            },

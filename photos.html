@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Photos · Anthracite Collieries of Pennsylvania</title>
+  <meta name="description" content="Every photo, aerial and old map on the Anthracite Collieries of Pennsylvania map, by colliery, town or decade.">
+  <link rel="icon" href="icons/breaker.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="theme-color" content="#16181b">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Anthracite Collieries of Pennsylvania">
+  <meta property="og:title" content="Photos · Anthracite Collieries of Pennsylvania">
+  <meta property="og:description" content="Every photo, aerial and old map from the collieries map, by colliery, town or decade.">
+  <meta property="og:url" content="https://anthracite-history.github.io/anthracite-collieries/photos.html">
+  <meta property="og:image" content="https://anthracite-history.github.io/anthracite-collieries/icons/social-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;600&family=Stardos+Stencil:wght@700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/settings-store.js"></script>
+  <script src="js/util.js"></script>
+</head>
+<body class="page">
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Back to the map">
+      <img src="icons/breaker.svg" alt="" width="36" height="36">
+      <span class="brand-text">
+        <span class="brand-title">Anthracite Collieries</span>
+        <span class="brand-sub">of Pennsylvania</span>
+      </span>
+    </a>
+    <div class="site-menu" id="site-menu"></div>
+  </header>
+
+  <main class="page-main page-wide">
+    <h1>Photos</h1>
+    <p class="page-intro">Every photo, aerial and old map on this site. Tap one to see it full screen, with its credit and a link to the colliery.</p>
+
+    <div id="status" class="status" role="status" hidden></div>
+
+    <div class="memorial-tools">
+      <label class="visually-hidden" for="photo-search">Search the photos</label>
+      <input id="photo-search" class="cite-filter" type="search" placeholder="Search a colliery, town or word…" autocomplete="off">
+      <label class="visually-hidden" for="photo-show">Show</label>
+      <select id="photo-show">
+        <option value="">All pictures</option>
+        <option value="photo">Photos and postcards</option>
+        <option value="aerial">Aerials</option>
+        <option value="map">Maps and drawings</option>
+      </select>
+      <label class="visually-hidden" for="photo-group">Group by</label>
+      <select id="photo-group">
+        <option value="colliery">By colliery</option>
+        <option value="town">By nearest town</option>
+        <option value="decade">By decade</option>
+      </select>
+    </div>
+    <p class="section-intro" id="photo-total" aria-live="polite"></p>
+
+    <div id="photo-list"></div>
+
+    <p class="section-intro">Decades come from the dates in the captions, and some of those are estimates. Have a photo that isn't here? <a href="contribute.html">Send it in</a>.</p>
+  </main>
+
+  <script src="js/menu.js"></script>
+  <script src="js/lightbox.js"></script>
+  <script src="js/photos.js"></script>
+</body>
+</html>

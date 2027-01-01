@@ -14,6 +14,7 @@ settings.html            per-visitor settings (starting map, marker size, text s
 quiz.html                the Colliery Quiz (10 random questions per round)
 stats.html               By the Numbers: charts of the memorial names and the collieries
 updates.html             What's New: dated list of additions, from data/updates.json
+photos.html              every picture on the site, by colliery, nearest town or decade
 print.html               printable one-page sheet for a colliery (print.html#<id>)
 contribute.html          Send a Correction: turns a form into a pre-filled GitHub issue
 manifest.webmanifest     lets phones install the site as an app
@@ -24,6 +25,8 @@ data/updates.json        What's New entries, newest first; add one with each bat
 data/quiz-extra.json     hand-written quiz questions; edit or add your own (see below)
 css/style.css            all styling (map, side panel / phone bottom sheet, sources and about pages)
 js/app.js                map logic: layers, markers, filters, timeline, list, search, location, share links
+js/lightbox.js           the full-screen photo viewer, used by the map and the Photos page
+js/photos.js             builds the Photos page
 js/sources.js            builds the sources page
 js/menu.js               the Menu button (Map, Sources, About, Settings) on every page
 js/settings-store.js     saves/loads settings in the visitor's browser; used by every page
@@ -261,7 +264,7 @@ features, and don't leave one after the last feature.
 | `confidence` | no | How solid the research is, e.g. which dates rest on a single source. Shown in a box under the history, headed "How sure is this?". |
 | `photo_url` | no | A relative path (e.g. `photos/name.jpg`, with the file in a `photos/` folder) or a full `https://` URL. If it's missing or fails to load, the fallback image is shown. |
 | `photo_caption`, `photo_credit` | no | The credit should name the source *and* the license. |
-| `photos` | no | More photos for the same site, as a list of `{ "url": "photos/name.webp", "caption": "...", "credit": "..." }`. They show after `photo_url` in a gallery: arrows, a "2 / 5" counter, and swiping on phones. Every photo's credit is also listed on the Sources page. |
+| `photos` | no | More photos for the same site, as a list of `{ "url": "photos/name.webp", "caption": "...", "credit": "..." }`. They show after `photo_url` in a gallery: arrows, a "2 / 5" counter, and swiping on phones. Every photo's credit is also listed on the Sources page. The Photos page takes a picture's date from the first year in its caption and guesses its type from the words; to correct it, add `"year": 1905` (or `null` for not known) or `"kind": "photo"`, `"aerial"` or `"map"`. |
 | `sources` | no | A list. Each item can be a citation string, a URL (which becomes a link), or `{ "title", "url" }`. The **Sources** page combines every site's list. A source used by several sites (same URL) is listed once, with all of them. |
 | `sample` | no | `true` shows a red "SAMPLE — replace with real data" banner. Delete it from real entries. |
 
@@ -323,7 +326,7 @@ public link.
 1. On the new repo's page, click the link **"uploading an existing file"**. Or go to
    **Add file → Upload files**.
 2. Open this project folder in File Explorer and select everything inside it: `index.html`,
-   `sources.html`, `about.html`, `settings.html`, `quiz.html`, `memorial.html`, `stats.html`, `print.html`, `contribute.html`, `updates.html`, `manifest.webmanifest`, `sw.js`, `README.md`, and the `css`, `js`, `lib`, `data`, `icons` and `photos` folders. Drag them all into the browser
+   `sources.html`, `about.html`, `settings.html`, `quiz.html`, `memorial.html`, `stats.html`, `print.html`, `contribute.html`, `updates.html`, `photos.html`, `manifest.webmanifest`, `sw.js`, `README.md`, and the `css`, `js`, `lib`, `data`, `icons` and `photos` folders. Drag them all into the browser
    window.
    - Drag the folder's **contents**, not the folder itself. `index.html` must sit at the top level
      of the repo, or Pages will show a 404.

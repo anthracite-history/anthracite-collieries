@@ -109,11 +109,17 @@
     return m[3] ? MONTHS[+m[2] - 1] + ' ' + (+m[3]) + ', ' + m[1] : MONTHS[+m[2] - 1] + ' ' + m[1];
   }
 
-  // A colliery's main photo as { url, caption, credit }, or null.
+  // All of a colliery's photos as { url, caption, credit }: photo_url first, then "photos".
+  function photosOf(p) {
+    return [{ url: p.photo_url, caption: p.photo_caption, credit: p.photo_credit }]
+      .concat(p.photos || [])
+      .map(function (ph) { return typeof ph === 'string' ? { url: ph } : ph; })
+      .filter(function (ph) { return ph && ph.url; });
+  }
+
+  // A colliery's main photo, or null.
   function firstPhoto(p) {
-    if (p.photo_url) return { url: p.photo_url, caption: p.photo_caption, credit: p.photo_credit };
-    var ph = (Array.isArray(p.photos) ? p.photos : [])[0];
-    return ph ? (typeof ph === 'string' ? { url: ph } : ph) : null;
+    return photosOf(p)[0] || null;
   }
 
   // Pin color for each coal field (lowercase, without "Field").
@@ -132,6 +138,6 @@
     escapeHtml: escapeHtml, slugify: slugify, isHttpUrl: isHttpUrl, hashId: hashId,
     operatorsOf: operatorsOf, FIELD_COLORS: FIELD_COLORS,
     plain: plain, typoDistance: typoDistance, typosAllowed: typosAllowed, nameMatch: nameMatch,
-    niceDate: niceDate, firstPhoto: firstPhoto
+    niceDate: niceDate, firstPhoto: firstPhoto, photosOf: photosOf
   };
 })();

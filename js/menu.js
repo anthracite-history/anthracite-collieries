@@ -1,4 +1,4 @@
-/* Site menu (Map, What's New, Quiz, In Memoriam, By the Numbers, Send a Correction, Sources, About, Settings), built into <div id="site-menu"> on every page. */
+/* Site menu (Map, Photos, What's New, Quiz, In Memoriam, By the Numbers, Send a Correction, Sources, About, Settings), built into <div id="site-menu"> on every page. */
 (function () {
   'use strict';
 
@@ -15,11 +15,13 @@
     contribute: '<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>',
     stats: '<path d="M3 21h18"/><path d="M6 17v-5M11 17V6M16 17v-8M21 17v-3"/>',
     updates: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>',
+    photos: '<rect x="3" y="5" width="18" height="14" rx="1.5"/><circle cx="8.5" cy="10" r="1.5"/><path d="M21 16l-5-5-8 8"/>',
     menu: '<path d="M4 7h16M4 12h16M4 17h16"/>'
   };
 
   var PAGES = [
     { href: 'index.html', label: 'Map', note: 'Explore the collieries', icon: 'map' },
+    { href: 'photos.html', label: 'Photos', note: 'Every picture, by colliery, town or decade', icon: 'photos' },
     { href: 'updates.html', label: 'What\u2019s New', note: 'Recent additions and corrections', icon: 'updates' },
     { href: 'quiz.html', label: 'Quiz', note: 'Test what you know', icon: 'quiz' },
     { href: 'memorial.html', label: 'In Memoriam', note: 'The men and boys who died here', icon: 'memorial' },

@@ -4,16 +4,17 @@
    Map background images are left to the browser: their providers don't allow storing them. */
 'use strict';
 
-var VERSION = 'v6';
+var VERSION = 'v7';
 var SHELL = 'collieries-shell-' + VERSION;
 var PHOTOS = 'collieries-photos';   // kept across versions: a changed photo needs a new file name
 
 var FILES = [
   './', 'index.html', 'memorial.html', 'stats.html', 'quiz.html', 'sources.html', 'about.html',
-  'settings.html', 'contribute.html', 'print.html', 'secret.html', 'updates.html',
+  'settings.html', 'contribute.html', 'print.html', 'secret.html', 'updates.html', 'photos.html',
   'css/style.css', 'css/print-sheet.css',
   'js/settings-store.js', 'js/util.js', 'js/menu.js', 'js/app.js', 'js/secrets.js', 'js/memorial.js',
   'js/stats.js', 'js/quiz.js', 'js/sources.js', 'js/settings-page.js', 'js/contribute.js', 'js/print.js', 'js/updates.js',
+  'js/lightbox.js', 'js/photos.js',
   'data/collieries.geojson', 'data/memorial.json', 'data/glossary.json', 'data/quiz-extra.json', 'data/updates.json', 'data/railroads.geojson',
   'icons/breaker.svg', 'icons/no-photo.svg', 'icons/icon-192.png', 'icons/apple-touch-icon.png', 'manifest.webmanifest',
   'lib/leaflet/leaflet.css', 'lib/leaflet/leaflet.js', 'lib/leaflet/images/layers.png', 'lib/leaflet/images/layers-2x.png',

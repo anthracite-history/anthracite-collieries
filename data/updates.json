@@ -1,6 +1,42 @@
 {
   "updates": [
     {
+      "date": "2026-12-31T23:30:19-05:00",
+      "title": "Closing dates for six collieries",
+      "items": [
+        {
+          "text": "Pennsylvania Colliery closed April 2, 1940, because of water in the mine.",
+          "link": "index.html#pennsylvania-colliery"
+        },
+        {
+          "text": "The Richards shaft was abandoned February 29, 1940, and its tunnel in September 1945.",
+          "link": "index.html#richards-colliery"
+        },
+        {
+          "text": "The last Hickory Ridge slope was abandoned July 25, 1949. The company had announced the end of the breaker in 1919.",
+          "link": "index.html#hickory-ridge-colliery"
+        },
+        {
+          "text": "Natalie stopped work about February 29, 1952, and is not known to have reopened.",
+          "link": "index.html#natalie-colliery"
+        },
+        {
+          "text": "Locust Gap and Locust Spring are no longer marked as estimates. The state report shows the mine closed in January 1955.",
+          "link": "index.html#locust-gap-colliery"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27T21:30:32-05:00",
+      "title": "New Photos page",
+      "items": [
+        {
+          "text": "Every photo, aerial and old map on the site is now on one page. You can search them and sort by colliery, nearest town or decade.",
+          "link": "photos.html"
+        }
+      ]
+    },
+    {
       "date": "2026-12-27T20:38:29-05:00",
       "title": "Sioux Colliery: three aerials and new dates",
       "items": [

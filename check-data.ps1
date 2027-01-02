@@ -54,6 +54,18 @@ foreach ($q in (Get-Content data\quiz-extra.json -Raw -Encoding UTF8 | ConvertFr
   if (@($q.wrong) -contains $q.answer) { $problems.Add("Quiz: answer is also a wrong choice: $($q.question)") }
 }
 
+$fires = (Get-Content data\fires.json -Raw -Encoding UTF8 | ConvertFrom-Json).fires
+$lastDay = ''
+foreach ($x in $fires) {
+  if ($x.date -notmatch '^\d{4}(-\d{2}(-\d{2})?)?$' -or -not $x.when -or -not $x.name -or -not $x.text) { $problems.Add("Fires: '$($x.name)' $($x.date) needs a date, when, name and text") }
+  if ($x.colliery -and -not $ids[$x.colliery]) { $problems.Add("Fires: unknown colliery '$($x.colliery)'") }
+  if (-not $x.colliery -and -not $x.source) { $problems.Add("Fires: '$($x.name)' $($x.date) is not on the map, so it needs a source") }
+  if ("$($x.date)".Length -eq 10) {
+    if ($x.date -lt $lastDay) { $problems.Add("Fires: '$($x.name)' $($x.date) is not in oldest-first order") }
+    $lastDay = $x.date
+  }
+}
+
 $prev = $null
 foreach ($u in (Get-Content data\updates.json -Raw -Encoding UTF8 | ConvertFrom-Json).updates) {
   # Dates need a time zone, e.g. 2026-12-24T20:32:38-05:00 (PowerShell 7 may already have parsed them).

@@ -15,18 +15,21 @@ quiz.html                the Colliery Quiz (10 random questions per round)
 stats.html               By the Numbers: charts of the memorial names and the collieries
 updates.html             What's New: dated list of additions, from data/updates.json
 photos.html              every picture on the site, by colliery, nearest town or decade
+fires.html               Breaker Fires: breakers that burned, from data/fires.json
 print.html               printable one-page sheet for a colliery (print.html#<id>)
 contribute.html          Send a Correction: turns a form into a pre-filled GitHub issue
 manifest.webmanifest     lets phones install the site as an app
 sw.js                    offline support: keeps the pages, data and seen photos
 data/glossary.json       mining words explained in the histories and on the About page; edit freely
 data/railroads.geojson   railroad lines: from OpenStreetMap (ODbL), plus breaker tracks traced from old USGS maps
+data/fires.json          breaker fires, oldest first; "colliery" is an id from collieries.geojson, or null if not on the map
 data/updates.json        What's New entries, newest first; add one with each batch of new material
 data/quiz-extra.json     hand-written quiz questions; edit or add your own (see below)
 css/style.css            all styling (map, side panel / phone bottom sheet, sources and about pages)
 js/app.js                map logic: layers, markers, filters, timeline, list, search, location, share links
 js/lightbox.js           the full-screen photo viewer, used by the map and the Photos page
 js/photos.js             builds the Photos page
+js/fires.js              builds the Breaker Fires page
 js/sources.js            builds the sources page
 js/menu.js               the Menu button (Map, Sources, About, Settings) on every page
 js/settings-store.js     saves/loads settings in the visitor's browser; used by every page
@@ -326,7 +329,7 @@ public link.
 1. On the new repo's page, click the link **"uploading an existing file"**. Or go to
    **Add file → Upload files**.
 2. Open this project folder in File Explorer and select everything inside it: `index.html`,
-   `sources.html`, `about.html`, `settings.html`, `quiz.html`, `memorial.html`, `stats.html`, `print.html`, `contribute.html`, `updates.html`, `photos.html`, `manifest.webmanifest`, `sw.js`, `README.md`, and the `css`, `js`, `lib`, `data`, `icons` and `photos` folders. Drag them all into the browser
+   `sources.html`, `about.html`, `settings.html`, `quiz.html`, `memorial.html`, `stats.html`, `print.html`, `contribute.html`, `updates.html`, `photos.html`, `fires.html`, `manifest.webmanifest`, `sw.js`, `README.md`, and the `css`, `js`, `lib`, `data`, `icons` and `photos` folders. Drag them all into the browser
    window.
    - Drag the folder's **contents**, not the folder itself. `index.html` must sit at the top level
      of the repo, or Pages will show a 404.

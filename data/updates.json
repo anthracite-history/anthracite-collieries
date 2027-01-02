@@ -1,6 +1,44 @@
 {
   "updates": [
     {
+      "date": "2027-01-01T19:34:15-05:00",
+      "title": "New page: Breaker Fires",
+      "items": [
+        {
+          "text": "57 breaker fires from 1863 to 2007, with dates, losses and sources. It is in the menu.",
+          "link": "fires.html"
+        },
+        {
+          "text": "Centralia's breaker burned on November 11, 1870, and again on July 15, 1879.",
+          "link": "index.html#centralia-colliery"
+        },
+        {
+          "text": "Ellangowan's breaker burned on January 5, 1878, not in 1877.",
+          "link": "index.html#ellangowan-colliery"
+        },
+        {
+          "text": "Mount Carmel's breaker burned on February 26, 1880, a loss of about $35,000.",
+          "link": "index.html#mount-carmel-colliery"
+        },
+        {
+          "text": "Colbert's breaker burned on May 4, 1891.",
+          "link": "index.html#colbert-colliery"
+        },
+        {
+          "text": "The old Reno breaker burned on December 12, 1894.",
+          "link": "index.html#reno-colliery"
+        },
+        {
+          "text": "Primrose was still working in August 1914 and sent its coal to the Trenton breaker.",
+          "link": "index.html#primrose-colliery"
+        },
+        {
+          "text": "15 names added for Packer No. 2, 3, 4 and 5.",
+          "link": "memorial.html"
+        }
+      ]
+    },
+    {
       "date": "2027-01-01T18:22:27-05:00",
       "title": "101 more names, breaker fires dated, and closing years fixed",
       "items": [

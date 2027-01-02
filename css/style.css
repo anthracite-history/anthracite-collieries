@@ -2234,6 +2234,13 @@ html[data-theme="light"] .rail-key.active { border-top-color: #6a6256; }
 .glossary dd { margin: 2px 0 0; color: var(--text-soft); }
 .rail-key.spur { border-top: 3px dotted #5fd38d; }
 
+/* Breaker Fires page */
+.fire-list { list-style: none; margin: 8px 0 0; padding: 0; }
+.fire-list li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.fire-list h3 { margin: 0; font-size: 1.05rem; }
+.fire-list p { margin: 4px 0 0; color: var(--text-soft); }
+.fire-list .fire-meta { font-size: 0.9rem; color: var(--muted); }
+
 /* Photos page */
 .page-wide { max-width: 1200px; }
 .photo-group h2 a { color: inherit; text-decoration-color: var(--accent); }

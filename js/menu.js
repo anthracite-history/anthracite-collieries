@@ -1,4 +1,4 @@
-/* Site menu (Map, Photos, What's New, Quiz, In Memoriam, By the Numbers, Send a Correction, Sources, About, Settings), built into <div id="site-menu"> on every page. */
+/* Site menu (Map, Photos, What's New, Quiz, In Memoriam, Breaker Fires, By the Numbers, Send a Correction, Sources, About, Settings), built into <div id="site-menu"> on every page. */
 (function () {
   'use strict';
 
@@ -16,6 +16,7 @@
     stats: '<path d="M3 21h18"/><path d="M6 17v-5M11 17V6M16 17v-8M21 17v-3"/>',
     updates: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>',
     photos: '<rect x="3" y="5" width="18" height="14" rx="1.5"/><circle cx="8.5" cy="10" r="1.5"/><path d="M21 16l-5-5-8 8"/>',
+    fires: '<path d="M12 3c1 3.5 5.5 5.5 5.5 11a5.5 5.5 0 0 1-11 0c0-2 .8-3.4 2-4.5.2 1.7 1 2.5 2 2.8C10 9 10.5 6 12 3z"/>',
     menu: '<path d="M4 7h16M4 12h16M4 17h16"/>'
   };
 
@@ -25,6 +26,7 @@
     { href: 'updates.html', label: 'What\u2019s New', note: 'Recent additions and corrections', icon: 'updates' },
     { href: 'quiz.html', label: 'Quiz', note: 'Test what you know', icon: 'quiz' },
     { href: 'memorial.html', label: 'In Memoriam', note: 'The men and boys who died here', icon: 'memorial' },
+    { href: 'fires.html', label: 'Breaker Fires', note: 'Breakers that burned, with dates and losses', icon: 'fires' },
     { href: 'stats.html', label: 'By the Numbers', note: 'Charts of the memorial and collieries', icon: 'stats' },
     { href: 'sources.html', label: 'Sources', note: 'Every citation and photo credit', icon: 'sources' },
     { href: 'contribute.html', label: 'Send a Correction', note: 'A date, a photo or a missing name', icon: 'contribute' },

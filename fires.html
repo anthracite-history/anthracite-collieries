@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Breaker Fires · Anthracite Collieries of Pennsylvania</title>
+  <meta name="description" content="Coal breakers lost to fire in the Pennsylvania anthracite fields, with dates, losses and sources.">
+  <link rel="icon" href="icons/breaker.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="theme-color" content="#16181b">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Anthracite Collieries of Pennsylvania">
+  <meta property="og:title" content="Breaker Fires · Anthracite Collieries of Pennsylvania">
+  <meta property="og:description" content="Coal breakers lost to fire, with dates, losses and sources.">
+  <meta property="og:url" content="https://anthracite-history.github.io/anthracite-collieries/fires.html">
+  <meta property="og:image" content="https://anthracite-history.github.io/anthracite-collieries/icons/social-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;600&family=Stardos+Stencil:wght@700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/settings-store.js"></script>
+  <script src="js/util.js"></script>
+</head>
+<body class="page">
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Back to the map">
+      <img src="icons/breaker.svg" alt="" width="36" height="36">
+      <span class="brand-text">
+        <span class="brand-title">Anthracite Collieries</span>
+        <span class="brand-sub">of Pennsylvania</span>
+      </span>
+    </a>
+    <div class="site-menu" id="site-menu"></div>
+  </header>
+
+  <main class="page-main">
+    <h1>Breaker Fires</h1>
+    <p class="page-intro">Breakers were tall wooden buildings full of coal dust and grease, and many of them burned. These are the fires found so far. Tap a name to see the colliery on the map.</p>
+
+    <div id="status" class="status" role="status" hidden></div>
+
+    <div class="memorial-tools">
+      <label class="visually-hidden" for="fire-search">Search the fires</label>
+      <input id="fire-search" class="cite-filter" type="search" placeholder="Search a colliery, year or word…" autocomplete="off">
+      <label class="visually-hidden" for="fire-sort">Order</label>
+      <select id="fire-sort">
+        <option value="">Oldest first</option>
+        <option value="new">Newest first</option>
+        <option value="loss">Largest loss first</option>
+      </select>
+    </div>
+    <p class="section-intro" id="fire-total" aria-live="polite"></p>
+
+    <div id="fire-list"></div>
+
+    <p class="section-intro">This list is not complete. Losses are in the dollars of the time, as the newspapers gave them. Underground mine fires are not included. Know of another one? <a href="contribute.html">Send it in</a>.</p>
+  </main>
+
+  <script src="js/menu.js"></script>
+  <script src="js/fires.js"></script>
+</body>
+</html>

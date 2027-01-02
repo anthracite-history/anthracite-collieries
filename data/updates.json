@@ -1,6 +1,32 @@
 {
   "updates": [
     {
+      "date": "2027-01-01T20:52:12-05:00",
+      "title": "On this day, and the Skytop Breaker",
+      "items": [
+        {
+          "text": "The map now shows what happened on today's date in an earlier year: a fire, an opening or closing, and a name from the memorial.",
+          "link": "index.html"
+        },
+        {
+          "text": "New pin: the Skytop Breaker south of Mahanoy City, which burned on January 9, 1968.",
+          "link": "index.html#skytop-breaker"
+        },
+        {
+          "text": "Exact dates for three more breaker fires: North Mahanoy (April 9, 1870), Neilson (May 16, 1890) and Oneida (March 29, 1893).",
+          "link": "fires.html"
+        },
+        {
+          "text": "More on the fires at the Glosek, Dragondale and Pickaway breakers, and where they stood.",
+          "link": "fires.html"
+        },
+        {
+          "text": "In 1914 one giant breaker at Packer No. 4 handled the coal of five mines and five strippings.",
+          "link": "index.html#packer-no-4-colliery"
+        }
+      ]
+    },
+    {
       "date": "2027-01-01T19:34:15-05:00",
       "title": "New page: Breaker Fires",
       "items": [

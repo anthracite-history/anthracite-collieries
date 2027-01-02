@@ -66,6 +66,11 @@ foreach ($x in $fires) {
   }
 }
 
+foreach ($m in (Get-Content data\milestones.json -Raw -Encoding UTF8 | ConvertFrom-Json).milestones) {
+  if ($m.Count -ne 3 -or $m[0] -notmatch '^\d{4}-\d{2}-\d{2}$' -or -not $m[2]) { $problems.Add("Milestones: bad row '$m'") }
+  elseif (-not $ids[$m[1]]) { $problems.Add("Milestones: unknown colliery '$($m[1])'") }
+}
+
 $prev = $null
 foreach ($u in (Get-Content data\updates.json -Raw -Encoding UTF8 | ConvertFrom-Json).updates) {
   # Dates need a time zone, e.g. 2026-12-24T20:32:38-05:00 (PowerShell 7 may already have parsed them).

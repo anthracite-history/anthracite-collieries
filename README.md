@@ -23,6 +23,7 @@ sw.js                    offline support: keeps the pages, data and seen photos
 data/glossary.json       mining words explained in the histories and on the About page; edit freely
 data/railroads.geojson   railroad lines: from OpenStreetMap (ODbL), plus breaker tracks traced from old USGS maps
 data/fires.json          breaker fires, oldest first; "colliery" is an id from collieries.geojson, or null if not on the map
+data/milestones.json     openings and closings with an exact date, for the On this day card
 data/updates.json        What's New entries, newest first; add one with each batch of new material
 data/quiz-extra.json     hand-written quiz questions; edit or add your own (see below)
 css/style.css            all styling (map, side panel / phone bottom sheet, sources and about pages)
@@ -30,6 +31,7 @@ js/app.js                map logic: layers, markers, filters, timeline, list, se
 js/lightbox.js           the full-screen photo viewer, used by the map and the Photos page
 js/photos.js             builds the Photos page
 js/fires.js              builds the Breaker Fires page
+js/on-this-day.js        the On this day card on the map: fires, milestones and memorial names for today's date
 js/sources.js            builds the sources page
 js/menu.js               the Menu button (Map, Sources, About, Settings) on every page
 js/settings-store.js     saves/loads settings in the visitor's browser; used by every page

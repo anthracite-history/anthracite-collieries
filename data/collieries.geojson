@@ -5241,11 +5241,15 @@
                                             "year_closed":  1931,
                                             "status":  "Mining stopped January 7, 1931 and the mine was left to flood; breaker and boiler house removed in 1935",
                                             "confidence":  "Good. Breaker labeled on two company maps. Opening year (1858, first shipment 1860) and exact last day of mining (January 7, 1931) from the Reading Anthracite Co. historian.",
-                                            "history":  "North Mahanoy, long called Silliman\u0027s Colliery, was opened in 1858 by James and Edward Silliman with a drift driven west on the south dip of the Seven Foot vein just north of Mahanoy City, next to the Mahanoy City Colliery. The first shipment, 540 tons, went out in 1860 (Thomas L. Thomas gives 1861). Five drifts on the Mammoth vein followed. A first slope was sunk in 1869, and in 1870 a fire destroyed the breaker and other buildings at a loss of $60,000 (Thomas L. Thomas gives 1869). The Sillimans then sold to Rommel, Hill \u0026 Harris, who built a new breaker and sank a new slope. The Philadelphia \u0026 Reading Coal and Iron Co. bought the colliery in 1873 and sank a second slope. In 1897 the neighboring Schuylkill Colliery was abandoned and merged into North Mahanoy, and coal from both was prepared in a remodeled and enlarged breaker. Electric haulage came in 1910. All mining stopped on January 7, 1931, and the colliery was left to fill with water. The breaker and boiler house were removed in 1935. By 1928 North Mahanoy had shipped 17,148,258 tons.",
+                                            "history":  "North Mahanoy, long called Silliman\u0027s Colliery, was opened in 1858 by James and Edward Silliman with a drift driven west on the south dip of the Seven Foot vein just north of Mahanoy City, next to the Mahanoy City Colliery. The first shipment, 540 tons, went out in 1860 (Thomas L. Thomas gives 1861). Five drifts on the Mammoth vein followed. A first slope was sunk in 1869, and on the night of April 9, 1870 a fire destroyed the breaker and other buildings at a loss of $60,000, with $20,000 of insurance. A newspaper called it arson. Two new 60-horsepower engines were lost. (Thomas L. Thomas gives 1869.) The Sillimans then sold to Rommel, Hill \u0026 Harris, who built a new breaker and sank a new slope. The Philadelphia \u0026 Reading Coal and Iron Co. bought the colliery in 1873 and sank a second slope. In 1897 the neighboring Schuylkill Colliery was abandoned and merged into North Mahanoy, and coal from both was prepared in a remodeled and enlarged breaker. Electric haulage came in 1910. All mining stopped on January 7, 1931, and the colliery was left to fill with water. The breaker and boiler house were removed in 1935. By 1928 North Mahanoy had shipped 17,148,258 tons.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
                                             "sources":  [
+                                                {
+                                                    "title": "Harrisburg Telegraph, April 12, 1870, p. 4, \"Burning of a Coal Breaker\" (E. Silliman \u0026 Co.)",
+                                                    "url": "https://www.newspapers.com/image/44276601/"
+                                                },
                                                             {
                                                                 "title":  "Frank Blase, \"Coal Castles: North Mahanoy Colliery (1858-1935)\", Pottsville Republican \u0026 Herald, July 26, 1997 (reprinted by Lykens Valley History)",
                                                                 "url":  "https://www.lykensvalley.org/?p=55199"
@@ -7893,11 +7897,15 @@
                                             "year_opened":  1863,
                                             "status":  "Breaker no longer standing",
                                             "confidence":  "Good for location (the breaker is drawn on two atlas maps and on the 1891 Sanborn map). Dates are from the Reading Anthracite Co. historian, whose article runs to 1928; the closing year was not found.",
-                                            "history":  "Franklin B. Kaercher and George Huntzinger opened a drift west on the Mammoth vein in 1863 and shipped 1,523 tons in 1864. Col. Henry L. Cake\u0027s Girard Mutual Coal Company followed in 1865, and the Philadelphia Coal Company leased it in 1868 and sank a 390-foot slope worked with cages. The Lehigh Valley Coal Company bought control in 1874 and sank a second, 675-foot slope 150 yards east. The colliery was known as Packer No. 2 by 1881. Its breaker burned on October 12, 1882, and a new one was built on the same site; the company also absorbed the Shenandoah No. 2 and Packer No. 4 workings. A fire that started on the third level on August 24, 1885 forced the mine to be flooded, and it stood idle for two years and eight months. The 1891 Sanborn map shows the breaker on the Lehigh Valley main track below Lost Creek village, fed by a trestle from the slope. Its slopes reached a fifth level in 1904, and the Mammoth tender slope was electrified in 1923. Shipments totaled 6,163,964 tons by 1928. In 1920 the state credits it with 210,779 tons, \"Coal prepared at Packer No. 4 breaker\". It is not listed in 1931, and in 1933–36 only maintenance men are listed; from 1939 there are only \"Packer No. 2 Strip\" and \"Packer No. 2 Bank\" rows. The Strauch \u0026 Cochran colliery map of 1871 lists \"Shenandoah 2\" under the Philadelphia Coal Co., on Girard Estate land, with 80,263 tons shipped in 1870.",
+                                            "history":  "Franklin B. Kaercher and George Huntzinger opened a drift west on the Mammoth vein in 1863 and shipped 1,523 tons in 1864. Col. Henry L. Cake\u0027s Girard Mutual Coal Company followed in 1865, and the Philadelphia Coal Company leased it in 1868 and sank a 390-foot slope worked with cages. The Lehigh Valley Coal Company bought control in 1874 and sank a second, 675-foot slope 150 yards east. The colliery was known as Packer No. 2 by 1881. Its breaker burned on October 12, 1882, and a new one was built on the same site; the company also absorbed the Shenandoah No. 2 and Packer No. 4 workings. A fire that started on the third level on August 24, 1885 forced the mine to be flooded, and it stood idle for two years and eight months. The 1891 Sanborn map shows the breaker on the Lehigh Valley main track below Lost Creek village, fed by a trestle from the slope. The Packer mines had their own division headquarters at Lost Creek until the company closed it, some years before 1914. Its slopes reached a fifth level in 1904, and the Mammoth tender slope was electrified in 1923. Shipments totaled 6,163,964 tons by 1928. In 1920 the state credits it with 210,779 tons, \"Coal prepared at Packer No. 4 breaker\". It is not listed in 1931, and in 1933–36 only maintenance men are listed; from 1939 there are only \"Packer No. 2 Strip\" and \"Packer No. 2 Bank\" rows. The Strauch \u0026 Cochran colliery map of 1871 lists \"Shenandoah 2\" under the Philadelphia Coal Co., on Girard Estate land, with 80,263 tons shipped in 1870.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
                                             "sources":  [
+                                                {
+                                                    "title": "Pottsville Republican, March 14, 1914, p. 1, \"The Packer Collieries Made Many Fortunes in Early Mining Days\"",
+                                                    "url": "https://www.newspapers.com/image/449712690/"
+                                                },
                                                             {
                                                                 "title":  "Frank Blase, \"Coal Castles: Shenandoah Lost Creek Colliery (Packer No. 2)\", Pottsville Republican \u0026 Herald, June 6, 1998 (reprinted by Lykens Valley History)",
                                                                 "url":  "https://www.lykensvalley.org/coal-castles-shenandoah-lost-creek-colliery-packer-no-2/"
@@ -8810,11 +8818,15 @@
                                             "year_opened":  1875,
                                             "status":  "Breaker no longer standing",
                                             "confidence":  "Good for dates: the 1875 opening is stated by Munsell (1881); 1933 is the last year the state tables show coal produced. Location is good (breaker labeled on three company maps).",
-                                            "history":  "One of the Lehigh Valley Coal Company's Packer collieries around Lost Creek, named for the railroad's founder Asa Packer. The Historical Society of Pennsylvania holds the company's engineer's records for Packer Nos. 3 and 4 for 1884-1885. In the 1890s the Shenandoah Herald reported a cave-in under the Lehigh Valley Railroad here and several fatal accidents. In 1890 the colliery had been idle for some time because of the depressed coal trade. It did not work in 1900, while the old breaker was taken down and a large new breaker, built to prepare 3,000 tons a day, was put up to handle the coal of Packer Nos. 2 and 3 as well. The company consolidated it with Packer No. 2 (Shenandoah Lost Creek), and in 1904 a Packer No. 2 slope was extended to connect underground with Packer No. 4's workings. A gas explosion on August 22, 1891, killed Joe Pifer and Anthony Miskill. State accident registers list it every year from 1899 to 1917. Munsell's 1881 county history says \"The colliery was opened in 1875 by the Philadelphia Coal Company.\" In 1933 it produced only 1,005 tons, used as colliery fuel; in 1934–36 it kept 11 to 13 men and produced nothing, and from 1939 the state reports it under the Weston breaker, \"Formerly Packer 2-3-4 operated by Lehigh Valley Coal Company.\"",
+                                            "history":  "One of the Lehigh Valley Coal Company's Packer collieries around Lost Creek, named for the railroad's founder Asa Packer. The Historical Society of Pennsylvania holds the company's engineer's records for Packer Nos. 3 and 4 for 1884-1885. In the 1890s the Shenandoah Herald reported a cave-in under the Lehigh Valley Railroad here and several fatal accidents. In 1890 the colliery had been idle for some time because of the depressed coal trade. It did not work in 1900, while the old breaker was taken down and a large new breaker, built to prepare 3,000 tons a day, was put up to handle the coal of Packer Nos. 2 and 3 as well. The company consolidated it with Packer No. 2 (Shenandoah Lost Creek), and in 1904 a Packer No. 2 slope was extended to connect underground with Packer No. 4's workings. By 1914 this one breaker prepared the coal of all five Packer mines and five strippings: about 800,000 tons in the year before, and 87,000 tons in its best month. It once dumped 1,364 mine cars in a nine-hour day. The five mines had 1,100 men inside and 500 outside. A gas explosion on August 22, 1891, killed Joe Pifer and Anthony Miskill. State accident registers list it every year from 1899 to 1917. Munsell's 1881 county history says \"The colliery was opened in 1875 by the Philadelphia Coal Company.\" In 1933 it produced only 1,005 tons, used as colliery fuel; in 1934–36 it kept 11 to 13 men and produced nothing, and from 1939 the state reports it under the Weston breaker, \"Formerly Packer 2-3-4 operated by Lehigh Valley Coal Company.\"",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
                                             "sources":  [
+                                                {
+                                                    "title": "Pottsville Republican, March 14, 1914, p. 1, \"The Packer Collieries Made Many Fortunes in Early Mining Days\"",
+                                                    "url": "https://www.newspapers.com/image/449712690/"
+                                                },
                                                             {
                                                                 "title":  "Frank Blase, \"Coal Castles: Shenandoah Lost Creek Colliery (Packer No. 2)\"",
                                                                 "url":  "https://www.lykensvalley.org/coal-castles-shenandoah-lost-creek-colliery-packer-no-2/"
@@ -9865,6 +9877,83 @@
                      {
                          "type": "Feature",
                          "properties": {
+                             "id": "skytop-breaker",
+                             "name": "Skytop Breaker",
+                             "other_names": [
+                                 "Skytop Coal Company breaker"
+                             ],
+                             "type": "breaker",
+                             "operators": [
+                                 "Skytop Coal Company"
+                             ],
+                             "related": [
+                                 {
+                                     "id": "new-boston-colliery",
+                                     "note": "Skytop and New Boston were neighbors on the mountain south of Mahanoy City."
+                                 }
+                             ],
+                             "field": "Western Middle",
+                             "county": "Schuylkill County",
+                             "nearest_town": "Mahanoy Township, between Vulcan and New Boston",
+                             "operator": "Skytop Coal Company (Daniel Pereira and Jose Mendez; Felix DiCasimirro from July 1967)",
+                             "year_opened": 1948,
+                             "year_closed": 1968,
+                             "opened_estimated": true,
+                             "opened_estimate_note": "Estimated. A 1968 newspaper says the breaker was built about 20 years before, and the state report for 1948 is the first one found that names it.",
+                             "years_active": "About 1948 – January 9, 1968 (burned)",
+                             "status": "Destroyed by fire on January 9, 1968. Gone by the August 1971 aerial photo.",
+                             "history": "An independent coal breaker on Vulcan Mountain, south of Mahanoy City. Daniel Pereira of Mahanoy City and Jose Mendez of Shenandoah Heights built it about 1948. It cleaned coal for many small mines and sold it to local truckers. It closed early in 1967, which left people in the area with only two places to buy prepared coal. Felix DiCasimirro of Morea bought it that July, repaired it and gave work to 15 people. At about 1 a.m. on January 9, 1968 DiCasimirro drove up to check on the plant and saw flames coming from the boiler house. It was below zero, with a heavy wind, and ice kept the firemen from using their water. They saved eight trucks and a loader, but the breaker was lost. All of its coal pockets were full. No cause was found. The state report gives the date as January 8, but two newspapers printed on January 9 say it burned that morning.",
+                             "photos": [
+                                 {
+                                     "url": "photos/skytop-breaker-aerial-1958.webp",
+                                     "caption": "The Skytop Breaker from overhead, September 13, 1958. It is right of center, between the dark pond and the loop road. The name comes from matching newspaper descriptions to this photo.",
+                                     "credit": "U.S. Department of Agriculture aerial photograph, September 13, 1958, frame AQS-4R-183 (detail). Penn Pilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_091358_aqs_4r_183.jpg). Public domain."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "The Record American (Mahanoy City), January 9, 1968, p. 1 (fire destroys Skytop Breaker)",
+                                     "url": "https://www.newspapers.com/image/943875134/"
+                                 },
+                                 {
+                                     "title": "Pottsville Republican, January 9, 1968, p. 1, \"Fire Destroys Skytop Breaker\"",
+                                     "url": "https://www.newspapers.com/image/465982168/"
+                                 },
+                                 {
+                                     "title": "Pottsville Republican, July 29, 1967, p. 7, \"Skytop Breaker Reopens; Jobs for 15 Provided\"",
+                                     "url": "https://www.newspapers.com/image/465968814/"
+                                 },
+                                 {
+                                     "title": "Pennsylvania annual report on anthracite, 1948 (Skytop breaker)",
+                                     "url": "https://www.northernfield.info/Documents/doc01/1948.pdf"
+                                 },
+                                 {
+                                     "title": "Pennsylvania annual report on anthracite, 1968 (breaker destroyed by fire)",
+                                     "url": "https://www.northernfield.info/Documents/doc01/1968.pdf"
+                                 },
+                                 {
+                                     "title": "Penn Pilot aerial photo, September 13, 1958, frame AQS-4R-183",
+                                     "url": "https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_091358_aqs_4r_183.jpg"
+                                 },
+                                 {
+                                     "title": "Penn Pilot aerial photo, August 12, 1971, frame AQS-1MM-235",
+                                     "url": "https://www.pasda.psu.edu/pennpilot/era1970/schuylkill_1971/schuylkill_1971_photos_jpg_400/schuylkill_081271_aqs_1mm_235.jpg"
+                                 }
+                             ],
+                             "location_note": "Read off the September 1958 aerial, on the breaker building, and placed by lining up road junctions with a modern map. Accuracy about 70 m. Not field-verified.",
+                             "confidence": "Good for the fire, the owners and the company. The name on this building is a match, not a label. A 1967 newspaper puts Skytop between Vulcan and New Boston, southeast of Mahanoy City. Two breakers show there in 1958; this one was gone by 1971, while the other was still standing."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.13256,
+                                 40.80253
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
                              "id": "diamond-breaker-atlas",
                              "name": "Diamond Breaker",
                              "other_names": [
@@ -10634,7 +10723,7 @@
                              "closed_estimated": true,
                              "closed_estimate_note": "1938 is when the breaker burned. When underground mining stopped is not known. The colliery\u0027s first life ended in 1900.",
                              "status": "Abandoned",
-                             "history": "J. Langdon \u0026 Company broke ground for the Neilson shaft at the south end of Shamokin in 1884 and sank it to 1,220 feet. The breaker, 173 feet high and built with more than a million feet of lumber, started on June 9, 1887. By 1889 the colliery employed 803 people and mined 113,543 tons. The breaker burned in May 1890, throwing about 800 people out of work. The state mine inspector gives the date as May 16; Bell\u0027s county history says May 19. A new breaker was built on a new site that year. On the morning of April 1, 1893, a can of oil exploded in the hands of a worker filling a torch at the bottom of the shaft, on the No. 10 vein level. The fire spread quickly through the dry timbers, and the smoke went up an airway and through a tunnel into the No. 11 vein, where it cut off and smothered ten men. The inspector called it the greatest loss of life in the history of mining in the district. The openings were sealed for a month, but the fire was still burning when the shaft was reopened, so a nearby creek was turned into the mine on May 6 and again later. Work resumed on November 6, 1893. Output reached 184,914 tons in 1895. The colliery mined 93,298 tons with 430 workers in 1900, and the state report for that year lists it as abandoned. Coal Age reported in 1923 that P. S. Gardner of New York had taken over the old Neilson, idle for a number of years, and mine maps dated 1925 and 1928 show it under the Shamokin Coal Company. The shaft was flooded nearly to the top. Pumping began on November 9, 1924, and had raised about 335 million gallons by February 19, 1925. A new coal-washing plant started in the breaker on September 1, 1927. By 1937 the Merriam Coal Mining Company had the breaker and was using it to clean coal from its Merriam strip pit near Mount Carmel. The breaker burned on the night of February 1, 1938, with a loss of about $350,000. It had been closed that day for repairs.",
+                             "history": "J. Langdon \u0026 Company broke ground for the Neilson shaft at the south end of Shamokin in 1884 and sank it to 1,220 feet. The breaker, 173 feet high and built with more than a million feet of lumber, started on June 9, 1887. By 1889 the colliery employed 803 people and mined 113,543 tons. The breaker burned on the night of May 16, 1890, throwing about 750 to 800 people out of work. Fire broke out in the boiler house at 11 o\u0027clock, and the whole breaker had fallen by 11:30. The miners in the shaft got out safely. The loss was put at $175,000. Bell\u0027s county history gives the date as May 19. A new breaker was built on a new site that year. On the morning of April 1, 1893, a can of oil exploded in the hands of a worker filling a torch at the bottom of the shaft, on the No. 10 vein level. The fire spread quickly through the dry timbers, and the smoke went up an airway and through a tunnel into the No. 11 vein, where it cut off and smothered ten men. The inspector called it the greatest loss of life in the history of mining in the district. The openings were sealed for a month, but the fire was still burning when the shaft was reopened, so a nearby creek was turned into the mine on May 6 and again later. Work resumed on November 6, 1893. Output reached 184,914 tons in 1895. The colliery mined 93,298 tons with 430 workers in 1900, and the state report for that year lists it as abandoned. Coal Age reported in 1923 that P. S. Gardner of New York had taken over the old Neilson, idle for a number of years, and mine maps dated 1925 and 1928 show it under the Shamokin Coal Company. The shaft was flooded nearly to the top. Pumping began on November 9, 1924, and had raised about 335 million gallons by February 19, 1925. A new coal-washing plant started in the breaker on September 1, 1927. By 1937 the Merriam Coal Mining Company had the breaker and was using it to clean coal from its Merriam strip pit near Mount Carmel. The breaker burned on the night of February 1, 1938, with a loss of about $350,000. It had been closed that day for repairs.",
                              "photos": [
                                           {
                                               "url": "photos/neilson-colliery-mining-congress-journal-1928-1.webp",
@@ -10668,6 +10757,10 @@
                                  }
                              ],
                              "sources": [
+                                 {
+                                     "title": "The Miners Journal (Pottsville), May 17, 1890, p. 1 (breaker fire)",
+                                     "url": "https://www.newspapers.com/image/349099952/"
+                                 },
                                  {
                                      "title": "Reports of the Inspectors of Mines of Pennsylvania, 1893 (the Neilson disaster, pp. 223-224)",
                                      "url": "https://archive.org/details/reportsofinspect1893penn/page/n316/mode/1up"
@@ -12216,12 +12309,16 @@
                              "closed_estimated": true,
                              "closed_estimate_note": "Estimated. No closing record has been found; 1918 is the last year this colliery was found in the records read. Its breaker was abandoned in March 1909, but mining went on.",
                              "status": "Breaker abandoned in March 1909; mining went on and the ground was later strip-mined",
-                             "confidence": "Good for 1890 to 1918, from the yearly state tables. The number of breakers, the 1893 fire and the closing date are not settled. Some details were read from machine-made text of the old reports and not checked on the page.",
-                             "history": "Exploration at Oneida began in 1886, and Coxe Brothers \u0026 Co. opened three slopes into three separate coal basins. The state report for 1891 says an iron breaker started in November of that year beside 172 houses. A photograph of the No. 1 breaker foundation is dated October 22, 1889, so building may have taken two years, or there may have been more than one breaker. In April 1893 newspapers reported that the Oneida breaker had burned; how much was lost is not known. During the 1900 strike people were shot in a clash on October 10. The breaker was abandoned in March 1909, and the coal then went by rail to the Spring Mountain breaker at Jeanesville. A 7,027-foot drainage tunnel running toward Nuremberg was joined in June 1913. The mine sent out 364,953 tons in 1917, its best year in the tables read, and was still listed in 1918. No closing date was found. Strip mines worked the ground into the 1980s.",
+                             "confidence": "Good for 1890 to 1918, from the yearly state tables. The number of breakers and the closing date are not settled. Some details were read from machine-made text of the old reports and not checked on the page.",
+                             "history": "Exploration at Oneida began in 1886, and Coxe Brothers \u0026 Co. opened three slopes into three separate coal basins. The state report for 1891 says an iron breaker started in November of that year beside 172 houses. A photograph of the No. 1 breaker foundation is dated October 22, 1889, so building may have taken two years, or there may have been more than one breaker. Early on March 29, 1893 fire broke out in the boiler house under the iron breaker and destroyed its machinery. During the 1900 strike people were shot in a clash on October 10. The breaker was abandoned in March 1909, and the coal then went by rail to the Spring Mountain breaker at Jeanesville. A 7,027-foot drainage tunnel running toward Nuremberg was joined in June 1913. The mine sent out 364,953 tons in 1917, its best year in the tables read, and was still listed in 1918. No closing date was found. Strip mines worked the ground into the 1980s.",
                              "photo_url": "",
                              "photo_caption": "",
                              "photo_credit": "",
                              "sources": [
+                                 {
+                                     "title": "Wilkes-Barre Times Leader, the Evening News, March 30, 1893, p. 5, \"Coxe\u0027s Breaker Burned\"",
+                                     "url": "https://www.newspapers.com/image/426089901/"
+                                 },
                                  {
                                      "title": "Reports of the Inspectors of Mines of the Anthracite Coal Regions of Pennsylvania, 1890 (Oneida table)",
                                      "url": "https://archive.org/details/reportsofinspect1890penn/page/n251"
@@ -13068,14 +13165,18 @@
                              "year_opened": 1865,
                              "year_closed": 1906,
                              "closed_estimated": true,
-                             "closed_estimate_note": "Estimated from the removal of its breaker in 1906. By 1903 its coal was already being prepared at Packer No. 4.",
+                             "closed_estimate_note": "Estimated from the removal of its breaker in 1906. By 1903 its coal was already being prepared at Packer No. 4, and the mine was still being worked in March 1914.",
                              "status": "Breaker removed in 1906; Weston was later built on its site",
                              "confidence": "Good for the opening and owners (Munsell, 1881). Some details were read from machine-made text of the old reports and not checked on the page.",
-                             "history": "William Williams opened a drift here in 1865. The Philadelphia Coal Company bought it in 1870 and built a new breaker, and the Lehigh Valley Coal Co. took control in 1874. By 1903 all of its coal was being prepared at Packer No. 4. The breaker was removed in 1906, and Weston Colliery was built on the site in 1913.",
+                             "history": "William Williams opened a drift here in 1865. The Philadelphia Coal Company bought it in 1870 and built a new breaker, and the Lehigh Valley Coal Co. took control in 1874. By 1903 all of its coal was being prepared at Packer No. 4. The breaker was removed in 1906, and Weston Colliery was built on the site in 1913. Mining went on after the breaker was gone. In March 1914 men were taking out the last coal of the Skidmore, Seven Foot and Buck Mountain veins, with Richard Kane as inside foreman.",
                              "photo_url": "",
                              "photo_caption": "",
                              "photo_credit": "",
                              "sources": [
+                                 {
+                                     "title": "Pottsville Republican, March 14, 1914, p. 1, \"The Packer Collieries Made Many Fortunes in Early Mining Days\"",
+                                     "url": "https://www.newspapers.com/image/449712690/"
+                                 },
                                  {
                                      "title": "History of Schuylkill County, Pa. (W. W. Munsell \u0026 Co., 1881), p. 368",
                                      "url": "https://archive.org/details/historyofschuylk00newy/page/n455"
@@ -13605,11 +13706,15 @@
                              "year_closed": 1959,
                              "status": "Gone",
                              "confidence": "Good. The opening is from the 1884 state report, the 1949 fire and the 1959 closing from newspapers at the time. The operators of the 1940s and 1950s come from the state accident registers, so their exact years may be a little off.",
-                             "history": "The Lehigh Valley Coal Co. started this mine in 1884, planning one of the largest collieries in the region. Its shaft was 501 feet deep. After the Packer No. 1 (Colorado) breaker was taken down, that mine\u0027s coal came here by locomotive. On the night of April 30, 1894 a fire broke out underground and threatened the mine. It was one of the biggest producers around Girardville, with 506,654 tons in 1920. By 1930 it worked only 36 days. An insurance chart was still being updated in March 1939. In 1942 the state tables listed only stripping and bank coal, but the accident registers show men still working underground in the 1940s. The Gilberton Coal Co. took over in 1947. In May 1949 a fire broke out about 600 feet down, and four men died of carbon monoxide: William Kelly, Joseph Wowak, Raymond Eye and William O\u0027Brien. More than 100 rescue workers took part, and the men were found dead on May 6 after about 48 hours. A short circuit was believed to have set the timbers alight. The mine was shut down on Friday, April 17, 1959, with about 200 men at work there. Water had come in from Packer No. 2, 3 and 4 after the Girard Estate stopped pumping them. Some details were read from machine-made text of the old reports and not checked on the page.",
+                             "history": "The Lehigh Valley Coal Co. started this mine in 1884, planning one of the largest collieries in the region. Its shaft was 501 feet deep. After the Packer No. 1 (Colorado) breaker was taken down, that mine\u0027s coal came here by locomotive. On the night of April 30, 1894 a fire broke out underground and threatened the mine. It was one of the biggest producers around Girardville, with 506,654 tons in 1920. In 1914 it worked seven veins, from the Diamond down to the Buck Mountain, and sent its coal to the Packer No. 4 breaker. By 1930 it worked only 36 days. An insurance chart was still being updated in March 1939. In 1942 the state tables listed only stripping and bank coal, but the accident registers show men still working underground in the 1940s. The Gilberton Coal Co. took over in 1947. In May 1949 a fire broke out about 600 feet down, and four men died of carbon monoxide: William Kelly, Joseph Wowak, Raymond Eye and William O\u0027Brien. More than 100 rescue workers took part, and the men were found dead on May 6 after about 48 hours. A short circuit was believed to have set the timbers alight. The mine was shut down on Friday, April 17, 1959, with about 200 men at work there. Water had come in from Packer No. 2, 3 and 4 after the Girard Estate stopped pumping them. Some details were read from machine-made text of the old reports and not checked on the page.",
                              "photo_url": "",
                              "photo_caption": "",
                              "photo_credit": "",
                              "sources": [
+                                 {
+                                     "title": "Pottsville Republican, March 14, 1914, p. 1, \"The Packer Collieries Made Many Fortunes in Early Mining Days\"",
+                                     "url": "https://www.newspapers.com/image/449712690/"
+                                 },
                                  {
                                      "title": "The Record American (Mahanoy City), April 20, 1959, p. 1, \"Suspend Operations At Packer No. 5 Colliery\"",
                                      "url": "https://www.newspapers.com/image/941864620/"
